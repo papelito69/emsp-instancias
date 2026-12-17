@@ -1,0 +1,11 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/emsp-prueba.toml.pw.toml"
+hash = "c4e01c0b1b4e1a15d9e3548c842c307266e3f0d20cb9fb8440bf041c153ab8dd"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.169.5-26.4.1.jar.pw.toml"
+hash = "912d971b3cd5bbcdf664a9a93bd1667961acb38e2aa5eaa3703d39fb11224773"
+metafile = true

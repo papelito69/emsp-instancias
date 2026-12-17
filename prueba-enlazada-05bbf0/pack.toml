@@ -1,0 +1,13 @@
+name = "Prueba Enlazada"
+author = "papelito69"
+version = "1.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f4e0c88d89233747ab502797f51dec9d8a4a8ef45a41eca00a87c4f4d46de0c4"
+
+[versions]
+minecraft = "26.4.1"
+fabric = "0.20.1"
