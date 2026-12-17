@@ -1,0 +1,12 @@
+name = "entityculling-fabric-1.12.3-mc26.4.jar"
+filename = "entityculling-fabric-1.12.3-mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar"
+hash-format = "sha1"
+hash = "e4125a71ac38e06a85d3bef9e2dc0f18558dbebb"
+
+[update.modrinth]
+mod-id = "NNAgCjsB"
+version = "kPeEL9g4"

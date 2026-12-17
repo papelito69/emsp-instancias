@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-prueba-enlazada-05bbf0",
   "name": "Prueba Enlazada",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "26.4.1",
@@ -20,6 +20,19 @@
       "size": 44,
       "source": {
         "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.3-mc26.4.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kPeEL9g4/entityculling-fabric-1.12.3-mc26.4.jar",
+      "sha512": "5daf2bded02d9c6648bea87febe9d2d5a870b66c36057543126bfb16efe10201ade14fd86a0627c4216f080c2f1cee405217205595d0cba51ef593e5de39d44f",
+      "sha1": "e4125a71ac38e06a85d3bef9e2dc0f18558dbebb",
+      "size": 1525850,
+      "source": {
+        "type": "modrinth",
+        "project_id": "NNAgCjsB",
+        "version_id": "kPeEL9g4"
       },
       "side": "both"
     },
