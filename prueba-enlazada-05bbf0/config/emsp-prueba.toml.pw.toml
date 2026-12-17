@@ -1,8 +1,0 @@
-name = "emsp-prueba.toml"
-filename = "emsp-prueba.toml"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-prueba-enlazada-05bbf0/147a955590a7ed94-emsp-prueba.toml"
-hash-format = "sha1"
-hash = "147a955590a7ed948c7c3a0519c2b2de14923dc8"
