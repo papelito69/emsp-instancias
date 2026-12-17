@@ -2,12 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/emsp-prueba.toml.pw.toml"
-hash = "c4e01c0b1b4e1a15d9e3548c842c307266e3f0d20cb9fb8440bf041c153ab8dd"
-metafile = true
-
-[[files]]
-file = "mods/entityculling-fabric-1.12.3-mc26.4.jar.pw.toml"
-hash = "e1664efba03718bc3d9ecc51104b8854d24940d330559445bba7b51a73195cd2"
+hash = "f757503412fa4b5d43c38dcae511016387941d0386b42b39aeaa77ebf1022e9e"
 metafile = true
 
 [[files]]
