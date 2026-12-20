@@ -1,0 +1,12 @@
+name = "xaeroworldmap-forge-26.4-1.47.8.jar"
+filename = "xaeroworldmap-forge-26.4-1.47.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NcUtCpym/versions/7rjpkVme/xaeroworldmap-forge-26.4-1.47.8.jar"
+hash-format = "sha1"
+hash = "f853ee33ec8c54dfd0bb032b36613c8e6014d683"
+
+[update.modrinth]
+mod-id = "NcUtCpym"
+version = "7rjpkVme"

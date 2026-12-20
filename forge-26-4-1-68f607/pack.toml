@@ -1,0 +1,13 @@
+name = "Forge 26.4.1"
+author = "papelito69"
+version = "1.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "4f08969b09f8e57adb470e34e5ff6e8776c0506eed26bd00631c209bf6959605"
+
+[versions]
+minecraft = "26.4.1"
+forge = "68.0.1"

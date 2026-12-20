@@ -1,0 +1,12 @@
+name = "MouseTweaks-forge-mc26.4-2.32.jar"
+filename = "MouseTweaks-forge-mc26.4-2.32.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aC3cM3Vq/versions/6SvIXPoV/MouseTweaks-forge-mc26.4-2.32.jar"
+hash-format = "sha1"
+hash = "e4f014e9bc6cd0a5c89457366c9eba0ea8c169fb"
+
+[update.modrinth]
+mod-id = "aC3cM3Vq"
+version = "6SvIXPoV"

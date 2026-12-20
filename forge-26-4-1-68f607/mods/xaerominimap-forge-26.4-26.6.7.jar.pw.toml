@@ -1,0 +1,12 @@
+name = "xaerominimap-forge-26.4-26.6.7.jar"
+filename = "xaerominimap-forge-26.4-26.6.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1bokaNcj/versions/4Ud4dilo/xaerominimap-forge-26.4-26.6.7.jar"
+hash-format = "sha1"
+hash = "844f6e7905ab4288ea58a562682615da94f4a393"
+
+[update.modrinth]
+mod-id = "1bokaNcj"
+version = "4Ud4dilo"

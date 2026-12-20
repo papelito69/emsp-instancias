@@ -1,0 +1,36 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/MouseTweaks-forge-mc26.4-2.32.jar.pw.toml"
+hash = "185893442a171f39cefc343b05f43feffbf0b1251e270ec1d65cc9a712514b3d"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-forge-26.4-26.6.7.jar.pw.toml"
+hash = "740fd82b068565c8a60293ef2b2e8066f87fdc2bed56bf810e8230d56f329976"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-forge-26.4-1.47.8.jar.pw.toml"
+hash = "f63289d1a1fc831125cea7a2ac57847295c4229a5bd9450ecfa5f4b50da19e57"
+metafile = true
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.11.2_26.1-.zip.pw.toml"
+hash = "647744b8461bd246231880d8a9aa02f67697336cf4d63b33eec8649c11b60eeb"
+metafile = true
+
+[[files]]
+file = "resourcepacks/LowOnFire-v26.2-8.zip.pw.toml"
+hash = "abf1bdf22ef11393e2489a295dfd66b3d9befd6de5388f2e9d9445f7faebbbc1"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.pw.toml"
+hash = "cfc9b50643168ce137acf7fb80b97d4e8e55ff8e37608db0ee7826792c6f4eea"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.pw.toml"
+hash = "534ab08b24beb5c58903e1067ff32d5051a60a42556855f55d31bb487f2d27c6"
+metafile = true
