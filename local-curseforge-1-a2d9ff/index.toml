@@ -1,0 +1,26 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/emsp.txt.pw.toml"
+hash = "304213b1b0baba5bdf7d205f4ce7e471e3c14d413a214f7d0ffa9bdac8110e04"
+metafile = true
+
+[[files]]
+file = "mods/Clumps-forge-1.20.1-12.0.0.4.jar.pw.toml"
+hash = "0ead75a263f1ac71429e007eb0206bc472798f9afc403916ca3648ec84d9aae0"
+metafile = true
+
+[[files]]
+file = "mods/Jade-1.20.1-Forge-11.13.4.jar.pw.toml"
+hash = "af9a7ee11c1da6cf2adb4a4c48d284028de4de689bbe228653b14aebd741eeaa"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-forge-mc1.20.1-2.5.1.jar.pw.toml"
+hash = "4f7220513fc6631882b8044d7731821c8538d5664886f2d1739a8434817f23cf"
+metafile = true
+
+[[files]]
+file = "mods/waystones-forge-1.20.1-14.1.21.jar.pw.toml"
+hash = "5078552a2324a2cf023045a0cf4fa64b98080ebed89d94d94f81773ba5412787"
+metafile = true

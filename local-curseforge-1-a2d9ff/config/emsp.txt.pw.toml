@@ -1,0 +1,8 @@
+name = "emsp.txt"
+filename = "emsp.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-local-curseforge-1-a2d9ff/7a85f4764bbd6daf-emsp.txt"
+hash-format = "sha1"
+hash = "7a85f4764bbd6daf1c3545efbbf0f279a6dc0beb"
