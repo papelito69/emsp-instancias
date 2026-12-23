@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "id": "gh-papelito69-fabric-26-4-e9e71f",
+  "name": "Fabric 26.4",
+  "version": "1.0.1",
+  "author": "papelito69",
+  "description": "Instancia compartida con EMSP",
+  "minecraft": "26.4",
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "update_url": "https://raw.githubusercontent.com/papelito69/emsp-instancias/main/fabric-26-4-e9e71f.json",
+  "server": null,
+  "files": [
+    {
+      "path": "config/easy-utility-mc.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-fabric-26-4-e9e71f/33b567ca98e311fb-easy-utility-mc.json",
+      "sha1": "33b567ca98e311fba9a09666f67edd7677128d32",
+      "size": 507,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/fabric-api-0.170.0+26.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ePTbzLyF/fabric-api-0.170.0%2B26.4.1.jar",
+      "sha512": "578441b06a128316751ee0747384d63dafac2d9af04d512ddce71fca07d23c704e457203760b9e35401e448f59962ad1899cd5edc580e1c207190e3f27c5baa9",
+      "sha1": "85bfba0287b1a4d69f991082adf805b609ffbb44",
+      "size": 1846790,
+      "source": {
+        "type": "modrinth",
+        "project_id": "P7dR8mSH",
+        "version_id": "ePTbzLyF"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/geckolib-fabric-26.4-5.6.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/NsCYcB6H/geckolib-fabric-26.4-5.6.jar",
+      "sha512": "077944b9ca6193a8773cb17a4fa6aacdeb95722e059b2d67c6afbeeba5056790dd0db2785e813bae72d09c3bbda88d54f3ec20c0062206e32c5798c9f6854bc1",
+      "sha1": "e37ac59db5c8226ee4bc16a5a107ff874ea2b782",
+      "size": 1206022,
+      "source": {
+        "type": "modrinth",
+        "project_id": "8BmcQJ2H",
+        "version_id": "NsCYcB6H"
+      },
+      "side": "both"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
+      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+      "size": 567666,
+      "source": {
+        "type": "modrinth",
+        "project_id": "HVnmMxH1",
+        "version_id": "fokAwHpM"
+      },
+      "side": "both"
+    }
+  ]
+}

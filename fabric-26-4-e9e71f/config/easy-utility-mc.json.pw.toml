@@ -1,0 +1,8 @@
+name = "easy-utility-mc.json"
+filename = "easy-utility-mc.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-fabric-26-4-e9e71f/33b567ca98e311fb-easy-utility-mc.json"
+hash-format = "sha1"
+hash = "33b567ca98e311fba9a09666f67edd7677128d32"

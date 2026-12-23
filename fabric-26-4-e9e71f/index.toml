@@ -1,0 +1,21 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/easy-utility-mc.json.pw.toml"
+hash = "c36e5877ef81c1357dc8a726d94c05fa3a26334ecf98efd81f4a3c85d600982b"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.170.0-26.4.1.jar.pw.toml"
+hash = "471067770ad4c06b0d729f652a8484b1c717cfefc1fcaad95c13e7e54a5486f8"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-fabric-26.4-5.6.jar.pw.toml"
+hash = "2ddbe6f1f54a2c26157930c9aa0bb6823e994f447fb8c1897c461aff341d5a18"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.pw.toml"
+hash = "cfc9b50643168ce137acf7fb80b97d4e8e55ff8e37608db0ee7826792c6f4eea"
+metafile = true
