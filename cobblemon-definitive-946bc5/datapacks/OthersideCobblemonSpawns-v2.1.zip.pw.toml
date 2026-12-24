@@ -1,0 +1,8 @@
+name = "OthersideCobblemonSpawns-v2.1.zip"
+filename = "OthersideCobblemonSpawns-v2.1.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/04d0e200a824e3d6-OthersideCobblemonSpawns-v2.1.zip"
+hash-format = "sha1"
+hash = "04d0e200a824e3d6e43751b3e716748b463f8c98"

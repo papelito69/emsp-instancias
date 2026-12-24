@@ -1,0 +1,8 @@
+name = "PokeCenter PCs v1.2.zip"
+filename = "PokeCenter PCs v1.2.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4edc7cb697905b2c-PokeCenter_PCs_v1.2.zip"
+hash-format = "sha1"
+hash = "4edc7cb697905b2cbba253f16a09dacbe9a62301"

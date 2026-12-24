@@ -1,0 +1,8 @@
+name = "cobble_contests-fabric-1.1.0b1+cobblemon1.8.4.jar"
+filename = "cobble_contests-fabric-1.1.0b1+cobblemon1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/810fc4af48cacfe5-cobble_contests-fabric-1.1.0b1_cobblemon1.8.4.jar"
+hash-format = "sha1"
+hash = "810fc4af48cacfe537050824dd9d03f89f07c6af"

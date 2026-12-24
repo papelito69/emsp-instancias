@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-skins-1.0.0.jar"
+filename = "cobblemon-definitive-skins-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/73933b7d40b4ee5d-cobblemon-definitive-skins-1.0.0.jar"
+hash-format = "sha1"
+hash = "73933b7d40b4ee5d94a648be47e4c0e7f830d0d9"

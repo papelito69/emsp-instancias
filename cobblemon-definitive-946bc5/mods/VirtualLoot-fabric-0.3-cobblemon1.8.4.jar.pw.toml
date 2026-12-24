@@ -1,0 +1,8 @@
+name = "VirtualLoot-fabric-0.3+cobblemon1.8.4.jar"
+filename = "VirtualLoot-fabric-0.3+cobblemon1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/580096c5d0033486-VirtualLoot-fabric-0.3_cobblemon1.8.4.jar"
+hash-format = "sha1"
+hash = "580096c5d00334860543b1f4629c8c074c0a96bf"

@@ -1,0 +1,8 @@
+name = "Aether Expansion v1.0.zip"
+filename = "Aether Expansion v1.0.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f8cc330c32c116b4-Aether_Expansion_v1.0.zip"
+hash-format = "sha1"
+hash = "f8cc330c32c116b46c5735d33aeb960eb3466a7f"

@@ -1,0 +1,8 @@
+name = "journey-mounts-1.7.2+cobblemon1.8.4.jar"
+filename = "journey-mounts-1.7.2+cobblemon1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b233ecadf3d21a71-journey-mounts-1.7.2_cobblemon1.8.4.jar"
+hash-format = "sha1"
+hash = "b233ecadf3d21a7104799194528943be1ec26dd4"

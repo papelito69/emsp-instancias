@@ -1,0 +1,8 @@
+name = "EternalStarlightSpawns1.0.zip"
+filename = "EternalStarlightSpawns1.0.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3312f5239baef44e-EternalStarlightSpawns1.0.zip"
+hash-format = "sha1"
+hash = "3312f5239baef44e5c9ec4936f061b04bb862ad4"

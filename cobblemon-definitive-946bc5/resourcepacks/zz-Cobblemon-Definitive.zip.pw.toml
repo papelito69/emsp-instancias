@@ -1,0 +1,8 @@
+name = "zz Cobblemon Definitive.zip"
+filename = "zz Cobblemon Definitive.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b05870deef57bf22-zz_Cobblemon_Definitive.zip"
+hash-format = "sha1"
+hash = "b05870deef57bf220b950a2e01690e0e1f502b0c"

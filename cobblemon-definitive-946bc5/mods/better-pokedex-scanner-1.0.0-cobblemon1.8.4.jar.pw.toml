@@ -1,0 +1,8 @@
+name = "better-pokedex-scanner-1.0.0+cobblemon1.8.4.jar"
+filename = "better-pokedex-scanner-1.0.0+cobblemon1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b0b25b7764c66532-better-pokedex-scanner-1.0.0_cobblemon1.8.4.jar"
+hash-format = "sha1"
+hash = "b0b25b7764c66532dcfe88844e35e81cf480ddbc"

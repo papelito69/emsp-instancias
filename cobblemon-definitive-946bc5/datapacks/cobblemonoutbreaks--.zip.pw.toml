@@ -1,0 +1,8 @@
+name = "cobblemonoutbreaks++.zip"
+filename = "cobblemonoutbreaks++.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4b398930274905ef-cobblemonoutbreaks__.zip"
+hash-format = "sha1"
+hash = "4b398930274905ef41f957b07bec910515906401"

@@ -1,0 +1,8 @@
+name = "zz Cobblemon Definitive - Ajustes.zip"
+filename = "zz Cobblemon Definitive - Ajustes.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/70fa31524d64d6ec-zz_Cobblemon_Definitive_-_Ajustes.zip"
+hash-format = "sha1"
+hash = "70fa31524d64d6ecec5c4d2ca77d44c61dfc02d8"

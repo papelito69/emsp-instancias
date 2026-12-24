@@ -1,0 +1,8 @@
+name = "Cobblemon-Halloween-Costumes-1.0-Datapack.zip"
+filename = "Cobblemon-Halloween-Costumes-1.0-Datapack.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/508951e45f3dba7a-Cobblemon-Halloween-Costumes-1.0-Datapack.zip"
+hash-format = "sha1"
+hash = "508951e45f3dba7a0b0f7cc794191635697d9c28"

@@ -1,0 +1,8 @@
+name = "Cobblemon Biome Expanded Spawns 6.4.3.zip"
+filename = "Cobblemon Biome Expanded Spawns 6.4.3.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/04b3b2379c72fd5f-Cobblemon_Biome_Expanded_Spawns_6.4.3.zip"
+hash-format = "sha1"
+hash = "04b3b2379c72fd5f16b434ff6aed15d52d3ad308"

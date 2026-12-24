@@ -1,0 +1,8 @@
+name = "CobblemonMoreCosmetics Recipes v1.1.5-1.21.x.zip"
+filename = "CobblemonMoreCosmetics Recipes v1.1.5-1.21.x.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c9dcfad24d595ffe-CobblemonMoreCosmetics_Recipes_v1.1.5-1.21.x.zip"
+hash-format = "sha1"
+hash = "c9dcfad24d595ffedd9492a8bc36856a46bcf3d9"
