@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "config/cobblemon-battle-extras.json.pw.toml"
-hash = "f1bc3850ca4c92ef3c2f25c95138394b0291d18dfad3c17a383b05156c69881d"
+hash = "a464ac4ab02e49973358ad0f4fc18abee32681582b62abc71cecc2360c09aad0"
 metafile = true
 
 [[files]]
