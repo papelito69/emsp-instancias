@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "633ef0c10240630b7cedbde8b0ef2532697fd13e39179ade4e96ba1b683971f3"
+hash = "ceb4a7da65bc8870fef23242624e3e10d49aaeb8c3e20dee2f09e6cfe977bfe5"
 metafile = true
 
 [[files]]
@@ -2207,7 +2207,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "297025e6bf45b24cb093e1539eb081de11d9f1e6877edd612313aa317569d548"
+hash = "4fccfe1cca1175416d172d0de876143877658c1e00bc6b5fbf51c4f56c2bb06b"
 metafile = true
 
 [[files]]

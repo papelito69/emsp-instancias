@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -45,9 +45,9 @@
     },
     {
       "path": "config/ReactiveMusic.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/84b014e4b0f82ae2-ReactiveMusic.json5",
-      "sha1": "84b014e4b0f82ae21746b4757d7a0f5db5dc5e15",
-      "size": 442,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6aa1869a03a65d1b-ReactiveMusic.json5",
+      "sha1": "6aa1869a03a65d1bb5d1254091979f64e7d33cb2",
+      "size": 477,
       "source": {
         "type": "url"
       },
@@ -4425,8 +4425,8 @@
     },
     {
       "path": "config/iris.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/64fb75ceab035b9e-iris.properties",
-      "sha1": "64fb75ceab035b9eb15ed2c2d4cd302d3ecf9f77",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c5db4625dee25f5c-iris.properties",
+      "sha1": "c5db4625dee25f5c89e909219277f6e61ca855cf",
       "size": 298,
       "source": {
         "type": "url"
