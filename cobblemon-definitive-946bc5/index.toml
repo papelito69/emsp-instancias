@@ -617,7 +617,7 @@ metafile = true
 
 [[files]]
 file = "config/cumulus_menus-client.toml.pw.toml"
-hash = "652859ed04c950a1517156d76ea104da671045505ecbd9aee2392b6aa083fc0a"
+hash = "cceda732f8c36e72af6448282905c1479be151a30e5eee547e3b7809f7d7a589"
 metafile = true
 
 [[files]]
@@ -687,7 +687,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "9e0e0201823b20feab06ae25d7bf3f3e8fe1f14af6d981707dfef21d29c0bd25"
+hash = "f29c5940c42994b3b3cf093fddb72d962ae0e27903563d46ae2e665f1de7e813"
 metafile = true
 
 [[files]]
@@ -2171,6 +2171,11 @@ hash = "1ea6812c7230dd2723c635c5fe0c95432d567ca089f35858e27c95deac41cce4"
 metafile = true
 
 [[files]]
+file = "config/inventoryprofilesnext/Ah por todos/villager-trading-config-v2.json.pw.toml"
+hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
+metafile = true
+
+[[files]]
 file = "config/inventoryprofilesnext/Fps/villager-trading-config-v2.json.pw.toml"
 hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
 metafile = true
@@ -2197,7 +2202,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "61a25a60f6e896bd3c495420c76e5b076cffc9d4298a35bdf56c5ed5339b5d71"
+hash = "fc4738878bea4c4991493c08ead936205571ddd3cb21efed5f668685f6bc25a7"
 metafile = true
 
 [[files]]
@@ -2227,7 +2232,7 @@ metafile = true
 
 [[files]]
 file = "config/jade/usernamecache.json.pw.toml"
-hash = "2e6856d534b16d15edc76e2b049332eb74c3779e8c52e849a30efb2b872b207b"
+hash = "37afe81be23079210e3627c418071f4cdcfde5be7aae7f404ba60c09bbd94740"
 metafile = true
 
 [[files]]
@@ -2312,7 +2317,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "1b048976fa0a52b11f56f2fbfcf2e5c90e9704eb65c1707190b7cb07d0f24ffa"
+hash = "7de5cf44277b6e5a467c046d9d4e1172a109eff28bc5cbefb940a67acc492766"
 metafile = true
 
 [[files]]
@@ -2427,17 +2432,17 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/hints.json.pw.toml"
-hash = "0b3b339bf4867196ff6d1069a515ca2f453de7c6452c52592d326f5bedb16b2a"
+hash = "052d76710c67a515935ec514e4e98def1d3bd61b62112656ad732112ad6036ed"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "053b98bc151023e808fcd756b472d54d0700be2a8fd583687ec9f79e56730f4c"
+hash = "7b95b7256dd8f1786fe6a7523ce22b4ae20498e15e806535582be0033897d1c1"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "9faad1440ad7e515ad44b5130e14c6e185b7d0a17be9ddeae18196880db1313f"
+hash = "3ad7bb47a27721e0e91dee399ad4a713eec4d4fe5f601d463de3d21735926801"
 metafile = true
 
 [[files]]

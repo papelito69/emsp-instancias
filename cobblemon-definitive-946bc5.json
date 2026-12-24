@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -1245,9 +1245,9 @@
     },
     {
       "path": "config/cumulus_menus-client.toml",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c968c54265e8db5a-cumulus_menus-client.toml",
-      "sha1": "c968c54265e8db5ac0498566f535ae01603d011f",
-      "size": 749,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1408338d5a87ae6b-cumulus_menus-client.toml",
+      "sha1": "1408338d5a87ae6b52673569c6e5b9c79245c873",
+      "size": 745,
       "source": {
         "type": "url"
       },
@@ -1385,8 +1385,8 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d1eb80acc6bbfa11-indigo-renderer.properties",
-      "sha1": "d1eb80acc6bbfa11bc03dada064dae55bbfbbad3",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/79c651c053e20fb2-indigo-renderer.properties",
+      "sha1": "79c651c053e20fb22d4ddcf6e81ac4fcb92ce284",
       "size": 290,
       "source": {
         "type": "url"
@@ -4354,6 +4354,16 @@
       "side": "both"
     },
     {
+      "path": "config/inventoryprofilesnext/Ah por todos/villager-trading-config-v2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e2593acfcb9d84fa-villager-trading-config-v2.json",
+      "sha1": "e2593acfcb9d84fa2c050b145242d28cc28fb25f",
+      "size": 1177,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/inventoryprofilesnext/Fps/villager-trading-config-v2.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e2593acfcb9d84fa-villager-trading-config-v2.json",
       "sha1": "e2593acfcb9d84fa2c050b145242d28cc28fb25f",
@@ -4405,8 +4415,8 @@
     },
     {
       "path": "config/iris.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f48e6b083becbe3f-iris.properties",
-      "sha1": "f48e6b083becbe3f75caec632f9b96885973f29c",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/585b6714ae2c82a4-iris.properties",
+      "sha1": "585b6714ae2c82a428e3fa71037b14f01ddf8322",
       "size": 298,
       "source": {
         "type": "url"
@@ -4465,9 +4475,9 @@
     },
     {
       "path": "config/jade/usernamecache.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/20a797297d745c3e-usernamecache.json",
-      "sha1": "20a797297d745c3ea60e4df30c4cb3ec7e1dc619",
-      "size": 54,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e291b5ff2964ae18-usernamecache.json",
+      "sha1": "e291b5ff2964ae181a9805dbfe88407b9136ee22",
+      "size": 113,
       "source": {
         "type": "url"
       },
@@ -4635,8 +4645,8 @@
     },
     {
       "path": "config/packetfixer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b678a6c80549e006-packetfixer.properties",
-      "sha1": "b678a6c80549e0060f6784a12a248f4ad8c228f5",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/91841a7efb163c6b-packetfixer.properties",
+      "sha1": "91841a7efb163c6b66067b0c96cdaf5ec1a2e446",
       "size": 488,
       "source": {
         "type": "url"
@@ -4865,8 +4875,8 @@
     },
     {
       "path": "config/roughlyenoughitems/hints.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/65364d18e2d0a49a-hints.json",
-      "sha1": "65364d18e2d0a49a49ac08eb8945b8ae06b1fbc5",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5bf0d0decd5bec4e-hints.json",
+      "sha1": "5bf0d0decd5bec4ed4c317583ab4a956c0964a94",
       "size": 63,
       "source": {
         "type": "url"
@@ -4875,8 +4885,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/86663ff7e79b4094-pinyin.properties",
-      "sha1": "86663ff7e79b4094f3ad136fe68cda44038602a0",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/abe96908e58c7db6-pinyin.properties",
+      "sha1": "abe96908e58c7db6974c635436c74ba7bb2a8121",
       "size": 48,
       "source": {
         "type": "url"
@@ -4885,8 +4895,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/06a5247f3e68d327-pinyin_double.properties",
-      "sha1": "06a5247f3e68d327e8e4865e49ad69847ee9d305",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e39fe802f206e5ea-pinyin_double.properties",
+      "sha1": "e39fe802f206e5ea09d0429547795d29512327e5",
       "size": 73,
       "source": {
         "type": "url"
