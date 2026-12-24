@@ -1,0 +1,8 @@
+name = "config.yml"
+filename = "config.yml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0914b1e50b31b81f-config.yml"
+hash-format = "sha1"
+hash = "0914b1e50b31b81f8428c3c4efd1ea201fe55803"

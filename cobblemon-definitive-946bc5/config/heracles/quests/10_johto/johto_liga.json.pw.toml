@@ -1,0 +1,8 @@
+name = "johto_liga.json"
+filename = "johto_liga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f911b6609ab33561-johto_liga.json"
+hash-format = "sha1"
+hash = "f911b6609ab33561e1133bf5fad2a221b00476d6"

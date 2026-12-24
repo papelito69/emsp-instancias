@@ -1,0 +1,8 @@
+name = "nether_fortaleza.json"
+filename = "nether_fortaleza.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ab36219ee0709110-nether_fortaleza.json"
+hash-format = "sha1"
+hash = "ab36219ee07091102f1a406855beeca3ee67793d"

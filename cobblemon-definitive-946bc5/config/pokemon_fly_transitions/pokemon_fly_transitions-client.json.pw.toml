@@ -1,0 +1,8 @@
+name = "pokemon_fly_transitions-client.json"
+filename = "pokemon_fly_transitions-client.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4a5d7875b49e1642-pokemon_fly_transitions-client.json"
+hash-format = "sha1"
+hash = "4a5d7875b49e1642a4ae386bb287cebc4bdc65e8"

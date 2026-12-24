@@ -1,0 +1,8 @@
+name = "badoptimizations.txt"
+filename = "badoptimizations.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9d854dd9d0ad9270-badoptimizations.txt"
+hash-format = "sha1"
+hash = "9d854dd9d0ad9270a66195599c8ac650852b2bfb"

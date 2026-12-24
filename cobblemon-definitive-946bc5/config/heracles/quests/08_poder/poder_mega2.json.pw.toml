@@ -1,0 +1,8 @@
+name = "poder_mega2.json"
+filename = "poder_mega2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/526bd75a18786521-poder_mega2.json"
+hash-format = "sha1"
+hash = "526bd75a187865210dbded554e282324ee4c4028"

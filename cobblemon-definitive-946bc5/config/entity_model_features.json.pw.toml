@@ -1,0 +1,8 @@
+name = "entity_model_features.json"
+filename = "entity_model_features.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5f7b94fc0301619f-entity_model_features.json"
+hash-format = "sha1"
+hash = "5f7b94fc0301619fb7b0f50490484fe72262e80c"

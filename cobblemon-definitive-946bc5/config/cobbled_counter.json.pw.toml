@@ -1,0 +1,8 @@
+name = "cobbled_counter.json"
+filename = "cobbled_counter.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d327d8410ed2f410-cobbled_counter.json"
+hash-format = "sha1"
+hash = "d327d8410ed2f410f878110a6b14b2a03451e447"

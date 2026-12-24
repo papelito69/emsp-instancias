@@ -1,0 +1,8 @@
+name = "otherside_ciudad.json"
+filename = "otherside_ciudad.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/18b1e3ab47e22f87-otherside_ciudad.json"
+hash-format = "sha1"
+hash = "18b1e3ab47e22f87c7aed25f8a45e15f35dbbbb8"

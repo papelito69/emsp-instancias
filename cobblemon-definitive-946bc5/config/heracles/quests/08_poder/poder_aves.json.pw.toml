@@ -1,0 +1,8 @@
+name = "poder_aves.json"
+filename = "poder_aves.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6e5130d95ef11df9-poder_aves.json"
+hash-format = "sha1"
+hash = "6e5130d95ef11df9e1e51abb9c0d11299bbb1c0d"

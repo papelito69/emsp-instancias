@@ -1,0 +1,8 @@
+name = "marte_marte.json"
+filename = "marte_marte.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/eb481b9899d0e022-marte_marte.json"
+hash-format = "sha1"
+hash = "eb481b9899d0e022a0ba6845e475329f483449b7"

@@ -1,0 +1,8 @@
+name = "johto_whitney.json"
+filename = "johto_whitney.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/484064f2221f4dcd-johto_whitney.json"
+hash-format = "sha1"
+hash = "484064f2221f4dcdb22f413e739b9a11b9e20602"

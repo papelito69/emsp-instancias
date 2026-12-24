@@ -1,0 +1,8 @@
+name = "deeperdarker.json5"
+filename = "deeperdarker.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13bcfb09076c630a-deeperdarker.json5"
+hash-format = "sha1"
+hash = "13bcfb09076c630a8e57dbb9ce2257549a29c2a3"

@@ -1,0 +1,8 @@
+name = "packetfixer.properties"
+filename = "packetfixer.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b678a6c80549e006-packetfixer.properties"
+hash-format = "sha1"
+hash = "b678a6c80549e0060f6784a12a248f4ad8c228f5"

@@ -1,0 +1,8 @@
+name = "usernamecache.json"
+filename = "usernamecache.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/20a797297d745c3e-usernamecache.json"
+hash-format = "sha1"
+hash = "20a797297d745c3ea60e4df30c4cb3ec7e1dc619"

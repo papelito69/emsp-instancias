@@ -1,0 +1,8 @@
+name = "mega_showdown.yml"
+filename = "mega_showdown.yml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dbfa849e476f1812-mega_showdown.yml"
+hash-format = "sha1"
+hash = "dbfa849e476f1812b74532f546efaea0f7ffccf5"

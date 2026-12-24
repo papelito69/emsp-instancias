@@ -1,0 +1,8 @@
+name = "transition.json"
+filename = "transition.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8b50cd4b9956dc34-transition.json"
+hash-format = "sha1"
+hash = "8b50cd4b9956dc3443acd38e47f80e23ff7712f5"

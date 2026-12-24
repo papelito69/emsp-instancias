@@ -1,0 +1,12 @@
+name = "Cobblemon Pasture Enhanced v4.zip"
+filename = "Cobblemon Pasture Enhanced v4.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mBVaf2pS/versions/MjjUrnl1/Cobblemon%20Pasture%20Enhanced%20v4.zip"
+hash-format = "sha1"
+hash = "898afb5a927cde204c35cb3c330ca46504c88b4b"
+
+[update.modrinth]
+mod-id = "mBVaf2pS"
+version = "MjjUrnl1"

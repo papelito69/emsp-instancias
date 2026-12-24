@@ -1,0 +1,8 @@
+name = "teselia_liga.json"
+filename = "teselia_liga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2d891512c28bed87-teselia_liga.json"
+hash-format = "sha1"
+hash = "2d891512c28bed87a5be73c99611413d29f1e08d"

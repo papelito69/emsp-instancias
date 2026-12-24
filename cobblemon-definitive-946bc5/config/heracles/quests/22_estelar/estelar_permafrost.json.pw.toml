@@ -1,0 +1,8 @@
+name = "estelar_permafrost.json"
+filename = "estelar_permafrost.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9c60260ad0ffff49-estelar_permafrost.json"
+hash-format = "sha1"
+hash = "9c60260ad0ffff490095e65ae93c40608e4dcc0c"

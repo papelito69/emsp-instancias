@@ -1,0 +1,8 @@
+name = "ad_astra.jsonc"
+filename = "ad_astra.jsonc"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1876297e5c3bf636-ad_astra.jsonc"
+hash-format = "sha1"
+hash = "1876297e5c3bf636d932d8619976ddea3da7a95e"

@@ -1,0 +1,8 @@
+name = "aether_fakemon.json"
+filename = "aether_fakemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/687771982841ff49-aether_fakemon.json"
+hash-format = "sha1"
+hash = "687771982841ff49239e108eaac1c0893377cebf"

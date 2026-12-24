@@ -1,0 +1,8 @@
+name = "paldea_inicio.json"
+filename = "paldea_inicio.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/15278402f5ffba19-paldea_inicio.json"
+hash-format = "sha1"
+hash = "15278402f5ffba19c36c93801478f2cd409db0ec"

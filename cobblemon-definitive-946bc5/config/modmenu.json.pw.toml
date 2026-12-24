@@ -1,0 +1,8 @@
+name = "modmenu.json"
+filename = "modmenu.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d1f10fbacb91be7e-modmenu.json"
+hash-format = "sha1"
+hash = "d1f10fbacb91be7ec9b84ad261059c9fb4e5d62f"

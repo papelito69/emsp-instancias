@@ -1,0 +1,8 @@
+name = "poder_tera.json"
+filename = "poder_tera.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b186b4197cefa720-poder_tera.json"
+hash-format = "sha1"
+hash = "b186b4197cefa7209781df4b29bd479979177fe6"

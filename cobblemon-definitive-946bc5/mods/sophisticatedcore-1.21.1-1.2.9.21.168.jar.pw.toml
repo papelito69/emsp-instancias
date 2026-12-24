@@ -1,0 +1,12 @@
+name = "sophisticatedcore-1.21.1-1.2.9.21.168.jar"
+filename = "sophisticatedcore-1.21.1-1.2.9.21.168.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9jxwkYQL/versions/ZLVrtF0Q/sophisticatedcore-1.21.1-1.2.9.21.168.jar"
+hash-format = "sha1"
+hash = "43a95dfa338a2a6ba3ea33a5efa0ac040331e50c"
+
+[update.modrinth]
+mod-id = "9jxwkYQL"
+version = "ZLVrtF0Q"

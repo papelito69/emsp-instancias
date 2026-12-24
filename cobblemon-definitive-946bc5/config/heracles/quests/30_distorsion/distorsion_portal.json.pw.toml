@@ -1,0 +1,8 @@
+name = "distorsion_portal.json"
+filename = "distorsion_portal.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/60c37f156e7c8469-distorsion_portal.json"
+hash-format = "sha1"
+hash = "60c37f156e7c84696ae8cc64852d2abafeb3e90f"

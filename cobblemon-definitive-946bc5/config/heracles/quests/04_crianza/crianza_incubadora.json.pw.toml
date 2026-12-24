@@ -1,0 +1,8 @@
+name = "crianza_incubadora.json"
+filename = "crianza_incubadora.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0f0b563e655603e2-crianza_incubadora.json"
+hash-format = "sha1"
+hash = "0f0b563e655603e2c9639b33aba1f1e767d23106"

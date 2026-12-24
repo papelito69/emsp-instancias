@@ -1,0 +1,8 @@
+name = "venus_traje.json"
+filename = "venus_traje.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7d0bfa998900d521-venus_traje.json"
+hash-format = "sha1"
+hash = "7d0bfa998900d5211bde3343b87350c8d77e1e4c"

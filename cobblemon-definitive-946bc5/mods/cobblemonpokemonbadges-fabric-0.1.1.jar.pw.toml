@@ -1,0 +1,12 @@
+name = "cobblemonpokemonbadges-fabric-0.1.1.jar"
+filename = "cobblemonpokemonbadges-fabric-0.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pPldOOeY/versions/LFfopB1R/cobblemonpokemonbadges-fabric-0.1.1.jar"
+hash-format = "sha1"
+hash = "ed857e4cd38a8b02ad191bc794c0085429687e75"
+
+[update.modrinth]
+mod-id = "pPldOOeY"
+version = "LFfopB1R"

@@ -1,0 +1,8 @@
+name = "repurposed_structures.json"
+filename = "repurposed_structures.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ea91ce24f5adb022-repurposed_structures.json"
+hash-format = "sha1"
+hash = "ea91ce24f5adb02243913975b0cb855cfaf77f7c"

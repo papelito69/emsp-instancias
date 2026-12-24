@@ -1,0 +1,8 @@
+name = "sodium-mixins.properties"
+filename = "sodium-mixins.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5455463ee999b945-sodium-mixins.properties"
+hash-format = "sha1"
+hash = "5455463ee999b945c1cff8ae90f2b705e19fb86c"

@@ -1,0 +1,8 @@
+name = "particle_core_config.toml"
+filename = "particle_core_config.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e98243bc376af32f-particle_core_config.toml"
+hash-format = "sha1"
+hash = "e98243bc376af32f1c5c56ddee8a2cb830f2bbdb"

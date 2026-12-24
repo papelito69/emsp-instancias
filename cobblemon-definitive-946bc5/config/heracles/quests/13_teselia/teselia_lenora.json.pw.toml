@@ -1,0 +1,8 @@
+name = "teselia_lenora.json"
+filename = "teselia_lenora.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8b3aa7f4700cfba0-teselia_lenora.json"
+hash-format = "sha1"
+hash = "8b3aa7f4700cfba0550540d2ee7f70b1e88c169a"

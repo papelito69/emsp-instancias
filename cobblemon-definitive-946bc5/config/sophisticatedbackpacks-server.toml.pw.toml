@@ -1,0 +1,8 @@
+name = "sophisticatedbackpacks-server.toml"
+filename = "sophisticatedbackpacks-server.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3d1e0193c9035404-sophisticatedbackpacks-server.toml"
+hash-format = "sha1"
+hash = "3d1e0193c90354046e214c551079b8a76ea64612"

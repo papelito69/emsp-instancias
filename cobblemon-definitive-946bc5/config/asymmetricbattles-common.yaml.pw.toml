@@ -1,0 +1,8 @@
+name = "asymmetricbattles-common.yaml"
+filename = "asymmetricbattles-common.yaml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ff01f9182b4e426c-asymmetricbattles-common.yaml"
+hash-format = "sha1"
+hash = "ff01f9182b4e426c045b2ff49af1c4f6988a25c6"

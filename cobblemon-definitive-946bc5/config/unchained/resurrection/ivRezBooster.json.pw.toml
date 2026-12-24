@@ -1,0 +1,8 @@
+name = "ivRezBooster.json"
+filename = "ivRezBooster.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0a6a984131237f92-ivRezBooster.json"
+hash-format = "sha1"
+hash = "0a6a984131237f924e33551cf273c3f3de7e091d"

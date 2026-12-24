@@ -1,0 +1,8 @@
+name = "ivFishBooster.json"
+filename = "ivFishBooster.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/681d9956fcf2c7d4-ivFishBooster.json"
+hash-format = "sha1"
+hash = "681d9956fcf2c7d471cf37ca20ff0128edbaaeb2"

@@ -1,0 +1,8 @@
+name = "particular-common.toml"
+filename = "particular-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ea28f74855b96a9a-particular-common.toml"
+hash-format = "sha1"
+hash = "ea28f74855b96a9aef9ef04b9e084e64017b1945"

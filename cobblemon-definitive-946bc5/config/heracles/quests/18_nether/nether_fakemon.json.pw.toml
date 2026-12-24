@@ -1,0 +1,8 @@
+name = "nether_fakemon.json"
+filename = "nether_fakemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c18754640944f9a7-nether_fakemon.json"
+hash-format = "sha1"
+hash = "c18754640944f9a786c84477b20cbce2cbb92f8d"

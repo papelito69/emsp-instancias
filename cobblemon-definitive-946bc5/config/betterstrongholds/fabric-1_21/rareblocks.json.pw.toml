@@ -1,0 +1,8 @@
+name = "rareblocks.json"
+filename = "rareblocks.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/114530c0b6e6a042-rareblocks.json"
+hash-format = "sha1"
+hash = "114530c0b6e6a04253d5ddfc862e4b0f9ffb6ed6"

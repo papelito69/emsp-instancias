@@ -1,0 +1,8 @@
+name = "contest_config.json"
+filename = "contest_config.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/45a7d4ba3e23f069-contest_config.json"
+hash-format = "sha1"
+hash = "45a7d4ba3e23f0695d51cdea95f4aeb2e8fbe876"

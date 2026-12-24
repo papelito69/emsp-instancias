@@ -1,0 +1,8 @@
+name = "aether-startup.toml"
+filename = "aether-startup.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4a02328ed24ee0b4-aether-startup.toml"
+hash-format = "sha1"
+hash = "4a02328ed24ee0b4c0b2f1069264508d92eef584"

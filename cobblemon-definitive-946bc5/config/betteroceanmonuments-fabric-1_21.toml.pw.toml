@@ -1,0 +1,8 @@
+name = "betteroceanmonuments-fabric-1_21.toml"
+filename = "betteroceanmonuments-fabric-1_21.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c95152c4df0456f2-betteroceanmonuments-fabric-1_21.toml"
+hash-format = "sha1"
+hash = "c95152c4df0456f2bc8ca6272fee45873af4ef6b"

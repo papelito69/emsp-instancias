@@ -1,0 +1,8 @@
+name = "catchindicator-client.cfg"
+filename = "catchindicator-client.cfg"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a0835a849cb2749a-catchindicator-client.cfg"
+hash-format = "sha1"
+hash = "a0835a849cb2749a7afa36a91efa3f7e058b6df7"

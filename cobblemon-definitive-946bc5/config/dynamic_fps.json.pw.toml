@@ -1,0 +1,8 @@
+name = "dynamic_fps.json"
+filename = "dynamic_fps.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5f36b2ea290645ee-dynamic_fps.json"
+hash-format = "sha1"
+hash = "5f36b2ea290645ee34d943220a14b54ee5ea5be5"

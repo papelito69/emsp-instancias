@@ -1,0 +1,8 @@
+name = "betterdungeons-fabric-1_21.toml"
+filename = "betterdungeons-fabric-1_21.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/07c62f3883fd98b9-betterdungeons-fabric-1_21.toml"
+hash-format = "sha1"
+hash = "07c62f3883fd98b998a6a8f61408dfdc2ab136dc"

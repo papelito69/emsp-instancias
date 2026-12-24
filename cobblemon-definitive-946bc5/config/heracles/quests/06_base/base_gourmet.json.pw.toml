@@ -1,0 +1,8 @@
+name = "base_gourmet.json"
+filename = "base_gourmet.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fed78f310f528e3f-base_gourmet.json"
+hash-format = "sha1"
+hash = "fed78f310f528e3f91a8983d1528d47740b1f1e1"

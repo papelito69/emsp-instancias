@@ -1,0 +1,8 @@
+name = "galar_gordie.json"
+filename = "galar_gordie.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/eb0fc31a5675baf6-galar_gordie.json"
+hash-format = "sha1"
+hash = "eb0fc31a5675baf6e96437bc9a99f052700bf853"

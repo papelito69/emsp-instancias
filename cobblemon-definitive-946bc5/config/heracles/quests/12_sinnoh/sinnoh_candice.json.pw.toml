@@ -1,0 +1,8 @@
+name = "sinnoh_candice.json"
+filename = "sinnoh_candice.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d955ccb72c83c4a8-sinnoh_candice.json"
+hash-format = "sha1"
+hash = "d955ccb72c83c4a8d13dfff5f25304bef03f5eb0"

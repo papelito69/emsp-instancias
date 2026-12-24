@@ -1,0 +1,8 @@
+name = "distorsion_origen.json"
+filename = "distorsion_origen.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5683f0642e91386e-distorsion_origen.json"
+hash-format = "sha1"
+hash = "5683f0642e91386ed27e2bfab6a124b8336014bf"

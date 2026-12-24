@@ -1,0 +1,8 @@
+name = "poder_dinamax.json"
+filename = "poder_dinamax.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/eb89d9acdf4f22ce-poder_dinamax.json"
+hash-format = "sha1"
+hash = "eb89d9acdf4f22ceb970cc93a441bf55a9937dc5"

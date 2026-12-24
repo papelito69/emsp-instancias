@@ -1,0 +1,8 @@
+name = "droploottables.json"
+filename = "droploottables.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e14ffcfd1a6b8ddf-droploottables.json"
+hash-format = "sha1"
+hash = "e14ffcfd1a6b8ddfb9cac1af354574b22eabf626"

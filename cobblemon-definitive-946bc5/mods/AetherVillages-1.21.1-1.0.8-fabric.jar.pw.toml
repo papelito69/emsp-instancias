@@ -1,0 +1,12 @@
+name = "AetherVillages-1.21.1-1.0.8-fabric.jar"
+filename = "AetherVillages-1.21.1-1.0.8-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3P2XnNW6/versions/AOZ2B4Ql/AetherVillages-1.21.1-1.0.8-fabric.jar"
+hash-format = "sha1"
+hash = "8b1c44a35a31c80948f912bd62128c3bc842b1a8"
+
+[update.modrinth]
+mod-id = "3P2XnNW6"
+version = "AOZ2B4Ql"

@@ -1,0 +1,8 @@
+name = "mundo_ruinas.json"
+filename = "mundo_ruinas.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cd19129614aa1cd9-mundo_ruinas.json"
+hash-format = "sha1"
+hash = "cd19129614aa1cd9419fc40c4b0b0e9981066def"

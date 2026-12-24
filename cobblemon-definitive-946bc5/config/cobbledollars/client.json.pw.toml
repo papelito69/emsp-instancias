@@ -1,0 +1,8 @@
+name = "client.json"
+filename = "client.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f1ae9b9250f13418-client.json"
+hash-format = "sha1"
+hash = "f1ae9b9250f13418904776fb02fd9c2def8712c2"

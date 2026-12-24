@@ -1,0 +1,8 @@
+name = "base_mutacion.json"
+filename = "base_mutacion.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ad43252cd9227f93-base_mutacion.json"
+hash-format = "sha1"
+hash = "ad43252cd9227f93904e035492aef978eacbb88e"

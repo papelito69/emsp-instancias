@@ -1,0 +1,8 @@
+name = "yacl.json5"
+filename = "yacl.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/622920f29084efcd-yacl.json5"
+hash-format = "sha1"
+hash = "622920f29084efcd3a8d0b2a0ea0756fece182d2"

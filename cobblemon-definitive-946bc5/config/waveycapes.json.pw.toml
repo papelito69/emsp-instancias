@@ -1,0 +1,8 @@
+name = "waveycapes.json"
+filename = "waveycapes.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ca3f4ea13f70bdcb-waveycapes.json"
+hash-format = "sha1"
+hash = "ca3f4ea13f70bdcbee4c9bf761a448fec5466067"

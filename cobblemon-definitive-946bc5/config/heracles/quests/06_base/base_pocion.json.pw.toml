@@ -1,0 +1,8 @@
+name = "base_pocion.json"
+filename = "base_pocion.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/245338017165c21a-base_pocion.json"
+hash-format = "sha1"
+hash = "245338017165c21a5fbaff50fb8c7e6b9ddb8a85"

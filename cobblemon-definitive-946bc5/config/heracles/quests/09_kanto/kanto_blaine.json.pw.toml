@@ -1,0 +1,8 @@
+name = "kanto_blaine.json"
+filename = "kanto_blaine.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d5b953debee72887-kanto_blaine.json"
+hash-format = "sha1"
+hash = "d5b953debee72887752c6614a12ad66b8819dc00"

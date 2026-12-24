@@ -1,0 +1,12 @@
+name = "cobbledollars-villagers-overhaul-rca-fabric-0.5.0.jar"
+filename = "cobbledollars-villagers-overhaul-rca-fabric-0.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NHRD1VOt/versions/RI0ycdwk/cobbledollars-villagers-overhaul-rca-fabric-0.5.0.jar"
+hash-format = "sha1"
+hash = "74f2ca52ff44280affad539ea7e0ec014eef959d"
+
+[update.modrinth]
+mod-id = "NHRD1VOt"
+version = "RI0ycdwk"

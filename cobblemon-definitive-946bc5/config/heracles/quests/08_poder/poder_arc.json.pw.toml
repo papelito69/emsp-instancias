@@ -1,0 +1,8 @@
+name = "poder_arc.json"
+filename = "poder_arc.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e2963d47a6bb0327-poder_arc.json"
+hash-format = "sha1"
+hash = "e2963d47a6bb03272cf1cb46b9878c8e6c7bea00"

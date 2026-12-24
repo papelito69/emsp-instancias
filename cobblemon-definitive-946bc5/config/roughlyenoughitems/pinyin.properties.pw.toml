@@ -1,0 +1,8 @@
+name = "pinyin.properties"
+filename = "pinyin.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/86663ff7e79b4094-pinyin.properties"
+hash-format = "sha1"
+hash = "86663ff7e79b4094f3ad136fe68cda44038602a0"

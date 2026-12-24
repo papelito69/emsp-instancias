@@ -1,0 +1,8 @@
+name = "catchrate-display.json"
+filename = "catchrate-display.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/01f8fc49cd15cac9-catchrate-display.json"
+hash-format = "sha1"
+hash = "01f8fc49cd15cac9493c41d8b3263870ab71d347"

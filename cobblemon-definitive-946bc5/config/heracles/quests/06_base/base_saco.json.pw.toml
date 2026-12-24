@@ -1,0 +1,8 @@
+name = "base_saco.json"
+filename = "base_saco.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5a5d2548bc7e13a8-base_saco.json"
+hash-format = "sha1"
+hash = "5a5d2548bc7e13a8a939bd031060c54f3804106a"

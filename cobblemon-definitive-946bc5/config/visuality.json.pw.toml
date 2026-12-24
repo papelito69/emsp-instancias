@@ -1,0 +1,8 @@
+name = "visuality.json"
+filename = "visuality.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/80e501a907e937c3-visuality.json"
+hash-format = "sha1"
+hash = "80e501a907e937c3daa7f0d4808f1a86df280248"

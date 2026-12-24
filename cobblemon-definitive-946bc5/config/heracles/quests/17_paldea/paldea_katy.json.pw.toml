@@ -1,0 +1,8 @@
+name = "paldea_katy.json"
+filename = "paldea_katy.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b45c2a2204eccbd-paldea_katy.json"
+hash-format = "sha1"
+hash = "0b45c2a2204eccbd1eee435b5aad3dc6e692bc47"

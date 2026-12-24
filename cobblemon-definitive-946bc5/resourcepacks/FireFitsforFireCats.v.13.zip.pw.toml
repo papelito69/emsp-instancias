@@ -1,0 +1,12 @@
+name = "FireFitsforFireCats.v.13.zip"
+filename = "FireFitsforFireCats.v.13.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MyBgiUdg/versions/i0kTh4oX/FireFitsforFireCats.v.13.zip"
+hash-format = "sha1"
+hash = "08802a1865016d509ed54ce5add430d2a22c4bc4"
+
+[update.modrinth]
+mod-id = "MyBgiUdg"
+version = "i0kTh4oX"

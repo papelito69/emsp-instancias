@@ -1,0 +1,8 @@
+name = "crianza_fusion.json"
+filename = "crianza_fusion.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b9af5a3ea7aa54d9-crianza_fusion.json"
+hash-format = "sha1"
+hash = "b9af5a3ea7aa54d9994f908c0acf1f1fc3436aeb"

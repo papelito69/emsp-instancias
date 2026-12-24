@@ -1,0 +1,8 @@
+name = "poder_raid3.json"
+filename = "poder_raid3.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c6629b1239e67c1d-poder_raid3.json"
+hash-format = "sha1"
+hash = "c6629b1239e67c1d1006577be027c789568ab885"

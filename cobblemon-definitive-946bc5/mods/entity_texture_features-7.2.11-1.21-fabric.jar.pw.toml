@@ -1,0 +1,12 @@
+name = "entity_texture_features-7.2.11-1.21-fabric.jar"
+filename = "entity_texture_features-7.2.11-1.21-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/O5yHc5yn/entity_texture_features-7.2.11-1.21-fabric.jar"
+hash-format = "sha1"
+hash = "2b66b6b02b3122118ec72d0023633b6c41f3e24e"
+
+[update.modrinth]
+mod-id = "BVzZfTc1"
+version = "O5yHc5yn"

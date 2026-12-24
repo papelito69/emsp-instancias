@@ -1,0 +1,8 @@
+name = "glacio_cohete.json"
+filename = "glacio_cohete.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a129cbdc46d4c230-glacio_cohete.json"
+hash-format = "sha1"
+hash = "a129cbdc46d4c2302adcfa41c67ddf82aeedac4d"

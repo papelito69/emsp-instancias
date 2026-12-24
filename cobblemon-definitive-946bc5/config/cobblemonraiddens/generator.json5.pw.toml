@@ -1,0 +1,8 @@
+name = "generator.json5"
+filename = "generator.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/32ae71de72d1d86e-generator.json5"
+hash-format = "sha1"
+hash = "32ae71de72d1d86eeef0d7211dae3cf3060dc0bf"

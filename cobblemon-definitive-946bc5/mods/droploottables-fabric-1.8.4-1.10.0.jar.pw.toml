@@ -1,0 +1,12 @@
+name = "droploottables-fabric-1.8.4-1.10.0.jar"
+filename = "droploottables-fabric-1.8.4-1.10.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8EoIMfd7/versions/g1XlsmVX/droploottables-fabric-1.8.4-1.10.0.jar"
+hash-format = "sha1"
+hash = "1ec00bb761dfaa31a6014f52569ae396f3fd08f8"
+
+[update.modrinth]
+mod-id = "8EoIMfd7"
+version = "g1XlsmVX"

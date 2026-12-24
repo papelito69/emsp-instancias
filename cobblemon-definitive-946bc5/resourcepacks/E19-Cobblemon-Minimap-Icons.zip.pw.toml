@@ -1,0 +1,12 @@
+name = "E19 Cobblemon Minimap Icons.zip"
+filename = "E19 Cobblemon Minimap Icons.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Va3BanZa/versions/nBMLgN1L/E19%20Cobblemon%20Minimap%20Icons.zip"
+hash-format = "sha1"
+hash = "e2b125de52a354b6770d023ee822157cb40b25b0"
+
+[update.modrinth]
+mod-id = "Va3BanZa"
+version = "nBMLgN1L"

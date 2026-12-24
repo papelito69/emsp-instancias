@@ -1,0 +1,8 @@
+name = "trender.json"
+filename = "trender.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1ecd2edb27bfbc69-trender.json"
+hash-format = "sha1"
+hash = "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0"

@@ -1,0 +1,8 @@
+name = "otherside_warden.json"
+filename = "otherside_warden.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a0e14768c38c4324-otherside_warden.json"
+hash-format = "sha1"
+hash = "a0e14768c38c43247e68a57b6c28d7753d34c0f6"

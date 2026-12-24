@@ -1,0 +1,8 @@
+name = "teselia_skyla.json"
+filename = "teselia_skyla.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fce16c2f098a3395-teselia_skyla.json"
+hash-format = "sha1"
+hash = "fce16c2f098a33951d998bfff2fa466f576aa282"

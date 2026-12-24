@@ -1,0 +1,8 @@
+name = "nether_raro.json"
+filename = "nether_raro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ebf7968240b9cc98-nether_raro.json"
+hash-format = "sha1"
+hash = "ebf7968240b9cc988892a75084b91f075e2667ac"

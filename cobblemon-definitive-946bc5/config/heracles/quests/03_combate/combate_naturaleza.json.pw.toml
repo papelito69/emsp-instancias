@@ -1,0 +1,8 @@
+name = "combate_naturaleza.json"
+filename = "combate_naturaleza.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/90206ae7cfd17954-combate_naturaleza.json"
+hash-format = "sha1"
+hash = "90206ae7cfd179547357725b0d28b046ecf263ca"

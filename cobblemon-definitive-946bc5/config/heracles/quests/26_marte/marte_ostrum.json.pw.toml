@@ -1,0 +1,8 @@
+name = "marte_ostrum.json"
+filename = "marte_ostrum.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cf2fa791311a2cd8-marte_ostrum.json"
+hash-format = "sha1"
+hash = "cf2fa791311a2cd8a05122e76fd8b7ca7342b419"

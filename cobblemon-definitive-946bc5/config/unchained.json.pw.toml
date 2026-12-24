@@ -1,0 +1,8 @@
+name = "unchained.json"
+filename = "unchained.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/88efa0bb72a7db4b-unchained.json"
+hash-format = "sha1"
+hash = "88efa0bb72a7db4b32e03f62ff07d77f323839eb"

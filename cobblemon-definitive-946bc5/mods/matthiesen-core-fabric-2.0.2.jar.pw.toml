@@ -1,0 +1,12 @@
+name = "matthiesen-core-fabric-2.0.2.jar"
+filename = "matthiesen-core-fabric-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sqEZOmQo/versions/G8RRzn9F/matthiesen-core-fabric-2.0.2.jar"
+hash-format = "sha1"
+hash = "ddb381be2140c27f7e0e3d38ad877a23beed8c1c"
+
+[update.modrinth]
+mod-id = "sqEZOmQo"
+version = "G8RRzn9F"

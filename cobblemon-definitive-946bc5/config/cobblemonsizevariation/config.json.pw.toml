@@ -1,0 +1,8 @@
+name = "config.json"
+filename = "config.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e134b07ed19c6b4f-config.json"
+hash-format = "sha1"
+hash = "e134b07ed19c6b4fb4831787a7694df527fe20ba"

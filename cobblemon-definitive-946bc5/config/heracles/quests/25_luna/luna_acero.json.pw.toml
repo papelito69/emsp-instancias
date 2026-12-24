@@ -1,0 +1,8 @@
+name = "luna_acero.json"
+filename = "luna_acero.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6d81e9a59972c39d-luna_acero.json"
+hash-format = "sha1"
+hash = "6d81e9a59972c39d8d3d237d1b5cad00381ebcf7"

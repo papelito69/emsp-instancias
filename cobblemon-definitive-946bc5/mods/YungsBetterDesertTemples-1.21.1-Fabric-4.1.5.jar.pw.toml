@@ -1,0 +1,12 @@
+name = "YungsBetterDesertTemples-1.21.1-Fabric-4.1.5.jar"
+filename = "YungsBetterDesertTemples-1.21.1-Fabric-4.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XNlO7sBv/versions/M6eeDRkC/YungsBetterDesertTemples-1.21.1-Fabric-4.1.5.jar"
+hash-format = "sha1"
+hash = "cdefe7b69ea8f3d14dffbad19024a85cccc9478a"
+
+[update.modrinth]
+mod-id = "XNlO7sBv"
+version = "M6eeDRkC"

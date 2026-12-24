@@ -1,0 +1,8 @@
+name = "cobbleworkers.json"
+filename = "cobbleworkers.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9ef526300a7704f3-cobbleworkers.json"
+hash-format = "sha1"
+hash = "9ef526300a7704f35526685080225112dfbada08"

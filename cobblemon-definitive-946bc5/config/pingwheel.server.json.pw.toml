@@ -1,0 +1,8 @@
+name = "pingwheel.server.json"
+filename = "pingwheel.server.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d625b7106939a918-pingwheel.server.json"
+hash-format = "sha1"
+hash = "d625b7106939a918e386ed8b59b5286222f37481"

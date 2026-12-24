@@ -1,0 +1,8 @@
+name = "alola_liga.json"
+filename = "alola_liga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7e9f78f7e097fe27-alola_liga.json"
+hash-format = "sha1"
+hash = "7e9f78f7e097fe27647994123320cc2385d36583"

@@ -1,0 +1,8 @@
+name = "estelar_meteoros.json"
+filename = "estelar_meteoros.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f65dd42ec62a9381-estelar_meteoros.json"
+hash-format = "sha1"
+hash = "f65dd42ec62a9381d4441efcf19e37df68909ee7"

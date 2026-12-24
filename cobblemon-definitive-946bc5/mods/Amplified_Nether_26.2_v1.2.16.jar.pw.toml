@@ -1,0 +1,12 @@
+name = "Amplified_Nether_26.2_v1.2.16.jar"
+filename = "Amplified_Nether_26.2_v1.2.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wXiGiyGX/versions/agiByWs3/Amplified_Nether_26.2_v1.2.16.jar"
+hash-format = "sha1"
+hash = "66c053e74379607c614ad252b8f838d3a2533e32"
+
+[update.modrinth]
+mod-id = "wXiGiyGX"
+version = "agiByWs3"

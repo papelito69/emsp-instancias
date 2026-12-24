@@ -1,0 +1,8 @@
+name = "comforts-server.toml"
+filename = "comforts-server.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/28ab4c7c925eff47-comforts-server.toml"
+hash-format = "sha1"
+hash = "28ab4c7c925eff47d552dc3ef7eb404ddfc6336f"

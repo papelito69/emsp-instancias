@@ -1,0 +1,12 @@
+name = "cobblemon_battle_tower-fabric-1.11.24.jar"
+filename = "cobblemon_battle_tower-fabric-1.11.24.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v19DG9nW/versions/v7Oyk8Ag/cobblemon_battle_tower-fabric-1.11.24.jar"
+hash-format = "sha1"
+hash = "36904decbe5b5e634cd81101aa0a6e10a4c4c234"
+
+[update.modrinth]
+mod-id = "v19DG9nW"
+version = "v7Oyk8Ag"

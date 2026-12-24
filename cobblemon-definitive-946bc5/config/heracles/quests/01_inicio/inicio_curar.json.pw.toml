@@ -1,0 +1,8 @@
+name = "inicio_curar.json"
+filename = "inicio_curar.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b91eadc0e6bced41-inicio_curar.json"
+hash-format = "sha1"
+hash = "b91eadc0e6bced4107a5394e4992c78233493cee"

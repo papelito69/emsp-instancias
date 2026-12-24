@@ -1,0 +1,8 @@
+name = "hoenn_winona.json"
+filename = "hoenn_winona.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/778cc655e9c4b08e-hoenn_winona.json"
+hash-format = "sha1"
+hash = "778cc655e9c4b08e69939e39da50b4f479960d77"

@@ -1,0 +1,8 @@
+name = "hoenn_liga.json"
+filename = "hoenn_liga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/11c62b8260442fe2-hoenn_liga.json"
+hash-format = "sha1"
+hash = "11c62b8260442fe2471cc4f1c3b34433cc269a02"

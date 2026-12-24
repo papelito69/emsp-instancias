@@ -1,0 +1,8 @@
+name = "the_bumblezone.json"
+filename = "the_bumblezone.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5787b753a91dfcf4-the_bumblezone.json"
+hash-format = "sha1"
+hash = "5787b753a91dfcf46298f82b8b5e6dcac2f06339"

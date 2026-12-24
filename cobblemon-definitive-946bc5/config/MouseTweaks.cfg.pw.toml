@@ -1,0 +1,8 @@
+name = "MouseTweaks.cfg"
+filename = "MouseTweaks.cfg"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/651b3e4db2d430dc-MouseTweaks.cfg"
+hash-format = "sha1"
+hash = "651b3e4db2d430dc1da3566b2984b264061a6794"

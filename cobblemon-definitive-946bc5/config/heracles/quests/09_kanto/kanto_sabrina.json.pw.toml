@@ -1,0 +1,8 @@
+name = "kanto_sabrina.json"
+filename = "kanto_sabrina.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/af6b488206b876c6-kanto_sabrina.json"
+hash-format = "sha1"
+hash = "af6b488206b876c67c2688c0fa0264541d6d583b"

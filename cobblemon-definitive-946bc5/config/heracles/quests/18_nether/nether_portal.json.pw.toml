@@ -1,0 +1,8 @@
+name = "nether_portal.json"
+filename = "nether_portal.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f740193753ebb26f-nether_portal.json"
+hash-format = "sha1"
+hash = "f740193753ebb26fbb0ef058e71de32299cf3285"

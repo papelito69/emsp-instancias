@@ -1,0 +1,8 @@
+name = "toms_storage.json"
+filename = "toms_storage.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0e7db990a5e6a4e5-toms_storage.json"
+hash-format = "sha1"
+hash = "0e7db990a5e6a4e52081812d95657f512c94869a"

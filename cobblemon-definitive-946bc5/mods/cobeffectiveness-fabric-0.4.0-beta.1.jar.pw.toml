@@ -1,0 +1,12 @@
+name = "cobeffectiveness-fabric-0.4.0-beta.1.jar"
+filename = "cobeffectiveness-fabric-0.4.0-beta.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mCT9ubLg/versions/d5ZRSYSV/cobeffectiveness-fabric-0.4.0-beta.1.jar"
+hash-format = "sha1"
+hash = "30f5d4ef8fdf65c742da120da908d6c2e3053c98"
+
+[update.modrinth]
+mod-id = "mCT9ubLg"
+version = "d5ZRSYSV"

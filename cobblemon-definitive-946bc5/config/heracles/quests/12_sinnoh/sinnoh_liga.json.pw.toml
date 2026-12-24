@@ -1,0 +1,8 @@
+name = "sinnoh_liga.json"
+filename = "sinnoh_liga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/57657e3aa902bb0c-sinnoh_liga.json"
+hash-format = "sha1"
+hash = "57657e3aa902bb0c62077da20c0d5a6fb990a337"

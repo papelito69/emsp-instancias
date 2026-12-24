@@ -1,0 +1,12 @@
+name = "catchindicator-fabric-3.2.jar"
+filename = "catchindicator-fabric-3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tpTcu2PM/versions/IlRBH9Aj/catchindicator-fabric-3.2.jar"
+hash-format = "sha1"
+hash = "88cb93a47e0f7ddef506cb75f81a0d75970c2ab7"
+
+[update.modrinth]
+mod-id = "tpTcu2PM"
+version = "IlRBH9Aj"

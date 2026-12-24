@@ -1,0 +1,8 @@
+name = "inicio_bonguri.json"
+filename = "inicio_bonguri.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/59fdc5559fa13403-inicio_bonguri.json"
+hash-format = "sha1"
+hash = "59fdc5559fa1340363b35d0470c753c0e7c87a0c"

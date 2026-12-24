@@ -1,0 +1,8 @@
+name = "gen9.json"
+filename = "gen9.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cd42953cb2e6fc5e-gen9.json"
+hash-format = "sha1"
+hash = "cd42953cb2e6fc5e8d234dbc41c3ac690983cb4a"

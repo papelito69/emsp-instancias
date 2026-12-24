@@ -1,0 +1,8 @@
+name = "glacio_fakemon.json"
+filename = "glacio_fakemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f451b18fafb43550-glacio_fakemon.json"
+hash-format = "sha1"
+hash = "f451b18fafb43550ac4a0b0bc741e81de9800b76"

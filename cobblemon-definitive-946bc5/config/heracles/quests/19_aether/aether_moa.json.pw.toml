@@ -1,0 +1,8 @@
+name = "aether_moa.json"
+filename = "aether_moa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a9685bcb0b9b81af-aether_moa.json"
+hash-format = "sha1"
+hash = "a9685bcb0b9b81af13f13769b6ed5ac66ef92d5f"

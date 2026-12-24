@@ -1,0 +1,8 @@
+name = "forgeconfigapiport.toml"
+filename = "forgeconfigapiport.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/945e388c4165af7a-forgeconfigapiport.toml"
+hash-format = "sha1"
+hash = "945e388c4165af7ad3ffa3bfcd89c1f0ccb14451"

@@ -1,0 +1,8 @@
+name = "aether_portal.json"
+filename = "aether_portal.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/07cf6ba154a59efe-aether_portal.json"
+hash-format = "sha1"
+hash = "07cf6ba154a59efe2dec0104afffc9784f74cb30"

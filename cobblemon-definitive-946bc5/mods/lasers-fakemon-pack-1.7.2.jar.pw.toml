@@ -1,0 +1,12 @@
+name = "lasers-fakemon-pack-1.7.2.jar"
+filename = "lasers-fakemon-pack-1.7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MkY2yZlo/versions/DOxlQtzH/lasers-fakemon-pack-1.7.2.jar"
+hash-format = "sha1"
+hash = "c6f7e59b7fd45ad9c83d132069e5bbb46e48cfeb"
+
+[update.modrinth]
+mod-id = "MkY2yZlo"
+version = "DOxlQtzH"

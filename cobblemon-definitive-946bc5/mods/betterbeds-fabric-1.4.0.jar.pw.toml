@@ -1,0 +1,12 @@
+name = "betterbeds-fabric-1.4.0.jar"
+filename = "betterbeds-fabric-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kKwy3HU9/versions/ZPmX9Uy3/betterbeds-fabric-1.4.0.jar"
+hash-format = "sha1"
+hash = "18bc5c4f40ff6e47d65526a59244c9ea57b83e3f"
+
+[update.modrinth]
+mod-id = "kKwy3HU9"
+version = "ZPmX9Uy3"

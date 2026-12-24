@@ -1,0 +1,8 @@
+name = "captura_tamano.json"
+filename = "captura_tamano.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a39f4232a722e20e-captura_tamano.json"
+hash-format = "sha1"
+hash = "a39f4232a722e20ef17738913a4d06f8327952bb"

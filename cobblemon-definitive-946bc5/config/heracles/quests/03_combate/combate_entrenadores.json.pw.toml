@@ -1,0 +1,8 @@
+name = "combate_entrenadores.json"
+filename = "combate_entrenadores.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/016b4d26fadc72ab-combate_entrenadores.json"
+hash-format = "sha1"
+hash = "016b4d26fadc72ab232979d2d77fcecd52bee46e"

@@ -1,0 +1,8 @@
+name = "aether_customizations.txt"
+filename = "aether_customizations.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b9f71c03578eef75-aether_customizations.txt"
+hash-format = "sha1"
+hash = "b9f71c03578eef752fe3c401112845574529aef1"

@@ -1,0 +1,8 @@
+name = "mercurio_raro.json"
+filename = "mercurio_raro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3b78a20c0285b320-mercurio_raro.json"
+hash-format = "sha1"
+hash = "3b78a20c0285b320325fcda2dd3c1094f86eaed2"

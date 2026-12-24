@@ -1,0 +1,8 @@
+name = "otherside_biomas.json"
+filename = "otherside_biomas.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ac5ade2c86b0cdb9-otherside_biomas.json"
+hash-format = "sha1"
+hash = "ac5ade2c86b0cdb97f4d5f2d7f34d950164f9ee4"

@@ -1,0 +1,8 @@
+name = "kanto_inicio.json"
+filename = "kanto_inicio.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5f9806fee35c7318-kanto_inicio.json"
+hash-format = "sha1"
+hash = "5f9806fee35c73180e2cded5b80cd99d6192ed48"

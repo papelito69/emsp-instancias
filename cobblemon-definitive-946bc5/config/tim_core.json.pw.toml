@@ -1,0 +1,8 @@
+name = "tim_core.json"
+filename = "tim_core.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0f7aeceb4c57d789-tim_core.json"
+hash-format = "sha1"
+hash = "0f7aeceb4c57d789d82b507c6a65d4d20ff70b78"

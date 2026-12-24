@@ -1,0 +1,8 @@
+name = "cobblemon_incubator.json"
+filename = "cobblemon_incubator.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fcb2a1e49cd384c2-cobblemon_incubator.json"
+hash-format = "sha1"
+hash = "fcb2a1e49cd384c266355af2a683c11883929c43"

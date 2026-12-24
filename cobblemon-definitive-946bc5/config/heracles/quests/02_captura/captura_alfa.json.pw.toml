@@ -1,0 +1,8 @@
+name = "captura_alfa.json"
+filename = "captura_alfa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/70e6defaf8bcca9d-captura_alfa.json"
+hash-format = "sha1"
+hash = "70e6defaf8bcca9d104967dd64b0f3bc1db07833"

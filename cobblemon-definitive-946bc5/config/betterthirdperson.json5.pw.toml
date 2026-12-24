@@ -1,0 +1,8 @@
+name = "betterthirdperson.json5"
+filename = "betterthirdperson.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ccc4ce55f817522b-betterthirdperson.json5"
+hash-format = "sha1"
+hash = "ccc4ce55f817522bcb4291c77aad39523a2ee368"

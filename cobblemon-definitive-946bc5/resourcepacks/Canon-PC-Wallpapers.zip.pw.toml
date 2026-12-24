@@ -1,0 +1,12 @@
+name = "Canon PC Wallpapers.zip"
+filename = "Canon PC Wallpapers.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/chI5vWhB/versions/L55EKlrV/Canon%20PC%20Wallpapers.zip"
+hash-format = "sha1"
+hash = "a86b33e6d4f782d4b8d5ae9e0ebfaea68c1746a0"
+
+[update.modrinth]
+mod-id = "chI5vWhB"
+version = "L55EKlrV"

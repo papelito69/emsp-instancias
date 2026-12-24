@@ -1,0 +1,8 @@
+name = "client.yml"
+filename = "client.yml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5a7c0609fbf2e9d2-client.yml"
+hash-format = "sha1"
+hash = "5a7c0609fbf2e9d2dc44718980aad6993a12b8a5"

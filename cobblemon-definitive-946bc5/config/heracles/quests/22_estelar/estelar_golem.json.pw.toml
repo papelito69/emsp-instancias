@@ -1,0 +1,8 @@
+name = "estelar_golem.json"
+filename = "estelar_golem.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/981a299a659856ea-estelar_golem.json"
+hash-format = "sha1"
+hash = "981a299a659856ead53bc3c76ddc8e918ad0a98b"

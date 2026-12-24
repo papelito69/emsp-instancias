@@ -1,0 +1,8 @@
+name = "otherside_armadura.json"
+filename = "otherside_armadura.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e0cbdfc756c0795-otherside_armadura.json"
+hash-format = "sha1"
+hash = "9e0cbdfc756c0795e41731aa8158afb56877d1e3"

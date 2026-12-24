@@ -1,0 +1,8 @@
+name = "distorsion_nexo.json"
+filename = "distorsion_nexo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a5656b21db82fe06-distorsion_nexo.json"
+hash-format = "sha1"
+hash = "a5656b21db82fe06b148d6ad09a3671b224f717a"

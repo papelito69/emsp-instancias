@@ -1,0 +1,8 @@
+name = "continuity.json"
+filename = "continuity.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dcd61957c3ede67c-continuity.json"
+hash-format = "sha1"
+hash = "dcd61957c3ede67c890235ee6615d0f0945118cd"

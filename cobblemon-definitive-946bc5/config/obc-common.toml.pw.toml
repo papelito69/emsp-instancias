@@ -1,0 +1,8 @@
+name = "obc-common.toml"
+filename = "obc-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ed2c25ef48c42457-obc-common.toml"
+hash-format = "sha1"
+hash = "ed2c25ef48c42457899e55970996d3ee02a5fe59"

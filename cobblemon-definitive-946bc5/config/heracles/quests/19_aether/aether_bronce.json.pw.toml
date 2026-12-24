@@ -1,0 +1,8 @@
+name = "aether_bronce.json"
+filename = "aether_bronce.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/71d463e39c0f4526-aether_bronce.json"
+hash-format = "sha1"
+hash = "71d463e39c0f45262c8783ce55daf90911a56b7b"

@@ -1,0 +1,8 @@
+name = "base_mochila.json"
+filename = "base_mochila.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8cc099ee12262bf2-base_mochila.json"
+hash-format = "sha1"
+hash = "8cc099ee12262bf2188eac6bde9582143c114d4e"

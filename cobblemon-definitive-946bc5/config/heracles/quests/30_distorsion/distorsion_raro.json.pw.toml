@@ -1,0 +1,8 @@
+name = "distorsion_raro.json"
+filename = "distorsion_raro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/257e6e4d455d11ae-distorsion_raro.json"
+hash-format = "sha1"
+hash = "257e6e4d455d11ae267941db65ae9f09eb4affdb"

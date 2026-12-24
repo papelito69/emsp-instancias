@@ -1,0 +1,8 @@
+name = "mundo_fakemon.json"
+filename = "mundo_fakemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ae5bca81eb2f0a1a-mundo_fakemon.json"
+hash-format = "sha1"
+hash = "ae5bca81eb2f0a1a84513f800fb98b4941e9b133"

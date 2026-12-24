@@ -1,0 +1,8 @@
+name = "pokemon.json"
+filename = "pokemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3a4b9edf6c196084-pokemon.json"
+hash-format = "sha1"
+hash = "3a4b9edf6c196084f43c8a6a3071d3bd41572a0e"

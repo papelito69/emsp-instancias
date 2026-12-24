@@ -1,0 +1,8 @@
+name = "mundo_ciudad.json"
+filename = "mundo_ciudad.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/85dd6d54c314f711-mundo_ciudad.json"
+hash-format = "sha1"
+hash = "85dd6d54c314f7119fec8134c8b1af89f708a4d8"

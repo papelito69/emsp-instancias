@@ -1,0 +1,8 @@
+name = "distorsion_cueva.json"
+filename = "distorsion_cueva.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/96d8f5d857e66477-distorsion_cueva.json"
+hash-format = "sha1"
+hash = "96d8f5d857e66477b24a351520b2ef708982bd33"

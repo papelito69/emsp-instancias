@@ -1,0 +1,8 @@
+name = "kalos_liga.json"
+filename = "kalos_liga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/26801f8351be9ab7-kalos_liga.json"
+hash-format = "sha1"
+hash = "26801f8351be9ab7e2b6b0b80cac14a83389828a"

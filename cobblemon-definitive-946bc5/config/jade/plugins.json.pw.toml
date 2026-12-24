@@ -1,0 +1,8 @@
+name = "plugins.json"
+filename = "plugins.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/80702a024d7f2825-plugins.json"
+hash-format = "sha1"
+hash = "80702a024d7f282572eeabb418684fd9f3ec45a0"

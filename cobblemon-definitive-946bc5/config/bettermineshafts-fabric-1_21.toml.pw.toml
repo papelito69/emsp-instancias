@@ -1,0 +1,8 @@
+name = "bettermineshafts-fabric-1_21.toml"
+filename = "bettermineshafts-fabric-1_21.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/10ed3ebb8f0798c7-bettermineshafts-fabric-1_21.toml"
+hash-format = "sha1"
+hash = "10ed3ebb8f0798c7a148af56256f8a05cf99c1a2"

@@ -1,0 +1,8 @@
+name = "teselia_burgh.json"
+filename = "teselia_burgh.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3f531576f0f1228a-teselia_burgh.json"
+hash-format = "sha1"
+hash = "3f531576f0f1228a13096b252de71c26db8ee765"

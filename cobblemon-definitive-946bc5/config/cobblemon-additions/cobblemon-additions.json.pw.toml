@@ -1,0 +1,8 @@
+name = "cobblemon-additions.json"
+filename = "cobblemon-additions.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e4533511f3f89fb4-cobblemon-additions.json"
+hash-format = "sha1"
+hash = "e4533511f3f89fb42ebac4acdb9a9b2791886a94"

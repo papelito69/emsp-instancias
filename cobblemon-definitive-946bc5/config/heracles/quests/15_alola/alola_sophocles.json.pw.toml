@@ -1,0 +1,8 @@
+name = "alola_sophocles.json"
+filename = "alola_sophocles.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3aa32cbdabfd6ae6-alola_sophocles.json"
+hash-format = "sha1"
+hash = "3aa32cbdabfd6ae665a807ae828d58de1667c174"

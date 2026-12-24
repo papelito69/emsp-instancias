@@ -1,0 +1,8 @@
+name = "spawn_notification.json"
+filename = "spawn_notification.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f2e6d6280dca9b1b-spawn_notification.json"
+hash-format = "sha1"
+hash = "f2e6d6280dca9b1bc39a0412957896cb472d5509"

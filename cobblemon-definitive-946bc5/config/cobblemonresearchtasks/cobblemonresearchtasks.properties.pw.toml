@@ -1,0 +1,8 @@
+name = "cobblemonresearchtasks.properties"
+filename = "cobblemonresearchtasks.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6fdb447348e8408c-cobblemonresearchtasks.properties"
+hash-format = "sha1"
+hash = "6fdb447348e8408c08b0f070fd6af4da45f6b715"

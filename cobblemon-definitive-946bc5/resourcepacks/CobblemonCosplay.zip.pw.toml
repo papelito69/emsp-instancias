@@ -1,0 +1,12 @@
+name = "CobblemonCosplay.zip"
+filename = "CobblemonCosplay.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5cow1bP4/versions/hpBzUlro/CobblemonCosplay.zip"
+hash-format = "sha1"
+hash = "b80fbeec80f7c1430bf79b9012e9f95d68478ef2"
+
+[update.modrinth]
+mod-id = "5cow1bP4"
+version = "hpBzUlro"

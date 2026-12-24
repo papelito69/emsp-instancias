@@ -1,0 +1,8 @@
+name = "end_dragon.json"
+filename = "end_dragon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/151039ebc627dac3-end_dragon.json"
+hash-format = "sha1"
+hash = "151039ebc627dac3ce90ee881f2552b39301bc4a"

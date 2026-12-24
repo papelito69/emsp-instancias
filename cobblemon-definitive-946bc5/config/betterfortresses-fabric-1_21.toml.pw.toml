@@ -1,0 +1,8 @@
+name = "betterfortresses-fabric-1_21.toml"
+filename = "betterfortresses-fabric-1_21.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bfdf06660a4a3f39-betterfortresses-fabric-1_21.toml"
+hash-format = "sha1"
+hash = "bfdf06660a4a3f3905f008643632c9cce5dba9c6"

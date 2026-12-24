@@ -1,0 +1,8 @@
+name = "pastureloot-overrides.toml"
+filename = "pastureloot-overrides.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e435128a9f7efc1d-pastureloot-overrides.toml"
+hash-format = "sha1"
+hash = "e435128a9f7efc1d7f0155d04898a6ee563f1fa0"

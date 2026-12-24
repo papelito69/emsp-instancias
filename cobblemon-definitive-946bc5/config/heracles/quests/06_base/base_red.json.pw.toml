@@ -1,0 +1,8 @@
+name = "base_red.json"
+filename = "base_red.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5c4fc228bd6bb8db-base_red.json"
+hash-format = "sha1"
+hash = "5c4fc228bd6bb8db72ec1cb2276ec6afea857b27"

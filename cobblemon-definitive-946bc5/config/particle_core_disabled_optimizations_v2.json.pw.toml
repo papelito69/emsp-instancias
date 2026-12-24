@@ -1,0 +1,8 @@
+name = "particle_core_disabled_optimizations_v2.json"
+filename = "particle_core_disabled_optimizations_v2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ad40f183930c3de7-particle_core_disabled_optimizations_v2.json"
+hash-format = "sha1"
+hash = "ad40f183930c3de707a341869a4a3ca2916caae8"

@@ -1,0 +1,8 @@
+name = "otherside_raro.json"
+filename = "otherside_raro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a33a5144b66b9a32-otherside_raro.json"
+hash-format = "sha1"
+hash = "a33a5144b66b9a32275a3244a7e47d81b550506c"

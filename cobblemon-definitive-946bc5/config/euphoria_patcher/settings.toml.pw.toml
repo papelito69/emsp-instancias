@@ -1,0 +1,8 @@
+name = "settings.toml"
+filename = "settings.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/33b6ef799dd05c32-settings.toml"
+hash-format = "sha1"
+hash = "33b6ef799dd05c32e1b837d977c874c0923d3b26"

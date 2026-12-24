@@ -1,0 +1,8 @@
+name = "aether_plata.json"
+filename = "aether_plata.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d47eacfa283a7a55-aether_plata.json"
+hash-format = "sha1"
+hash = "d47eacfa283a7a55c03fad8573dfdca238325ba3"

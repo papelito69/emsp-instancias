@@ -1,0 +1,12 @@
+name = "Platform-fabric-1.21.1-1.4.2.jar"
+filename = "Platform-fabric-1.21.1-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/i6fiqm5y/versions/UBpoaJQa/Platform-fabric-1.21.1-1.4.2.jar"
+hash-format = "sha1"
+hash = "36fd15b38b7e08f3702250864fd2808c0b976bd4"
+
+[update.modrinth]
+mod-id = "i6fiqm5y"
+version = "UBpoaJQa"

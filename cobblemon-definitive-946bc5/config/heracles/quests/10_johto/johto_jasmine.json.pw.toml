@@ -1,0 +1,8 @@
+name = "johto_jasmine.json"
+filename = "johto_jasmine.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/78310021d41ac601-johto_jasmine.json"
+hash-format = "sha1"
+hash = "78310021d41ac60149157913acadc36c3295e003"

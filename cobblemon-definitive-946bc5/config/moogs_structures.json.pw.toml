@@ -1,0 +1,8 @@
+name = "moogs_structures.json"
+filename = "moogs_structures.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/26b82b685f5ef33d-moogs_structures.json"
+hash-format = "sha1"
+hash = "26b82b685f5ef33daf2c1fe497b96a9949e25e10"

@@ -1,0 +1,8 @@
+name = "itemframes.json"
+filename = "itemframes.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7e35c4322521052b-itemframes.json"
+hash-format = "sha1"
+hash = "7e35c4322521052b03d40a80d63818584bbb688f"

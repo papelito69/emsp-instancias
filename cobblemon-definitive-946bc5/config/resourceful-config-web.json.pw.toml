@@ -1,0 +1,8 @@
+name = "resourceful-config-web.json"
+filename = "resourceful-config-web.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5a873b64878d278c-resourceful-config-web.json"
+hash-format = "sha1"
+hash = "5a873b64878d278cc75981325dbf4c0a01e34d02"

@@ -1,0 +1,8 @@
+name = "cobblemon_smartphone.json"
+filename = "cobblemon_smartphone.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/303d2963ebef4dcc-cobblemon_smartphone.json"
+hash-format = "sha1"
+hash = "303d2963ebef4dcc06497e5443df7aa68d0b3fe5"

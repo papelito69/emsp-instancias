@@ -1,0 +1,8 @@
+name = "sodium-fingerprint.json"
+filename = "sodium-fingerprint.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d4c8b0baf089b4c3-sodium-fingerprint.json"
+hash-format = "sha1"
+hash = "d4c8b0baf089b4c3bce2496ca158b54c7668173a"

@@ -1,0 +1,8 @@
+name = "conditions.json5"
+filename = "conditions.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9acd237644d7437c-conditions.json5"
+hash-format = "sha1"
+hash = "9acd237644d7437c4abae514aaa5234363ebe003"

@@ -1,0 +1,8 @@
+name = "etf_warnings.json"
+filename = "etf_warnings.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1573fc320a363b30-etf_warnings.json"
+hash-format = "sha1"
+hash = "1573fc320a363b30a1a5e4cae1d4596ec177085d"

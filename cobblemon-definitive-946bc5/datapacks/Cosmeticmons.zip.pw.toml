@@ -1,0 +1,12 @@
+name = "Cosmeticmons.zip"
+filename = "Cosmeticmons.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tMqAPQrZ/versions/EXIL3vF0/Cosmeticmons.zip"
+hash-format = "sha1"
+hash = "f2fc8aab78d571059de3ec0157215333d8653145"
+
+[update.modrinth]
+mod-id = "tMqAPQrZ"
+version = "EXIL3vF0"

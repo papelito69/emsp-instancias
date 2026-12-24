@@ -1,0 +1,8 @@
+name = "aether_ciudadela.json"
+filename = "aether_ciudadela.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b5136bd5d30e0e00-aether_ciudadela.json"
+hash-format = "sha1"
+hash = "b5136bd5d30e0e00eb2e50bb3708ad28d3b0a208"

@@ -1,0 +1,8 @@
+name = "otherside_templo.json"
+filename = "otherside_templo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b8a27f6a0fbc612c-otherside_templo.json"
+hash-format = "sha1"
+hash = "b8a27f6a0fbc612c8aff687a8da8c78f2fc4a0dc"

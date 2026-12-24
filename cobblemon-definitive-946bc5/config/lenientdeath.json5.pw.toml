@@ -1,0 +1,8 @@
+name = "lenientdeath.json5"
+filename = "lenientdeath.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1db1dc9229e898f3-lenientdeath.json5"
+hash-format = "sha1"
+hash = "1db1dc9229e898f3105bef5560f79f5e1ab5c9f5"

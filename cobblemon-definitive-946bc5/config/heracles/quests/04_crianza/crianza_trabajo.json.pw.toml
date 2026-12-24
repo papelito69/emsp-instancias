@@ -1,0 +1,8 @@
+name = "crianza_trabajo.json"
+filename = "crianza_trabajo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ae3920c39326e5a6-crianza_trabajo.json"
+hash-format = "sha1"
+hash = "ae3920c39326e5a65e4453db943b8e5830311c7a"

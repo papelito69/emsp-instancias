@@ -1,0 +1,8 @@
+name = "nethermap.toml"
+filename = "nethermap.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e832116752b099fb-nethermap.toml"
+hash-format = "sha1"
+hash = "e832116752b099fb599a88b3e26899454621de34"

@@ -1,0 +1,8 @@
+name = "lambdynlights.toml"
+filename = "lambdynlights.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f1802304ca2baab1-lambdynlights.toml"
+hash-format = "sha1"
+hash = "f1802304ca2baab1cf4018c25267c203846fe7c2"

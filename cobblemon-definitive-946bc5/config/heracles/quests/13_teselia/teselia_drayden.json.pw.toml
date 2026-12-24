@@ -1,0 +1,8 @@
+name = "teselia_drayden.json"
+filename = "teselia_drayden.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5ca6b4cb8b0783de-teselia_drayden.json"
+hash-format = "sha1"
+hash = "5ca6b4cb8b0783de3b001aa24e60dbd9ce6597ae"

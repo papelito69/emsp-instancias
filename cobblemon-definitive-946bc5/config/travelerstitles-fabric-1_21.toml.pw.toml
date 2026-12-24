@@ -1,0 +1,8 @@
+name = "travelerstitles-fabric-1_21.toml"
+filename = "travelerstitles-fabric-1_21.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6d6a049add7bc90c-travelerstitles-fabric-1_21.toml"
+hash-format = "sha1"
+hash = "6d6a049add7bc90c48443050507fcf3c1ba63027"

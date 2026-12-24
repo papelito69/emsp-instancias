@@ -1,0 +1,8 @@
+name = "abejas_santuario.json"
+filename = "abejas_santuario.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/76189fb860ea5979-abejas_santuario.json"
+hash-format = "sha1"
+hash = "76189fb860ea597990ae941d60008f973b412a8e"

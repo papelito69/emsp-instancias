@@ -1,0 +1,8 @@
+name = "end_portal.json"
+filename = "end_portal.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/068fd1de4055270f-end_portal.json"
+hash-format = "sha1"
+hash = "068fd1de4055270fc3909f173020c3625c1d5357"

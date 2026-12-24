@@ -1,0 +1,8 @@
+name = "moreculling.toml"
+filename = "moreculling.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0700962f9731f2c9-moreculling.toml"
+hash-format = "sha1"
+hash = "0700962f9731f2c9689263e6c25db710668c6df4"

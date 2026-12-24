@@ -1,0 +1,8 @@
+name = "interactic.json5"
+filename = "interactic.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ef3e4268a64a9f6a-interactic.json5"
+hash-format = "sha1"
+hash = "ef3e4268a64a9f6a3c5db3c57cbc68f09ccaa928"

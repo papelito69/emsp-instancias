@@ -1,0 +1,8 @@
+name = "mundo_mazmorras.json"
+filename = "mundo_mazmorras.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d05678efe2a3c7b8-mundo_mazmorras.json"
+hash-format = "sha1"
+hash = "d05678efe2a3c7b8d8fa4b719ed8a5b55b59d920"

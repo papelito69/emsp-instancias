@@ -1,0 +1,12 @@
+name = "repurposed_structures-7.5.22+1.21.1-fabric.jar"
+filename = "repurposed_structures-7.5.22+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/muf0XoRe/versions/JRMMCb1O/repurposed_structures-7.5.22%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "5cd080074996fbb0abdf1549bab5669094e73f69"
+
+[update.modrinth]
+mod-id = "muf0XoRe"
+version = "JRMMCb1O"

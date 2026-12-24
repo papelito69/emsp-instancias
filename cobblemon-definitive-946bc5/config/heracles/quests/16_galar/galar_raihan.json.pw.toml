@@ -1,0 +1,8 @@
+name = "galar_raihan.json"
+filename = "galar_raihan.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/92081f2cc519d592-galar_raihan.json"
+hash-format = "sha1"
+hash = "92081f2cc519d592912ca4282150649f2b6bbc5f"

@@ -1,0 +1,8 @@
+name = "eternal_starlight.json"
+filename = "eternal_starlight.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a2abcab929b45cfe-eternal_starlight.json"
+hash-format = "sha1"
+hash = "a2abcab929b45cfe86443f0d3b7a18064d89c19b"

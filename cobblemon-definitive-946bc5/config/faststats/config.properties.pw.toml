@@ -1,0 +1,8 @@
+name = "config.properties"
+filename = "config.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f1f45654bfaadf44-config.properties"
+hash-format = "sha1"
+hash = "f1f45654bfaadf440453097e9fe53dcb6127fbde"

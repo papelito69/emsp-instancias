@@ -1,0 +1,8 @@
+name = "keybinds.yml"
+filename = "keybinds.yml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/eac47adf13f5af7d-keybinds.yml"
+hash-format = "sha1"
+hash = "eac47adf13f5af7d2f835d1a5bc8cef284e3fe24"

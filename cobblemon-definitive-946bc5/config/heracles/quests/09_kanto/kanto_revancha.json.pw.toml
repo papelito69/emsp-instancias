@@ -1,0 +1,8 @@
+name = "kanto_revancha.json"
+filename = "kanto_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/257dd25f6749804b-kanto_revancha.json"
+hash-format = "sha1"
+hash = "257dd25f6749804b93e89ec89edb452d5a63ffd0"

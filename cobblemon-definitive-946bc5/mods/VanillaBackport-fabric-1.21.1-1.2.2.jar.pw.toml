@@ -1,0 +1,12 @@
+name = "VanillaBackport-fabric-1.21.1-1.2.2.jar"
+filename = "VanillaBackport-fabric-1.21.1-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6xwxDTgf/versions/pdLJZwZ1/VanillaBackport-fabric-1.21.1-1.2.2.jar"
+hash-format = "sha1"
+hash = "acbe2ddd1425fe608cab0cd0b9e7848c4293545a"
+
+[update.modrinth]
+mod-id = "6xwxDTgf"
+version = "pdLJZwZ1"

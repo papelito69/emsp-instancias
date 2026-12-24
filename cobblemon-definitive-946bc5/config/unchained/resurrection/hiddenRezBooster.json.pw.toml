@@ -1,0 +1,8 @@
+name = "hiddenRezBooster.json"
+filename = "hiddenRezBooster.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/54623e0165708b82-hiddenRezBooster.json"
+hash-format = "sha1"
+hash = "54623e0165708b8212dea0499beedc1ccff34da9"

@@ -1,0 +1,8 @@
+name = "default_radar_categories_client.json"
+filename = "default_radar_categories_client.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e058f3dfac7d6a34-default_radar_categories_client.json"
+hash-format = "sha1"
+hash = "e058f3dfac7d6a3441196628f1aa93616721ecce"

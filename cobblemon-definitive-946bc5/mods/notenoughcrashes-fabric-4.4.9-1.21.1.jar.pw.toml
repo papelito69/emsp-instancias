@@ -1,0 +1,12 @@
+name = "notenoughcrashes-fabric-4.4.9+1.21.1.jar"
+filename = "notenoughcrashes-fabric-4.4.9+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yM94ont6/versions/gR0LY1dB/notenoughcrashes-fabric-4.4.9%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "0de122f1e94b85308bcecb0ebc40ac48c13367a9"
+
+[update.modrinth]
+mod-id = "yM94ont6"
+version = "gR0LY1dB"

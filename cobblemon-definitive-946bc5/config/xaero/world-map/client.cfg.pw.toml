@@ -1,0 +1,8 @@
+name = "client.cfg"
+filename = "client.cfg"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/27b70648a1bccd05-client.cfg"
+hash-format = "sha1"
+hash = "27b70648a1bccd0561ae94c0a1a978f283893dea"

@@ -1,0 +1,8 @@
+name = "server.toml"
+filename = "server.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9792013d53966df5-server.toml"
+hash-format = "sha1"
+hash = "9792013d53966df57e1ea6baae8e66ef6db9e330"

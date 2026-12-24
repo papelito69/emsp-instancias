@@ -1,0 +1,8 @@
+name = "combate_torre.json"
+filename = "combate_torre.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/84a353e3785649ad-combate_torre.json"
+hash-format = "sha1"
+hash = "84a353e3785649ad831f3008fb90875dea866390"

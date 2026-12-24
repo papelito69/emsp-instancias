@@ -1,0 +1,8 @@
+name = "ctov.json"
+filename = "ctov.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f18743ba249ce444-ctov.json"
+hash-format = "sha1"
+hash = "f18743ba249ce4447035d291544f43bd719b1ded"

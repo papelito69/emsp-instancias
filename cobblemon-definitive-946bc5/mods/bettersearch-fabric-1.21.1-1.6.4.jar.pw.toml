@@ -1,0 +1,12 @@
+name = "bettersearch-fabric-1.21.1-1.6.4.jar"
+filename = "bettersearch-fabric-1.21.1-1.6.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/URxm65AM/versions/OItGJPzu/bettersearch-fabric-1.21.1-1.6.4.jar"
+hash-format = "sha1"
+hash = "dbb7f2b460942da32180534ac348f2195344d025"
+
+[update.modrinth]
+mod-id = "URxm65AM"
+version = "OItGJPzu"

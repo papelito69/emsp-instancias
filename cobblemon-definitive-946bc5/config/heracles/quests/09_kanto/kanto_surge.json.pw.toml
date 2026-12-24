@@ -1,0 +1,8 @@
+name = "kanto_surge.json"
+filename = "kanto_surge.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1c182983da271514-kanto_surge.json"
+hash-format = "sha1"
+hash = "1c182983da27151462e48586729f7af80fcabdd1"

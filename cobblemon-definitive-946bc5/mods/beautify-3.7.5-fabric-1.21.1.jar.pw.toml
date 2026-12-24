@@ -1,0 +1,12 @@
+name = "beautify-3.7.5-fabric+1.21.1.jar"
+filename = "beautify-3.7.5-fabric+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DhSSvaxs/versions/jvXuxWAz/beautify-3.7.5-fabric%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "9b29d03bc614042c6b58f3377c4c094a12753d20"
+
+[update.modrinth]
+mod-id = "DhSSvaxs"
+version = "jvXuxWAz"

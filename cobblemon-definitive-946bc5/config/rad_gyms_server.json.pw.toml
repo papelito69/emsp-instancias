@@ -1,0 +1,8 @@
+name = "rad_gyms_server.json"
+filename = "rad_gyms_server.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/070596f040745723-rad_gyms_server.json"
+hash-format = "sha1"
+hash = "070596f04074572355a93127ea317cb7f570a15b"

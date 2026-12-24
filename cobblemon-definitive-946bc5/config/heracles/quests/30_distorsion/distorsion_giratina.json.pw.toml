@@ -1,0 +1,8 @@
+name = "distorsion_giratina.json"
+filename = "distorsion_giratina.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8e7829132cd3bfd3-distorsion_giratina.json"
+hash-format = "sha1"
+hash = "8e7829132cd3bfd3e92aac7da2f805acb5c6c5fb"

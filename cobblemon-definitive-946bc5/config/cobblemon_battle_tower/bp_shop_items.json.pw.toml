@@ -1,0 +1,8 @@
+name = "bp_shop_items.json"
+filename = "bp_shop_items.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/387779f3a41861b9-bp_shop_items.json"
+hash-format = "sha1"
+hash = "387779f3a41861b9f9d96cb236bdf73a535ffe32"

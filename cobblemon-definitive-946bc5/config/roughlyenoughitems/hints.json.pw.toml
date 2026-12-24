@@ -1,0 +1,8 @@
+name = "hints.json"
+filename = "hints.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/65364d18e2d0a49a-hints.json"
+hash-format = "sha1"
+hash = "65364d18e2d0a49a49ac08eb8945b8ae06b1fbc5"

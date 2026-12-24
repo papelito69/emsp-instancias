@@ -1,0 +1,8 @@
+name = "sophisticatedcore-common.toml"
+filename = "sophisticatedcore-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e422d35c5898a42c-sophisticatedcore-common.toml"
+hash-format = "sha1"
+hash = "e422d35c5898a42c010ba2b046617ce09c5418e5"

@@ -1,0 +1,8 @@
+name = "estelar_portal.json"
+filename = "estelar_portal.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3390b3751b57e911-estelar_portal.json"
+hash-format = "sha1"
+hash = "3390b3751b57e91110d6fc5de48309f49e147b93"

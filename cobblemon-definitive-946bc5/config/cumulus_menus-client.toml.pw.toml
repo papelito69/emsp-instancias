@@ -1,0 +1,8 @@
+name = "cumulus_menus-client.toml"
+filename = "cumulus_menus-client.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c968c54265e8db5a-cumulus_menus-client.toml"
+hash-format = "sha1"
+hash = "c968c54265e8db5ac0498566f535ae01603d011f"

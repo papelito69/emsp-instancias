@@ -1,0 +1,8 @@
+name = "combate_radgyms.json"
+filename = "combate_radgyms.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/97b988820e690c3a-combate_radgyms.json"
+hash-format = "sha1"
+hash = "97b988820e690c3a401d6a81a7febf9d59c0c38c"

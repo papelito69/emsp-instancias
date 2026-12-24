@@ -1,0 +1,8 @@
+name = "sinnoh_roark.json"
+filename = "sinnoh_roark.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/76c448171c98e423-sinnoh_roark.json"
+hash-format = "sha1"
+hash = "76c448171c98e4233d2695fc1da9c6c20ab1c799"

@@ -1,0 +1,8 @@
+name = "estelar_raro.json"
+filename = "estelar_raro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4afb049022daed27-estelar_raro.json"
+hash-format = "sha1"
+hash = "4afb049022daed27ca827aaa0f6dffcfca554e3d"

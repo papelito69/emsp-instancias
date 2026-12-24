@@ -1,0 +1,8 @@
+name = "nether_bastion.json"
+filename = "nether_bastion.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1287c890f3fef0b7-nether_bastion.json"
+hash-format = "sha1"
+hash = "1287c890f3fef0b715e4e10178029b33b6356f4c"

@@ -1,0 +1,8 @@
+name = "itemusage.json"
+filename = "itemusage.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/906c4333b2dc3e73-itemusage.json"
+hash-format = "sha1"
+hash = "906c4333b2dc3e737ff44428f0afe6db0a8b062b"

@@ -1,0 +1,8 @@
+name = "scholars_lens.json"
+filename = "scholars_lens.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b4cb913ce1120e67-scholars_lens.json"
+hash-format = "sha1"
+hash = "b4cb913ce1120e679e072e4a0e234538aab2887c"

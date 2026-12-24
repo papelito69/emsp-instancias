@@ -1,0 +1,8 @@
+name = "excluded_moves_from_tmtr_learning.json"
+filename = "excluded_moves_from_tmtr_learning.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/97d170e1550eee4a-excluded_moves_from_tmtr_learning.json"
+hash-format = "sha1"
+hash = "97d170e1550eee4afc0af065b78cda302a97674c"

@@ -1,0 +1,8 @@
+name = "estelar_ojo.json"
+filename = "estelar_ojo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f19079564912f576-estelar_ojo.json"
+hash-format = "sha1"
+hash = "f19079564912f576f3dbea45434192d6c12e615f"

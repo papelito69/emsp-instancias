@@ -1,0 +1,12 @@
+name = "zconfig-1.0.0+1.21.x.jar"
+filename = "zconfig-1.0.0+1.21.x.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4qmvXRB9/versions/yD19P1nG/zconfig-1.0.0%2B1.21.x.jar"
+hash-format = "sha1"
+hash = "cb9fe03e6f64b900317d7edf305c1d7d43412a60"
+
+[update.modrinth]
+mod-id = "4qmvXRB9"
+version = "yD19P1nG"

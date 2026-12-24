@@ -1,0 +1,8 @@
+name = "outbreaks_config.json"
+filename = "outbreaks_config.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ea2a716f96d7fe7e-outbreaks_config.json"
+hash-format = "sha1"
+hash = "ea2a716f96d7fe7e50a4f0386171ba180b42b23b"

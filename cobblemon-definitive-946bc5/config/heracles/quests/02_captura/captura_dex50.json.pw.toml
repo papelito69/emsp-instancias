@@ -1,0 +1,8 @@
+name = "captura_dex50.json"
+filename = "captura_dex50.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6e5ce52ee6ccefad-captura_dex50.json"
+hash-format = "sha1"
+hash = "6e5ce52ee6ccefad71c02294e95edd805c99ea0d"

@@ -1,0 +1,8 @@
+name = "kanto_erika.json"
+filename = "kanto_erika.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/83e9a683461bf31d-kanto_erika.json"
+hash-format = "sha1"
+hash = "83e9a683461bf31d85db4dd5b16a69b0a740ebc2"

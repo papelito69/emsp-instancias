@@ -1,0 +1,8 @@
+name = "mercurio_solar.json"
+filename = "mercurio_solar.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4b9545d8b8794a71-mercurio_solar.json"
+hash-format = "sha1"
+hash = "4b9545d8b8794a71b72a06b11bc30b2a1d01c116"

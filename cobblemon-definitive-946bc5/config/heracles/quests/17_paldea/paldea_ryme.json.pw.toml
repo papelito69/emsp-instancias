@@ -1,0 +1,8 @@
+name = "paldea_ryme.json"
+filename = "paldea_ryme.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/881ce5d8b4796edd-paldea_ryme.json"
+hash-format = "sha1"
+hash = "881ce5d8b4796edd2773c0f8ce757638fd6fd63a"

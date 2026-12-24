@@ -1,0 +1,8 @@
+name = "galar_piers.json"
+filename = "galar_piers.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c779b278d766d4fa-galar_piers.json"
+hash-format = "sha1"
+hash = "c779b278d766d4fadc615abeb29749ebc6b121c4"

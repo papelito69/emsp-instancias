@@ -1,0 +1,8 @@
+name = "venus_pygro.json"
+filename = "venus_pygro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/db14842768676b11-venus_pygro.json"
+hash-format = "sha1"
+hash = "db14842768676b111e8e40db01bea04eebcca6c5"

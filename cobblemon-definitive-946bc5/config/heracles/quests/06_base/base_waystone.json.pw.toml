@@ -1,0 +1,8 @@
+name = "base_waystone.json"
+filename = "base_waystone.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/120bf295876b1554-base_waystone.json"
+hash-format = "sha1"
+hash = "120bf295876b1554b0038cab92316408a67b46f1"

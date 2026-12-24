@@ -1,0 +1,8 @@
+name = "galar_revancha.json"
+filename = "galar_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/66cad437b8edce63-galar_revancha.json"
+hash-format = "sha1"
+hash = "66cad437b8edce6301d60540af244033fe6d4cc8"

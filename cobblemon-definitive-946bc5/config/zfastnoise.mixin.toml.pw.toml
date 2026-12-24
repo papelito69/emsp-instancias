@@ -1,0 +1,8 @@
+name = "zfastnoise.mixin.toml"
+filename = "zfastnoise.mixin.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f23f3f7f40212407-zfastnoise.mixin.toml"
+hash-format = "sha1"
+hash = "f23f3f7f4021240788f583b61f948391dabbc7e7"

@@ -1,0 +1,8 @@
+name = "paldea_revancha.json"
+filename = "paldea_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/86e3afe9860e06ac-paldea_revancha.json"
+hash-format = "sha1"
+hash = "86e3afe9860e06ac4d70668fae720da125d79294"

@@ -1,0 +1,8 @@
+name = "zoomify.json"
+filename = "zoomify.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d9a9878c8753f258-zoomify.json"
+hash-format = "sha1"
+hash = "d9a9878c8753f2580a0b43eb6afd7c6dfec31902"

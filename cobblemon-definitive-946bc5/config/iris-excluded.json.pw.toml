@@ -1,0 +1,8 @@
+name = "iris-excluded.json"
+filename = "iris-excluded.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/20bd3420b5c91140-iris-excluded.json"
+hash-format = "sha1"
+hash = "20bd3420b5c911402ac289c154b56ac1dd8f84ba"

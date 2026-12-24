@@ -1,0 +1,8 @@
+name = "carved_wood-common.json"
+filename = "carved_wood-common.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a882a3655f75304e-carved_wood-common.json"
+hash-format = "sha1"
+hash = "a882a3655f75304eb7d19f2bf12b6c9021b8ce22"

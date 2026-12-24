@@ -1,0 +1,8 @@
+name = "immediatelyfast.json"
+filename = "immediatelyfast.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9005fdfb4eeaa64c-immediatelyfast.json"
+hash-format = "sha1"
+hash = "9005fdfb4eeaa64cf158b244b263aa5347d03db0"

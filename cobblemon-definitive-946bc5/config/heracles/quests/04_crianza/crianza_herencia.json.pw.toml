@@ -1,0 +1,8 @@
+name = "crianza_herencia.json"
+filename = "crianza_herencia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a29f2bbe6f4c3c5a-crianza_herencia.json"
+hash-format = "sha1"
+hash = "a29f2bbe6f4c3c5a0ed1800a6b1a7097acd80980"

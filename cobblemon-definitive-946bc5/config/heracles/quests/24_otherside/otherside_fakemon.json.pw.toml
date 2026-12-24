@@ -1,0 +1,8 @@
+name = "otherside_fakemon.json"
+filename = "otherside_fakemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/68560f3e19dea0e6-otherside_fakemon.json"
+hash-format = "sha1"
+hash = "68560f3e19dea0e6b4d256433b6c5667ce0ef769"

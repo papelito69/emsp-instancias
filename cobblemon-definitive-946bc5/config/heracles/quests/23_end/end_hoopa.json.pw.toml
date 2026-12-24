@@ -1,0 +1,8 @@
+name = "end_hoopa.json"
+filename = "end_hoopa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7cdc13d757d6277b-end_hoopa.json"
+hash-format = "sha1"
+hash = "7cdc13d757d6277bb6a76c0944de822acd292d0a"

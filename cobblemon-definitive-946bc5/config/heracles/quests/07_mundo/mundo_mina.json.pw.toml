@@ -1,0 +1,8 @@
+name = "mundo_mina.json"
+filename = "mundo_mina.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ca20ca631435ec27-mundo_mina.json"
+hash-format = "sha1"
+hash = "ca20ca631435ec27f3a0149f8f88e49b35291765"

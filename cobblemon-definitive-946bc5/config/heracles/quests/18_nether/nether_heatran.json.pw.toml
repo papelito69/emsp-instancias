@@ -1,0 +1,8 @@
+name = "nether_heatran.json"
+filename = "nether_heatran.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/26d7b7e6348734df-nether_heatran.json"
+hash-format = "sha1"
+hash = "26d7b7e6348734df21aec761acd94eee1ea47e53"

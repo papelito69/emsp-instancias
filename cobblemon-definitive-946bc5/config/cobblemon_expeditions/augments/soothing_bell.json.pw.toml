@@ -1,0 +1,8 @@
+name = "soothing_bell.json"
+filename = "soothing_bell.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/19a5840de0b72b7f-soothing_bell.json"
+hash-format = "sha1"
+hash = "19a5840de0b72b7f63cf19551c1de8f3ecc5af22"

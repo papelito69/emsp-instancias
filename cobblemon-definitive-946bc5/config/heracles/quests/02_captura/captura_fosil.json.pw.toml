@@ -1,0 +1,8 @@
+name = "captura_fosil.json"
+filename = "captura_fosil.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3f2a7d6be73205a9-captura_fosil.json"
+hash-format = "sha1"
+hash = "3f2a7d6be73205a9339d4df0dd3c2c25f6a21be8"

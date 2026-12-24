@@ -1,0 +1,8 @@
+name = "bank.json"
+filename = "bank.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e97c39cdf28a9390-bank.json"
+hash-format = "sha1"
+hash = "e97c39cdf28a9390e9b8dcbb229dbd94b404020e"

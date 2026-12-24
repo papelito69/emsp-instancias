@@ -1,0 +1,8 @@
+name = "crianza_huevo.json"
+filename = "crianza_huevo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5554eaff6d342e17-crianza_huevo.json"
+hash-format = "sha1"
+hash = "5554eaff6d342e17889ef2a4530fe5ff647d98c0"

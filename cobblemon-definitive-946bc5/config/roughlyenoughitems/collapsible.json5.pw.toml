@@ -1,0 +1,8 @@
+name = "collapsible.json5"
+filename = "collapsible.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d3ddda466e4e5fb9-collapsible.json5"
+hash-format = "sha1"
+hash = "d3ddda466e4e5fb9048711c0424c8970d474fc7c"

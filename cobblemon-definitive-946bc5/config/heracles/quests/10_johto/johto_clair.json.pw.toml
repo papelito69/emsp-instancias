@@ -1,0 +1,8 @@
+name = "johto_clair.json"
+filename = "johto_clair.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c23d64df6541646a-johto_clair.json"
+hash-format = "sha1"
+hash = "c23d64df6541646a41156ef357748f99a892d5b3"

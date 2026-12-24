@@ -1,0 +1,8 @@
+name = "aether_oro.json"
+filename = "aether_oro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b16484c271cda4b4-aether_oro.json"
+hash-format = "sha1"
+hash = "b16484c271cda4b47eb0f27e1d932f74f5f43de8"

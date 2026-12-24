@@ -1,0 +1,8 @@
+name = "modernfix-mixins.properties"
+filename = "modernfix-mixins.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d7843dbdb9bbb82d-modernfix-mixins.properties"
+hash-format = "sha1"
+hash = "d7843dbdb9bbb82d61ec2e71ae99dbffe8004b90"

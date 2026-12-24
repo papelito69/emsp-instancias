@@ -1,0 +1,8 @@
+name = "sinnoh_fantina.json"
+filename = "sinnoh_fantina.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/570e16b80d4211ef-sinnoh_fantina.json"
+hash-format = "sha1"
+hash = "570e16b80d4211ef7889adc9196284d5d7745d1a"

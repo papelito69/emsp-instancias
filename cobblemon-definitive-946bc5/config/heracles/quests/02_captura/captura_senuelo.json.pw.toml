@@ -1,0 +1,8 @@
+name = "captura_senuelo.json"
+filename = "captura_senuelo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/55f67893407f16c9-captura_senuelo.json"
+hash-format = "sha1"
+hash = "55f67893407f16c9a46d7f8de833ff35d8e4e33d"

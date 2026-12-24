@@ -1,0 +1,8 @@
+name = "venus_fakemon.json"
+filename = "venus_fakemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d705f9186868d11d-venus_fakemon.json"
+hash-format = "sha1"
+hash = "d705f9186868d11d198c4d547a6c9c8ab103e47a"

@@ -1,0 +1,8 @@
+name = "spanish.json"
+filename = "spanish.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0e336954e56aa06e-spanish.json"
+hash-format = "sha1"
+hash = "0e336954e56aa06eaa2c6e9cfcf644a37364c310"

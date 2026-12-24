@@ -1,0 +1,8 @@
+name = "crianza_redil.json"
+filename = "crianza_redil.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/db90318ad0eeb479-crianza_redil.json"
+hash-format = "sha1"
+hash = "db90318ad0eeb479cbe9d392a134f04840099280"

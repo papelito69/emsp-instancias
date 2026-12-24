@@ -1,0 +1,8 @@
+name = "kalos_wulfric.json"
+filename = "kalos_wulfric.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b973e980e9efb74e-kalos_wulfric.json"
+hash-format = "sha1"
+hash = "b973e980e9efb74ef20aad885514b601a05110ec"

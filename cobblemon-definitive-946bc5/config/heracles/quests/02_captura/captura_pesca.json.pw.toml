@@ -1,0 +1,8 @@
+name = "captura_pesca.json"
+filename = "captura_pesca.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0fc0c28edda952f9-captura_pesca.json"
+hash-format = "sha1"
+hash = "0fc0c28edda952f9b86267a12e9b819b2d5076ef"

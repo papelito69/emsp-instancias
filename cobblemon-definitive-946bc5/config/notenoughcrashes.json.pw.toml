@@ -1,0 +1,8 @@
+name = "notenoughcrashes.json"
+filename = "notenoughcrashes.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2b792fb7eb312e34-notenoughcrashes.json"
+hash-format = "sha1"
+hash = "2b792fb7eb312e343c5f5fae080e967de0aae1f7"

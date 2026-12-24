@@ -1,0 +1,8 @@
+name = "hoenn_wattson.json"
+filename = "hoenn_wattson.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e03320137c68c6cf-hoenn_wattson.json"
+hash-format = "sha1"
+hash = "e03320137c68c6cf1133573d25e0e7894bd2a470"

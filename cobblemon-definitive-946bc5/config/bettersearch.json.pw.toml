@@ -1,0 +1,8 @@
+name = "bettersearch.json"
+filename = "bettersearch.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ac7487432a981db2-bettersearch.json"
+hash-format = "sha1"
+hash = "ac7487432a981db272ea5cd3885898572a6728ec"

@@ -1,0 +1,8 @@
+name = "kalos_korrina.json"
+filename = "kalos_korrina.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b861bd773a493f07-kalos_korrina.json"
+hash-format = "sha1"
+hash = "b861bd773a493f0746af58804f35ef656a615660"

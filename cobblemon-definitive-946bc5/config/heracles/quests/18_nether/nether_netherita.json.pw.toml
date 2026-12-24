@@ -1,0 +1,8 @@
+name = "nether_netherita.json"
+filename = "nether_netherita.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0d3d7f980a5d0c13-nether_netherita.json"
+hash-format = "sha1"
+hash = "0d3d7f980a5d0c13117c27f31d3152826dfd1e39"

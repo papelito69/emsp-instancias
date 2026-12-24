@@ -1,0 +1,8 @@
+name = "sinnoh_revancha.json"
+filename = "sinnoh_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7de9668b89e97c7e-sinnoh_revancha.json"
+hash-format = "sha1"
+hash = "7de9668b89e97c7ee7efc3255aa9c21f77989f3d"

@@ -1,0 +1,8 @@
+name = "teselia_brycen.json"
+filename = "teselia_brycen.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bc5b18cfbffc0760-teselia_brycen.json"
+hash-format = "sha1"
+hash = "bc5b18cfbffc07605f5cd3e0630b489605e1e9d5"

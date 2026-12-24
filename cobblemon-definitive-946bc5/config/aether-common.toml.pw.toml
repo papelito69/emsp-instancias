@@ -1,0 +1,8 @@
+name = "aether-common.toml"
+filename = "aether-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f8d4511c82fcbb71-aether-common.toml"
+hash-format = "sha1"
+hash = "f8d4511c82fcbb718928ad4066b61a24ee7fe718"

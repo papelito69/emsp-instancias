@@ -1,0 +1,8 @@
+name = "estelar_fakemon.json"
+filename = "estelar_fakemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/69e3df5970342f6c-estelar_fakemon.json"
+hash-format = "sha1"
+hash = "69e3df5970342f6c82652a73d86f5c60bdbcf340"

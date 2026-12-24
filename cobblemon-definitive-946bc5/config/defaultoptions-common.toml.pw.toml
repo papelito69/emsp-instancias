@@ -1,0 +1,8 @@
+name = "defaultoptions-common.toml"
+filename = "defaultoptions-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/759a6371b3c2b60c-defaultoptions-common.toml"
+hash-format = "sha1"
+hash = "759a6371b3c2b60c5b08c30fd798094858b05306"

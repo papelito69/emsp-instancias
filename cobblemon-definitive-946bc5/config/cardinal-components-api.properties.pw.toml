@@ -1,0 +1,8 @@
+name = "cardinal-components-api.properties"
+filename = "cardinal-components-api.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0034d877ec2ea315-cardinal-components-api.properties"
+hash-format = "sha1"
+hash = "0034d877ec2ea3155efaf54db8549db1e094f003"

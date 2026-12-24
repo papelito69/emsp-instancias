@@ -1,0 +1,8 @@
+name = "tasks.json"
+filename = "tasks.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bd8aeeb90dd6f8ba-tasks.json"
+hash-format = "sha1"
+hash = "bd8aeeb90dd6f8ba2e992b6ae8c2db60db27a5bf"

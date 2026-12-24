@@ -1,0 +1,8 @@
+name = "resourcepackoverrides.json"
+filename = "resourcepackoverrides.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/75ed4e7203cce0a4-resourcepackoverrides.json"
+hash-format = "sha1"
+hash = "75ed4e7203cce0a4b6ddc64378ba1bd286de66c0"

@@ -1,0 +1,8 @@
+name = "sodium-options.json"
+filename = "sodium-options.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f94c57d0a992e420-sodium-options.json"
+hash-format = "sha1"
+hash = "f94c57d0a992e4201e71401c82e2de166bb9bd48"

@@ -1,0 +1,8 @@
+name = "tier_two.json5"
+filename = "tier_two.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/258519e863a7d38c-tier_two.json5"
+hash-format = "sha1"
+hash = "258519e863a7d38cf35a16a0cd126d1f774b62c7"

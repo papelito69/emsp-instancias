@@ -1,0 +1,8 @@
+name = "lithostitched.json"
+filename = "lithostitched.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9ae03c2dafdba47d-lithostitched.json"
+hash-format = "sha1"
+hash = "9ae03c2dafdba47d9518aae1865d20e5abadbe03"

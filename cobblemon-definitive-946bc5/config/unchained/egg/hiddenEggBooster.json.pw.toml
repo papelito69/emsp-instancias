@@ -1,0 +1,8 @@
+name = "hiddenEggBooster.json"
+filename = "hiddenEggBooster.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b1f4a1eab9eba68-hiddenEggBooster.json"
+hash-format = "sha1"
+hash = "0b1f4a1eab9eba6818d3b6fb230697e76fef456b"

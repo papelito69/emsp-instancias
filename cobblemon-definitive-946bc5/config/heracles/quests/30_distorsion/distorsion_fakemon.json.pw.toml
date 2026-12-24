@@ -1,0 +1,8 @@
+name = "distorsion_fakemon.json"
+filename = "distorsion_fakemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0c36e86d2fd12773-distorsion_fakemon.json"
+hash-format = "sha1"
+hash = "0c36e86d2fd12773728eb36e36a5bbe48628b2a0"

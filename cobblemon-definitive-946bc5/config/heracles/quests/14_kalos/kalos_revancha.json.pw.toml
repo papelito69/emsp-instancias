@@ -1,0 +1,8 @@
+name = "kalos_revancha.json"
+filename = "kalos_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2ed5460731d37b47-kalos_revancha.json"
+hash-format = "sha1"
+hash = "2ed5460731d37b4723be67d0467f3652f8449f85"

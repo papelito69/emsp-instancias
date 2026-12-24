@@ -1,0 +1,12 @@
+name = "pickaxeminigame-2.1.5.jar"
+filename = "pickaxeminigame-2.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dKugrhWI/versions/SJ0uYG3N/pickaxeminigame-2.1.5.jar"
+hash-format = "sha1"
+hash = "b10adb0b6b2628aeb6cad4accdf2679e85ca8281"
+
+[update.modrinth]
+mod-id = "dKugrhWI"
+version = "SJ0uYG3N"

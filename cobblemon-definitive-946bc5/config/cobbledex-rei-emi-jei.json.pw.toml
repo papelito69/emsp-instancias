@@ -1,0 +1,8 @@
+name = "cobbledex-rei-emi-jei.json"
+filename = "cobbledex-rei-emi-jei.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/af8223ca17149509-cobbledex-rei-emi-jei.json"
+hash-format = "sha1"
+hash = "af8223ca17149509218e66acb9b420b93a9c50dd"

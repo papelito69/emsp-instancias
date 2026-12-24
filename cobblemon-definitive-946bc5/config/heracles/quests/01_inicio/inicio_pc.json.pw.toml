@@ -1,0 +1,8 @@
+name = "inicio_pc.json"
+filename = "inicio_pc.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/808cb571c262fb4c-inicio_pc.json"
+hash-format = "sha1"
+hash = "808cb571c262fb4c74c9b6e74851692c3b0a18a3"

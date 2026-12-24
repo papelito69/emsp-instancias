@@ -1,0 +1,8 @@
+name = "abejas_raro.json"
+filename = "abejas_raro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dacca2c87866d37f-abejas_raro.json"
+hash-format = "sha1"
+hash = "dacca2c87866d37f51f71a309aa342f6b428baab"

@@ -1,0 +1,8 @@
+name = "group_settings.json"
+filename = "group_settings.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a9690df2dd147404-group_settings.json"
+hash-format = "sha1"
+hash = "a9690df2dd147404b2fa8ef5922ae66b94da3c94"

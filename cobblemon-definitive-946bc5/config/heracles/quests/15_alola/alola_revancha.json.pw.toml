@@ -1,0 +1,8 @@
+name = "alola_revancha.json"
+filename = "alola_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0ecd32d673cf3d24-alola_revancha.json"
+hash-format = "sha1"
+hash = "0ecd32d673cf3d24814403ac33a2c78f81b23be4"

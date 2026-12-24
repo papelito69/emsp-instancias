@@ -1,0 +1,8 @@
+name = "dinero_expedicion2.json"
+filename = "dinero_expedicion2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4f610024e0b64879-dinero_expedicion2.json"
+hash-format = "sha1"
+hash = "4f610024e0b64879e570a63ae16ba55adb9c3ea3"

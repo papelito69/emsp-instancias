@@ -1,0 +1,8 @@
+name = "ReactiveMusic.json5"
+filename = "ReactiveMusic.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/69b1fa95c827f857-ReactiveMusic.json5"
+hash-format = "sha1"
+hash = "69b1fa95c827f8576b3193ac2fad3d5402143d8e"

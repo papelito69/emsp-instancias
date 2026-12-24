@@ -1,0 +1,8 @@
+name = "sodium-extra.properties"
+filename = "sodium-extra.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e90b2514226a0624-sodium-extra.properties"
+hash-format = "sha1"
+hash = "e90b2514226a0624cf42112b42477f9872598b89"

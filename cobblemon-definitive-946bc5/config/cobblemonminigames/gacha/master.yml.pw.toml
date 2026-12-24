@@ -1,0 +1,8 @@
+name = "master.yml"
+filename = "master.yml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7cfd2423fc4f1210-master.yml"
+hash-format = "sha1"
+hash = "7cfd2423fc4f12108fd1fc93158962e84d5d406b"

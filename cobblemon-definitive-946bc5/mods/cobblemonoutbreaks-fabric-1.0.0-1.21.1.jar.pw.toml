@@ -1,0 +1,12 @@
+name = "cobblemonoutbreaks-fabric-1.0.0-1.21.1.jar"
+filename = "cobblemonoutbreaks-fabric-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZrvT3v2D/versions/KTJ0Fkfx/cobblemonoutbreaks-fabric-1.0.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "ff67ad7a4a9dccd9dd3ecc81ac061b855ff083b2"
+
+[update.modrinth]
+mod-id = "ZrvT3v2D"
+version = "KTJ0Fkfx"

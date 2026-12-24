@@ -1,0 +1,8 @@
+name = "poder_origen.json"
+filename = "poder_origen.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/560a0f8438bb393e-poder_origen.json"
+hash-format = "sha1"
+hash = "560a0f8438bb393e035f9cd7ad29793c369a5329"

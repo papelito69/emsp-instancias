@@ -1,0 +1,8 @@
+name = "galar_kabu.json"
+filename = "galar_kabu.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bb0d3789f5b52622-galar_kabu.json"
+hash-format = "sha1"
+hash = "bb0d3789f5b5262239652f406e45311b354d1dba"

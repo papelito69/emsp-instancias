@@ -1,0 +1,8 @@
+name = "lithium.properties"
+filename = "lithium.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/38f2993a7d80d0a6-lithium.properties"
+hash-format = "sha1"
+hash = "38f2993a7d80d0a6a25eb6182bd6898af24a16eb"

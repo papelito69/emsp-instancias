@@ -1,0 +1,8 @@
+name = "tutorial.html"
+filename = "tutorial.html"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2124aa22633b3c4c-tutorial.html"
+hash-format = "sha1"
+hash = "2124aa22633b3c4c32d767a487fc89e8e9c802b5"

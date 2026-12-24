@@ -1,0 +1,8 @@
+name = "default_tr_moves.json"
+filename = "default_tr_moves.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9b4ddaf6a5967731-default_tr_moves.json"
+hash-format = "sha1"
+hash = "9b4ddaf6a596773193dcdcf80700b8c0059f8afb"

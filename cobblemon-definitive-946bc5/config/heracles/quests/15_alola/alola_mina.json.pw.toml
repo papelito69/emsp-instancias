@@ -1,0 +1,8 @@
+name = "alola_mina.json"
+filename = "alola_mina.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a843b43b49b7a278-alola_mina.json"
+hash-format = "sha1"
+hash = "a843b43b49b7a27869c977d5352989eeb0c6e80c"

@@ -1,0 +1,8 @@
+name = "shinySpawnBooster.json"
+filename = "shinySpawnBooster.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2d04434e2a36caa4-shinySpawnBooster.json"
+hash-format = "sha1"
+hash = "2d04434e2a36caa4fd98bbc6656f888f6e6d2ad4"

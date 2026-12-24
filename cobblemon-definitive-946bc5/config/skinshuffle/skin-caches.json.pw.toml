@@ -1,0 +1,8 @@
+name = "skin-caches.json"
+filename = "skin-caches.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/82abd9540acdb342-skin-caches.json"
+hash-format = "sha1"
+hash = "82abd9540acdb3424122a2ddfe4218991162aa28"

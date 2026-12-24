@@ -1,0 +1,8 @@
+name = "cobblemoncinematiccombat-server-preferences.json"
+filename = "cobblemoncinematiccombat-server-preferences.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/67e4109f4802f172-cobblemoncinematiccombat-server-preferences.json"
+hash-format = "sha1"
+hash = "67e4109f4802f1728478ae4d0f73611b9c022b1e"

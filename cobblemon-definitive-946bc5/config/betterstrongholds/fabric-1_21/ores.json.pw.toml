@@ -1,0 +1,8 @@
+name = "ores.json"
+filename = "ores.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3445afc1df3df7bf-ores.json"
+hash-format = "sha1"
+hash = "3445afc1df3df7bf1928e25cd6f4939e38e33115"

@@ -1,0 +1,8 @@
+name = "hoenn_roxanne.json"
+filename = "hoenn_roxanne.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e77704f57bf6ec0e-hoenn_roxanne.json"
+hash-format = "sha1"
+hash = "e77704f57bf6ec0e69ef8669db3887d1949d13d7"

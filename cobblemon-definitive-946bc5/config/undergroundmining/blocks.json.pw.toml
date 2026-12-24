@@ -1,0 +1,8 @@
+name = "blocks.json"
+filename = "blocks.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/19cdaefa80fa1301-blocks.json"
+hash-format = "sha1"
+hash = "19cdaefa80fa1301432a08086cd95789a2495b94"

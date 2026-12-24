@@ -1,0 +1,8 @@
+name = "crianza_botin.json"
+filename = "crianza_botin.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/323b7880807a6ada-crianza_botin.json"
+hash-format = "sha1"
+hash = "323b7880807a6adaa940befdc6fc9ee7bbbc4f8a"

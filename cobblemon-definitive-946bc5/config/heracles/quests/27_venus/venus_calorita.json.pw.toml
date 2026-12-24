@@ -1,0 +1,8 @@
+name = "venus_calorita.json"
+filename = "venus_calorita.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b1bdbd306835da1d-venus_calorita.json"
+hash-format = "sha1"
+hash = "b1bdbd306835da1df23dec33ef4cc4b3e44bc769"

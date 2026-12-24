@@ -1,0 +1,8 @@
+name = "betterjungletemples-fabric-1_21.toml"
+filename = "betterjungletemples-fabric-1_21.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e42bea2a9396acb2-betterjungletemples-fabric-1_21.toml"
+hash-format = "sha1"
+hash = "e42bea2a9396acb277430855d3c485efcd419032"

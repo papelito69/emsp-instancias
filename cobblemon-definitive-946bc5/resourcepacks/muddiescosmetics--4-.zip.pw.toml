@@ -1,0 +1,12 @@
+name = "muddiescosmetics (4).zip"
+filename = "muddiescosmetics (4).zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ADiTmgKC/versions/1Qwsicxb/muddiescosmetics%20%284%29.zip"
+hash-format = "sha1"
+hash = "cdb82aa1174a33dc639acb89cd213ef2d8815f38"
+
+[update.modrinth]
+mod-id = "ADiTmgKC"
+version = "1Qwsicxb"

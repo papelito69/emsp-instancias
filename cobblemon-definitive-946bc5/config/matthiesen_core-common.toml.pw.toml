@@ -1,0 +1,8 @@
+name = "matthiesen_core-common.toml"
+filename = "matthiesen_core-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2970596f64ce1846-matthiesen_core-common.toml"
+hash-format = "sha1"
+hash = "2970596f64ce18467bd28de084f34e66e3c13a5f"

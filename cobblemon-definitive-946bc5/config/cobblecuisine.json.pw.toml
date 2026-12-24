@@ -1,0 +1,8 @@
+name = "cobblecuisine.json"
+filename = "cobblecuisine.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b3d4d80ebff20bc2-cobblecuisine.json"
+hash-format = "sha1"
+hash = "b3d4d80ebff20bc2de5058331275d052d24d23cc"

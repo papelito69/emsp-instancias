@@ -1,0 +1,12 @@
+name = "Debugify-1.21.1+1.1.jar"
+filename = "Debugify-1.21.1+1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QwxR6Gcd/versions/pyIdu3f1/Debugify-1.21.1%2B1.1.jar"
+hash-format = "sha1"
+hash = "3388ba4c0f973f0a73a68a42048fe902bb2b14ea"
+
+[update.modrinth]
+mod-id = "QwxR6Gcd"
+version = "pyIdu3f1"

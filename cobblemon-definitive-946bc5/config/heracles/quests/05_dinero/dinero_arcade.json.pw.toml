@@ -1,0 +1,8 @@
+name = "dinero_arcade.json"
+filename = "dinero_arcade.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0bb5c11c8595d08f-dinero_arcade.json"
+hash-format = "sha1"
+hash = "0bb5c11c8595d08f2599988467816d0716c614c3"

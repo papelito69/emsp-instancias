@@ -1,0 +1,8 @@
+name = "vanillabackport-common.toml"
+filename = "vanillabackport-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5ed4c952bc2ccd29-vanillabackport-common.toml"
+hash-format = "sha1"
+hash = "5ed4c952bc2ccd29d8bd92219924499db578e6db"

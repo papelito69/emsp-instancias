@@ -1,0 +1,8 @@
+name = "rctmod-client.toml"
+filename = "rctmod-client.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7ece52c319dbf132-rctmod-client.toml"
+hash-format = "sha1"
+hash = "7ece52c319dbf1329b7df00a926d05a4bd893661"

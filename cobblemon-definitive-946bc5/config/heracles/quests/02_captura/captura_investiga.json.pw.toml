@@ -1,0 +1,8 @@
+name = "captura_investiga.json"
+filename = "captura_investiga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4a2596dae66a27c3-captura_investiga.json"
+hash-format = "sha1"
+hash = "4a2596dae66a27c3047499bf175a9fab7986c0ad"

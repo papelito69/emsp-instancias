@@ -1,0 +1,8 @@
+name = "alola_nanu.json"
+filename = "alola_nanu.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/038e97ec8cdaa648-alola_nanu.json"
+hash-format = "sha1"
+hash = "038e97ec8cdaa6485dabbaa320132e57d5a75af8"

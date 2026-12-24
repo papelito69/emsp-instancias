@@ -1,0 +1,8 @@
+name = "bp_per_floor.json"
+filename = "bp_per_floor.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/78c71aeafed3f12e-bp_per_floor.json"
+hash-format = "sha1"
+hash = "78c71aeafed3f12e4e00de35399cf1c6b5db6060"

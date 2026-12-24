@@ -1,0 +1,12 @@
+name = "eternalstarlight-0.9.2-hotfix+1.21.1-fabric.jar"
+filename = "eternalstarlight-0.9.2-hotfix+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XvcfUGfB/versions/IEMbUy5a/eternalstarlight-0.9.2-hotfix%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "fe8bca2a32b01d4ba2845e8f448fbf04df370ef0"
+
+[update.modrinth]
+mod-id = "XvcfUGfB"
+version = "IEMbUy5a"

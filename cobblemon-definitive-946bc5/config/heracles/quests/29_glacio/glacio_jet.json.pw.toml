@@ -1,0 +1,8 @@
+name = "glacio_jet.json"
+filename = "glacio_jet.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b0fe4e55a808a768-glacio_jet.json"
+hash-format = "sha1"
+hash = "b0fe4e55a808a768c4010ff7f1568190838cb1ab"

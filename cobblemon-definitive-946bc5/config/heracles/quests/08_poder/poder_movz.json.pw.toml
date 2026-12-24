@@ -1,0 +1,8 @@
+name = "poder_movz.json"
+filename = "poder_movz.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ab895b117a028184-poder_movz.json"
+hash-format = "sha1"
+hash = "ab895b117a028184f9ea892d3eea8f47f2c65c67"

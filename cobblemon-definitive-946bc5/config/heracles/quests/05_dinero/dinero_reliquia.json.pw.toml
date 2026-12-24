@@ -1,0 +1,8 @@
+name = "dinero_reliquia.json"
+filename = "dinero_reliquia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2887b8bbff465f62-dinero_reliquia.json"
+hash-format = "sha1"
+hash = "2887b8bbff465f6287d4ab951f0c763ab2c3998b"

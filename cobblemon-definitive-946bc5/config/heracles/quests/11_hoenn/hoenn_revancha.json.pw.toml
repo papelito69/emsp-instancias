@@ -1,0 +1,8 @@
+name = "hoenn_revancha.json"
+filename = "hoenn_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7036c71e8d9673a9-hoenn_revancha.json"
+hash-format = "sha1"
+hash = "7036c71e8d9673a981bd5adc836eef7ccbfbddce"

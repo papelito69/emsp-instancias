@@ -1,0 +1,8 @@
+name = "accessories_compat.json5"
+filename = "accessories_compat.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8713bf822b4e7375-accessories_compat.json5"
+hash-format = "sha1"
+hash = "8713bf822b4e73757a6c1e678879fbe30cc2b875"

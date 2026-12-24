@@ -1,0 +1,8 @@
+name = "appleskin.json5"
+filename = "appleskin.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4994b8afdf50b641-appleskin.json5"
+hash-format = "sha1"
+hash = "4994b8afdf50b6412aa302a70c31a9f04bfb73fa"

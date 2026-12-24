@@ -1,0 +1,8 @@
+name = "xaerohud.txt"
+filename = "xaerohud.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8ac60b0520871a20-xaerohud.txt"
+hash-format = "sha1"
+hash = "8ac60b0520871a204bd0bcd6da40cc95cf8fa7df"

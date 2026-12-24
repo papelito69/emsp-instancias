@@ -1,0 +1,12 @@
+name = "CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar"
+filename = "CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/FnfWJFcY/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar"
+hash-format = "sha1"
+hash = "aebb774cc06773e20eb42170776703ee8915152c"
+
+[update.modrinth]
+mod-id = "OsZiaDHq"
+version = "FnfWJFcY"

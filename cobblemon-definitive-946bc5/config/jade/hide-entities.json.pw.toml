@@ -1,0 +1,8 @@
+name = "hide-entities.json"
+filename = "hide-entities.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ef2152a130cc5ff4-hide-entities.json"
+hash-format = "sha1"
+hash = "ef2152a130cc5ff42903c76e69c3e4279d94b9e7"

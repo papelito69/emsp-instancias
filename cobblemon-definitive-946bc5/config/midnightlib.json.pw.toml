@@ -1,0 +1,8 @@
+name = "midnightlib.json"
+filename = "midnightlib.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ef717d24a45baf14-midnightlib.json"
+hash-format = "sha1"
+hash = "ef717d24a45baf1406cd1c5600b176cb8b3cb2db"

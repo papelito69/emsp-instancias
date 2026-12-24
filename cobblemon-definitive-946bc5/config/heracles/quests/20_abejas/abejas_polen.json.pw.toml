@@ -1,0 +1,8 @@
+name = "abejas_polen.json"
+filename = "abejas_polen.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c641e97dc87ae589-abejas_polen.json"
+hash-format = "sha1"
+hash = "c641e97dc87ae589192775329d76d84152d9d585"

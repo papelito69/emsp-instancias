@@ -1,0 +1,12 @@
+name = "Fully Hisuian Starters 1.1.2.zip"
+filename = "Fully Hisuian Starters 1.1.2.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5vRvzDPO/versions/zVd5RT2u/Fully%20Hisuian%20Starters%201.1.2.zip"
+hash-format = "sha1"
+hash = "451bcb760578c65fd740eb030c06c5d31813110d"
+
+[update.modrinth]
+mod-id = "5vRvzDPO"
+version = "zVd5RT2u"

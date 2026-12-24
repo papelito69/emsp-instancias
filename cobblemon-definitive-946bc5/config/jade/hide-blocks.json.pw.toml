@@ -1,0 +1,8 @@
+name = "hide-blocks.json"
+filename = "hide-blocks.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a503776a467ca75d-hide-blocks.json"
+hash-format = "sha1"
+hash = "a503776a467ca75d97916f99bf665dbf64a521a9"

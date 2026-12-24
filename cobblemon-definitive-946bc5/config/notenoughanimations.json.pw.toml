@@ -1,0 +1,8 @@
+name = "notenoughanimations.json"
+filename = "notenoughanimations.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f102807aca4ae090-notenoughanimations.json"
+hash-format = "sha1"
+hash = "f102807aca4ae0902c349cc3c68ad7561b373ceb"

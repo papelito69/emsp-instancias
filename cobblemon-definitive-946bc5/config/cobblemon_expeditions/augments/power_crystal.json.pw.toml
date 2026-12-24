@@ -1,0 +1,8 @@
+name = "power_crystal.json"
+filename = "power_crystal.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3a491d694b8e744e-power_crystal.json"
+hash-format = "sha1"
+hash = "3a491d694b8e744e84baddde1eb3fe74e41b08b5"

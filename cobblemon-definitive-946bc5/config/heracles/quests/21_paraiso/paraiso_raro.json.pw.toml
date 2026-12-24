@@ -1,0 +1,8 @@
+name = "paraiso_raro.json"
+filename = "paraiso_raro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ef9bff934b2ecbda-paraiso_raro.json"
+hash-format = "sha1"
+hash = "ef9bff934b2ecbda868bc52e8153fe95839b3083"

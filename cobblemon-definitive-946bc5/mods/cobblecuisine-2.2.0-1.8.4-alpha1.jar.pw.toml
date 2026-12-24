@@ -1,0 +1,12 @@
+name = "cobblecuisine-2.2.0-1.8.4-alpha1.jar"
+filename = "cobblecuisine-2.2.0-1.8.4-alpha1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dlx62Wp3/versions/TrpdaPfQ/cobblecuisine-2.2.0-1.8.4-alpha1.jar"
+hash-format = "sha1"
+hash = "e380d1d9495f9ae30e3534eed3b7cd8f8e05689a"
+
+[update.modrinth]
+mod-id = "dlx62Wp3"
+version = "TrpdaPfQ"

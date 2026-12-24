@@ -1,0 +1,8 @@
+name = "mundo_fortaleza.json"
+filename = "mundo_fortaleza.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e3f8b24c1b2779a8-mundo_fortaleza.json"
+hash-format = "sha1"
+hash = "e3f8b24c1b2779a8c0e2a311ef27305a597bf5b1"

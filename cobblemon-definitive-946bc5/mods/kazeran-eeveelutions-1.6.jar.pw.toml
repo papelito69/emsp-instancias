@@ -1,0 +1,12 @@
+name = "kazeran-eeveelutions-1.6.jar"
+filename = "kazeran-eeveelutions-1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/l5mIjxVT/versions/qi0PqivC/kazeran-eeveelutions-1.6.jar"
+hash-format = "sha1"
+hash = "d4031e67d3503b749477b5d1b5469e46ed959124"
+
+[update.modrinth]
+mod-id = "l5mIjxVT"
+version = "qi0PqivC"

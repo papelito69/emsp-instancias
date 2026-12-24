@@ -1,0 +1,12 @@
+name = "cobblehats_2.0_mc1.21.zip"
+filename = "cobblehats_2.0_mc1.21.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/frGHdTp1/versions/fQfBKYHe/cobblehats_2.0_mc1.21.zip"
+hash-format = "sha1"
+hash = "9f058bfbce29241f53264d4f71ae3a855bbf981b"
+
+[update.modrinth]
+mod-id = "frGHdTp1"
+version = "fQfBKYHe"

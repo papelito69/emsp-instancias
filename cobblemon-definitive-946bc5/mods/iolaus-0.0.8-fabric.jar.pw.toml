@@ -1,0 +1,12 @@
+name = "iolaus-0.0.8+fabric.jar"
+filename = "iolaus-0.0.8+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BxQzS0ON/versions/qfIDokhb/iolaus-0.0.8%2Bfabric.jar"
+hash-format = "sha1"
+hash = "f2132b2e420c8c260e0f89cf51937f58685ddcb1"
+
+[update.modrinth]
+mod-id = "BxQzS0ON"
+version = "qfIDokhb"

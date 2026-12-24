@@ -1,0 +1,8 @@
+name = "captura_shiny.json"
+filename = "captura_shiny.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6f1a66fa3a0db0dd-captura_shiny.json"
+hash-format = "sha1"
+hash = "6f1a66fa3a0db0dd60c6ac57c34191ad42a291e2"

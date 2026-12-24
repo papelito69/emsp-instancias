@@ -1,0 +1,8 @@
+name = "teselia_revancha.json"
+filename = "teselia_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a29b483cc6da0796-teselia_revancha.json"
+hash-format = "sha1"
+hash = "a29b483cc6da07962c7000649228f107fdf8b0d2"

@@ -1,0 +1,8 @@
+name = "johto_revancha.json"
+filename = "johto_revancha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4d52cd84ea1cdaf6-johto_revancha.json"
+hash-format = "sha1"
+hash = "4d52cd84ea1cdaf6092c25badc6582dc45c3c017"

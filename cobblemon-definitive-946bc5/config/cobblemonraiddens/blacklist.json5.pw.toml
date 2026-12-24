@@ -1,0 +1,8 @@
+name = "blacklist.json5"
+filename = "blacklist.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4ff3689851751a49-blacklist.json5"
+hash-format = "sha1"
+hash = "4ff3689851751a49ac47986b88c16ff8fe858e45"

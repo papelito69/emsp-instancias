@@ -1,0 +1,12 @@
+name = "balm-fabric-1.21.1-21.0.68.jar"
+filename = "balm-fabric-1.21.1-21.0.68.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MBAkmtvl/versions/miz9Tmdt/balm-fabric-1.21.1-21.0.68.jar"
+hash-format = "sha1"
+hash = "a30164cf0428448970a5c8e816a9a078e49fddd9"
+
+[update.modrinth]
+mod-id = "MBAkmtvl"
+version = "miz9Tmdt"

@@ -1,0 +1,8 @@
+name = "otherside_portal.json"
+filename = "otherside_portal.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c284e39ec362179c-otherside_portal.json"
+hash-format = "sha1"
+hash = "c284e39ec362179c185a867b75d149fc1d850121"

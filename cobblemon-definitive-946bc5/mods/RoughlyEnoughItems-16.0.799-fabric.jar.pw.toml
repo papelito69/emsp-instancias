@@ -1,0 +1,12 @@
+name = "RoughlyEnoughItems-16.0.799-fabric.jar"
+filename = "RoughlyEnoughItems-16.0.799-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nfn13YXA/versions/aWzTESNC/RoughlyEnoughItems-16.0.799-fabric.jar"
+hash-format = "sha1"
+hash = "ea0efe8b13a52e9d8d5a18d062810117a7efec0f"
+
+[update.modrinth]
+mod-id = "nfn13YXA"
+version = "aWzTESNC"

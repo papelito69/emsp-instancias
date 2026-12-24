@@ -1,0 +1,8 @@
+name = "poder_lagos.json"
+filename = "poder_lagos.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d08c7838681827ac-poder_lagos.json"
+hash-format = "sha1"
+hash = "d08c7838681827ac4ecc85260da814b57621ae90"

@@ -1,0 +1,8 @@
+name = "end_estructuras.json"
+filename = "end_estructuras.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5a1fc51538bae943-end_estructuras.json"
+hash-format = "sha1"
+hash = "5a1fc51538bae94373859807cf45c3027e0b6cf0"

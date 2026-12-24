@@ -1,0 +1,8 @@
+name = "creativecore.json"
+filename = "creativecore.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b97078641402978a-creativecore.json"
+hash-format = "sha1"
+hash = "b97078641402978a24ffe8af190038943b99438a"

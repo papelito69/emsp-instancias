@@ -1,0 +1,8 @@
+name = "global_packs.toml"
+filename = "global_packs.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8c993c997dd41981-global_packs.toml"
+hash-format = "sha1"
+hash = "8c993c997dd419811e399eb8825fb894f15976e4"

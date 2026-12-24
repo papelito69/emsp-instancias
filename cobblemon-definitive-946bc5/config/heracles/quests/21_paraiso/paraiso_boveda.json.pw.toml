@@ -1,0 +1,8 @@
+name = "paraiso_boveda.json"
+filename = "paraiso_boveda.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3d6db3188c50431e-paraiso_boveda.json"
+hash-format = "sha1"
+hash = "3d6db3188c50431e94a28e9eaa088cb541029b1e"

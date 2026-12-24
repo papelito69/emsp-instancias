@@ -1,0 +1,8 @@
+name = "mundo_aldea.json"
+filename = "mundo_aldea.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7990bd1f2929a6f7-mundo_aldea.json"
+hash-format = "sha1"
+hash = "7990bd1f2929a6f799b89e364140666f894a9334"

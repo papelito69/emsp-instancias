@@ -1,0 +1,8 @@
+name = "neruina.json5"
+filename = "neruina.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/63e3b795d076798a-neruina.json5"
+hash-format = "sha1"
+hash = "63e3b795d076798a22ab3d735e32d990e106db68"

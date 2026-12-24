@@ -1,0 +1,8 @@
+name = "cri.json"
+filename = "cri.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/aaa504a15bdf5103-cri.json"
+hash-format = "sha1"
+hash = "aaa504a15bdf51038a07c0b61b36b817b6fe52cb"

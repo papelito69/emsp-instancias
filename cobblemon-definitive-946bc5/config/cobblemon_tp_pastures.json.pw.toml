@@ -1,0 +1,8 @@
+name = "cobblemon_tp_pastures.json"
+filename = "cobblemon_tp_pastures.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1e707b758ff5dfd9-cobblemon_tp_pastures.json"
+hash-format = "sha1"
+hash = "1e707b758ff5dfd912a3c8463051359c0efacf0c"

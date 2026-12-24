@@ -1,0 +1,8 @@
+name = "beautify.json"
+filename = "beautify.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/08e27a3858082043-beautify.json"
+hash-format = "sha1"
+hash = "08e27a3858082043b352b10c40f862ba5421f2c4"

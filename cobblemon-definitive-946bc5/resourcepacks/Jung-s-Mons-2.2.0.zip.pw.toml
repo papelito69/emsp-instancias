@@ -1,0 +1,12 @@
+name = "Jung's Mons 2.2.0.zip"
+filename = "Jung's Mons 2.2.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2nCqan7I/versions/uXez8F5P/Jung%27s%20Mons%202.2.0.zip"
+hash-format = "sha1"
+hash = "8772ce0fe1b4286fff959db9d588a22774f9cc78"
+
+[update.modrinth]
+mod-id = "2nCqan7I"
+version = "uXez8F5P"

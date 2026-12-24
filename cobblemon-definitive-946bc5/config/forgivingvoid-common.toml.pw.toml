@@ -1,0 +1,8 @@
+name = "forgivingvoid-common.toml"
+filename = "forgivingvoid-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ffe4606c57365090-forgivingvoid-common.toml"
+hash-format = "sha1"
+hash = "ffe4606c57365090a90b6809ffdfc1d34ac3f91b"

@@ -1,0 +1,8 @@
+name = "loot.json"
+filename = "loot.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b25254c0751d4bc1-loot.json"
+hash-format = "sha1"
+hash = "b25254c0751d4bc1c9d03ac7f453ab39766ad036"

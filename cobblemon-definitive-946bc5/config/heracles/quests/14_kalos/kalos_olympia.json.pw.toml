@@ -1,0 +1,8 @@
+name = "kalos_olympia.json"
+filename = "kalos_olympia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4747c864f910a94e-kalos_olympia.json"
+hash-format = "sha1"
+hash = "4747c864f910a94ec4622c97039067b0a1f4439a"

@@ -1,0 +1,8 @@
+name = "poke-clothing.json"
+filename = "poke-clothing.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c1331892424e113a-poke-clothing.json"
+hash-format = "sha1"
+hash = "c1331892424e113a095be419e3015ab90e60c1d9"

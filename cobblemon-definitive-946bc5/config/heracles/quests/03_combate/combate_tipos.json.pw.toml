@@ -1,0 +1,8 @@
+name = "combate_tipos.json"
+filename = "combate_tipos.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c37f0383fc25f11a-combate_tipos.json"
+hash-format = "sha1"
+hash = "c37f0383fc25f11a38e3ad2c819250fd621d6769"

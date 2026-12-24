@@ -1,0 +1,8 @@
+name = "README.txt"
+filename = "README.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/80a9d927f4978590-README.txt"
+hash-format = "sha1"
+hash = "80a9d927f4978590ec21d5ae2e2a8e68b16f3277"

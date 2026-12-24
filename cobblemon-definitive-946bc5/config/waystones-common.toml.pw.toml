@@ -1,0 +1,8 @@
+name = "waystones-common.toml"
+filename = "waystones-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/26070b3b095374f0-waystones-common.toml"
+hash-format = "sha1"
+hash = "26070b3b095374f071b933f64457e1a012c59e5e"

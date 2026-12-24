@@ -1,0 +1,8 @@
+name = "dinero_pokegacha.json"
+filename = "dinero_pokegacha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/78dd073686555a55-dinero_pokegacha.json"
+hash-format = "sha1"
+hash = "78dd073686555a5514f340d9d7896f4e5b1e3a8f"

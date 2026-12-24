@@ -1,0 +1,12 @@
+name = "Mellow v3.5.1.zip"
+filename = "Mellow v3.5.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BUxf36AP/versions/PBhzx8fG/Mellow%20v3.5.1.zip"
+hash-format = "sha1"
+hash = "3a0aa9c5b03115ac16d84422151a9353c5c7f198"
+
+[update.modrinth]
+mod-id = "BUxf36AP"
+version = "PBhzx8fG"

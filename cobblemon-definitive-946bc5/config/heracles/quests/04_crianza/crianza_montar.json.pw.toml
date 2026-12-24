@@ -1,0 +1,8 @@
+name = "crianza_montar.json"
+filename = "crianza_montar.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a52ed3c9318ec375-crianza_montar.json"
+hash-format = "sha1"
+hash = "a52ed3c9318ec3753d46834685b3cb5ffb65e798"

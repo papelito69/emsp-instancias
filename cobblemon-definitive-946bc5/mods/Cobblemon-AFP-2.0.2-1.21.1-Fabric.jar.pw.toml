@@ -1,0 +1,12 @@
+name = "Cobblemon AFP 2.0.2-1.21.1-Fabric.jar"
+filename = "Cobblemon AFP 2.0.2-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nHMcH3tj/versions/gzbzVgfi/Cobblemon%20AFP%202.0.2-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "6f0538cade292b14af29310671d388bef5bb6581"
+
+[update.modrinth]
+mod-id = "nHMcH3tj"
+version = "gzbzVgfi"

@@ -1,0 +1,8 @@
+name = "end_elitros.json"
+filename = "end_elitros.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ee6997efaf225cb3-end_elitros.json"
+hash-format = "sha1"
+hash = "ee6997efaf225cb3c37d3d347190ed22214715cb"

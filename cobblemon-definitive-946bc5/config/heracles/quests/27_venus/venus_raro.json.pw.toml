@@ -1,0 +1,8 @@
+name = "venus_raro.json"
+filename = "venus_raro.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/37640e34c87f0d36-venus_raro.json"
+hash-format = "sha1"
+hash = "37640e34c87f0d3606857b8b241f0ceb19f85920"

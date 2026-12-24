@@ -1,0 +1,8 @@
+name = "wild_battle_api_rules.json"
+filename = "wild_battle_api_rules.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8e7d8a5b10d1c2e3-wild_battle_api_rules.json"
+hash-format = "sha1"
+hash = "8e7d8a5b10d1c2e3fdd540019f8a7e330a37eb26"

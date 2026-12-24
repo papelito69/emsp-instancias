@@ -1,0 +1,12 @@
+name = "MoreCobblemonTweaks-fabric-1.3.6.jar"
+filename = "MoreCobblemonTweaks-fabric-1.3.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5KWlJ2HC/versions/g4m18yE2/MoreCobblemonTweaks-fabric-1.3.6.jar"
+hash-format = "sha1"
+hash = "dcb3cd18977975e3f5a81ef0bf049278233bf88e"
+
+[update.modrinth]
+mod-id = "5KWlJ2HC"
+version = "g4m18yE2"

@@ -1,0 +1,8 @@
+name = "pastureloot.toml"
+filename = "pastureloot.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6dda4885d15914bc-pastureloot.toml"
+hash-format = "sha1"
+hash = "6dda4885d15914bcd68313b3995ad5f5eb94f0d1"

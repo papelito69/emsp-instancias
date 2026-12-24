@@ -1,0 +1,8 @@
+name = "swift_feather.json"
+filename = "swift_feather.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/28c7a4cc5922cda7-swift_feather.json"
+hash-format = "sha1"
+hash = "28c7a4cc5922cda7cd50d936f0843c2060253085"

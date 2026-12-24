@@ -1,0 +1,8 @@
+name = "armorstands.json"
+filename = "armorstands.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7afb0a4e89516f8d-armorstands.json"
+hash-format = "sha1"
+hash = "7afb0a4e89516f8d5a3850c63dc28e35cf812b13"

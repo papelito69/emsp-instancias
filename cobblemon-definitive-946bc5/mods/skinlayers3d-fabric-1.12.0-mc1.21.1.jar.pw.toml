@@ -1,0 +1,12 @@
+name = "skinlayers3d-fabric-1.12.0-mc1.21.1.jar"
+filename = "skinlayers3d-fabric-1.12.0-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/F3qZNvUC/skinlayers3d-fabric-1.12.0-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "91d1a15abc91f1cd3970d27181b80cd04c206b88"
+
+[update.modrinth]
+mod-id = "zV5r3pPn"
+version = "F3qZNvUC"

@@ -1,0 +1,8 @@
+name = "emotecraft_emote_map.json"
+filename = "emotecraft_emote_map.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/be63473ca7f8286a-emotecraft_emote_map.json"
+hash-format = "sha1"
+hash = "be63473ca7f8286a8827f2e151fff6ce4016ff4d"

@@ -1,0 +1,8 @@
+name = "sophisticatedstorage-client.toml"
+filename = "sophisticatedstorage-client.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/64af281fa2084ea7-sophisticatedstorage-client.toml"
+hash-format = "sha1"
+hash = "64af281fa2084ea7357479d50a5ae23052a6f1fe"

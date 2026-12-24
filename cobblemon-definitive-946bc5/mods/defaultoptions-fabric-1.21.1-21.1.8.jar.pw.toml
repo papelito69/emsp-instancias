@@ -1,0 +1,12 @@
+name = "defaultoptions-fabric-1.21.1-21.1.8.jar"
+filename = "defaultoptions-fabric-1.21.1-21.1.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WEg59z5b/versions/54JaBQkk/defaultoptions-fabric-1.21.1-21.1.8.jar"
+hash-format = "sha1"
+hash = "574138c968a955915cf6ee8def3fa0fdfb74eeca"
+
+[update.modrinth]
+mod-id = "WEg59z5b"
+version = "54JaBQkk"

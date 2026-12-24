@@ -1,0 +1,8 @@
+name = "keybinds.toml"
+filename = "keybinds.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f808afa706d9a493-keybinds.toml"
+hash-format = "sha1"
+hash = "f808afa706d9a4934612b20e1efd513416a0e8f1"

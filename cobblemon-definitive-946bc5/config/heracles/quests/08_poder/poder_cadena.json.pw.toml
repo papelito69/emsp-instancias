@@ -1,0 +1,8 @@
+name = "poder_cadena.json"
+filename = "poder_cadena.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/363335eafd5951bb-poder_cadena.json"
+hash-format = "sha1"
+hash = "363335eafd5951bba6b2a5c2c08be9765cf52ce6"

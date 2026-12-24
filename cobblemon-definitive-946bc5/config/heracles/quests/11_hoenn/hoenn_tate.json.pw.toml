@@ -1,0 +1,8 @@
+name = "hoenn_tate.json"
+filename = "hoenn_tate.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8c7ccfad64db3826-hoenn_tate.json"
+hash-format = "sha1"
+hash = "8c7ccfad64db38260f6d2cf163b471ac52fce739"

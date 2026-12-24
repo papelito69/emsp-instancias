@@ -1,0 +1,8 @@
+name = "crianza_concurso.json"
+filename = "crianza_concurso.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dc35eea009b956b8-crianza_concurso.json"
+hash-format = "sha1"
+hash = "dc35eea009b956b8dd0d9fd0568893bc78a03440"

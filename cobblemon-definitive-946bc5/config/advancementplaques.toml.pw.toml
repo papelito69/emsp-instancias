@@ -1,0 +1,8 @@
+name = "advancementplaques.toml"
+filename = "advancementplaques.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c34da18bdf45fe0e-advancementplaques.toml"
+hash-format = "sha1"
+hash = "c34da18bdf45fe0e19089247f5be90f6b6415de4"

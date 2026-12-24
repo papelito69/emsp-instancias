@@ -1,0 +1,8 @@
+name = "presets.json"
+filename = "presets.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a59d071945df91e9-presets.json"
+hash-format = "sha1"
+hash = "a59d071945df91e9e1235c7c4db556233c5d9da7"

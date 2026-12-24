@@ -1,0 +1,8 @@
+name = "glacio_crio.json"
+filename = "glacio_crio.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e42e94b830041511-glacio_crio.json"
+hash-format = "sha1"
+hash = "e42e94b830041511c75769f0715c73f8b985acb2"

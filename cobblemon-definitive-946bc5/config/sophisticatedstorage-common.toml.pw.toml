@@ -1,0 +1,8 @@
+name = "sophisticatedstorage-common.toml"
+filename = "sophisticatedstorage-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d578e18d501ad877-sophisticatedstorage-common.toml"
+hash-format = "sha1"
+hash = "d578e18d501ad877880d4e8505fdfde1dfb1367a"

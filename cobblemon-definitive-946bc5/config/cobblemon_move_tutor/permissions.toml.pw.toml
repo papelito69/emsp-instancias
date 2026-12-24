@@ -1,0 +1,8 @@
+name = "permissions.toml"
+filename = "permissions.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1693ee6c44ffce04-permissions.toml"
+hash-format = "sha1"
+hash = "1693ee6c44ffce04bc5512b83d652fed574e5aca"

@@ -1,0 +1,8 @@
+name = "paldea_liga.json"
+filename = "paldea_liga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8abf19a331c7594a-paldea_liga.json"
+hash-format = "sha1"
+hash = "8abf19a331c7594a347bdad92c7ae29f4e4b5689"

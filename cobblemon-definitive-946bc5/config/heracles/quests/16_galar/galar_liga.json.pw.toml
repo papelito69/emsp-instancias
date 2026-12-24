@@ -1,0 +1,8 @@
+name = "galar_liga.json"
+filename = "galar_liga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c2609025f375c1b4-galar_liga.json"
+hash-format = "sha1"
+hash = "c2609025f375c1b48825a698e81f2595f8b7529b"

@@ -1,0 +1,8 @@
+name = "lucky_charm.json"
+filename = "lucky_charm.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b0aa9f1646340c9-lucky_charm.json"
+hash-format = "sha1"
+hash = "0b0aa9f1646340c9ca437dffa12bb5def583c866"

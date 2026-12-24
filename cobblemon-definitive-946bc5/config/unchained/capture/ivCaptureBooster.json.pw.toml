@@ -1,0 +1,8 @@
+name = "ivCaptureBooster.json"
+filename = "ivCaptureBooster.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b9dcbdb05c476c29-ivCaptureBooster.json"
+hash-format = "sha1"
+hash = "b9dcbdb05c476c2962d091f9d1742119be9175e3"

@@ -1,0 +1,8 @@
+name = "captura_nav.json"
+filename = "captura_nav.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/09a9ef464b8ca402-captura_nav.json"
+hash-format = "sha1"
+hash = "09a9ef464b8ca402057ed068c6cd3e43d0ba0a77"

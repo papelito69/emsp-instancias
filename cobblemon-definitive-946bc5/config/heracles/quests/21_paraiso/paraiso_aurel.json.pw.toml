@@ -1,0 +1,8 @@
+name = "paraiso_aurel.json"
+filename = "paraiso_aurel.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/374c32ac746d0678-paraiso_aurel.json"
+hash-format = "sha1"
+hash = "374c32ac746d067880e7a70c91b8b65d8b2fdb34"

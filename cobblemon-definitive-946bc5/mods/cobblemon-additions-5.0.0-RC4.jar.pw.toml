@@ -1,0 +1,12 @@
+name = "cobblemon-additions-5.0.0-RC4.jar"
+filename = "cobblemon-additions-5.0.0-RC4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/W2pr9jyL/versions/AgwIqfiD/cobblemon-additions-5.0.0-RC4.jar"
+hash-format = "sha1"
+hash = "3de793d998985b52ae2b27ee733eba4f8c405c7a"
+
+[update.modrinth]
+mod-id = "W2pr9jyL"
+version = "AgwIqfiD"
