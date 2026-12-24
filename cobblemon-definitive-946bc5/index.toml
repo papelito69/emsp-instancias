@@ -687,7 +687,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "f29c5940c42994b3b3cf093fddb72d962ae0e27903563d46ae2e665f1de7e813"
+hash = "caa4701550fe3b52815de9ceb95e780f23c3ebbe8d5a9f709a0423987ffe019f"
 metafile = true
 
 [[files]]
@@ -2186,6 +2186,11 @@ hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
 metafile = true
 
 [[files]]
+file = "config/inventoryprofilesnext/integrationHints/accessories.json.pw.toml"
+hash = "84b4e2230e28335ad44cbc3227c63a3db3df2e405ce9922b87c02acc5d00e0ff"
+metafile = true
+
+[[files]]
 file = "config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json.pw.toml"
 hash = "82e0558304941b8fff4bf4ab8dc120b89dcdad0ade5d5937a2f4a9f90a566c2a"
 metafile = true
@@ -2202,7 +2207,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "d5b68ecc752b52606354de19f6f00e706f660c5eb22866e4876a929995286e20"
+hash = "7100a236f18527f0d8302abe46420e613b155f7878c71caaa968415f4852302e"
 metafile = true
 
 [[files]]
@@ -2317,7 +2322,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "7de5cf44277b6e5a467c046d9d4e1172a109eff28bc5cbefb940a67acc492766"
+hash = "850b4aa44a472a371d0e6de7b8d95311da72a48896d67f3696795062683a416b"
 metafile = true
 
 [[files]]
@@ -2432,17 +2437,17 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/hints.json.pw.toml"
-hash = "052d76710c67a515935ec514e4e98def1d3bd61b62112656ad732112ad6036ed"
+hash = "0b3b339bf4867196ff6d1069a515ca2f453de7c6452c52592d326f5bedb16b2a"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "7b95b7256dd8f1786fe6a7523ce22b4ae20498e15e806535582be0033897d1c1"
+hash = "dcde80aab6331f4d343097d65175642beeacc61653d173be009c7692448fcfb3"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "3ad7bb47a27721e0e91dee399ad4a713eec4d4fe5f601d463de3d21735926801"
+hash = "442910c5dcf0845f153f6f341cc5610dc165fcd95f32cd13ac8b60ced6bfe97c"
 metafile = true
 
 [[files]]
@@ -3408,11 +3413,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-battle-extras-fabric-1.13.47.jar.pw.toml"
 hash = "78c199f9b6967caddbea3392073826977bf9f3c7f1e10916504415eade981bfa"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-arreglos-1.3.0.jar.pw.toml"
-hash = "5836ce7ce05b7d5a7e53eb5cc57457b6271aa9c4b680ffd0445bc07433fc163b"
 metafile = true
 
 [[files]]

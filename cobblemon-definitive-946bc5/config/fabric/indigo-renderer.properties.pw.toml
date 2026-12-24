@@ -3,6 +3,6 @@ filename = "indigo-renderer.properties"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/79c651c053e20fb2-indigo-renderer.properties"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b9095c560dcd0a0d-indigo-renderer.properties"
 hash-format = "sha1"
-hash = "79c651c053e20fb22d4ddcf6e81ac4fcb92ce284"
+hash = "b9095c560dcd0a0de5de33be127916351ceb4934"
