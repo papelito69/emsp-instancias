@@ -3,6 +3,6 @@ filename = "cobeffectiveness.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e07306c091efdea1-cobeffectiveness.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d00d0b0bfca8c43c-cobeffectiveness.json"
 hash-format = "sha1"
-hash = "e07306c091efdea15b45693328bd2fffb843e4b6"
+hash = "d00d0b0bfca8c43cfa87e59f27859510b3fca757"

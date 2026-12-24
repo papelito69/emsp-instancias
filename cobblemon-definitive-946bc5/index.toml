@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "config/cobblemon-battle-extras.json.pw.toml"
-hash = "a464ac4ab02e49973358ad0f4fc18abee32681582b62abc71cecc2360c09aad0"
+hash = "2859a96cd02d587c4f8445d1fb78cf580f8e044fa61911edf28b2459de05f565"
 metafile = true
 
 [[files]]
@@ -392,12 +392,12 @@ metafile = true
 
 [[files]]
 file = "config/cobblemoncinematiccombat-client-preferences.json.pw.toml"
-hash = "62e387b841ec096492035491507395cefa5a5e8c0c66bc00c949e3547a1430b5"
+hash = "ada232c49d958284068a7df787148d79ee9f7ef9fea571673cd4d917e1e46ccf"
 metafile = true
 
 [[files]]
 file = "config/cobblemoncinematiccombat-server-preferences.json.pw.toml"
-hash = "1fd800514380927d98320daa78b3b9bd4440f1435304118789bf6265d6b75799"
+hash = "d847d805d46e71a1f4bb4aa974aa3c5e3ec8a8a088230858afb347920fe66ffb"
 metafile = true
 
 [[files]]
@@ -567,7 +567,7 @@ metafile = true
 
 [[files]]
 file = "config/cobeffectiveness.json.pw.toml"
-hash = "8eb032b3b627881a07f80709cb159ca2635456e97dfab12c7aff7887e1785247"
+hash = "1e903fd48db5d6c6af4e510e4b220ab6f23361759b3ec425f70d1072772d396f"
 metafile = true
 
 [[files]]
@@ -687,7 +687,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "2fa0940ea945b505bc2cea7f9ae7da8f3ec25a89444c39381ba42d9b710187a5"
+hash = "93a26dd24160bd42c14c00dcfaf28a0cfb1e0d901381f1c399ba1f26ccffd1e8"
 metafile = true
 
 [[files]]
@@ -2207,7 +2207,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "e9478cca65fa0860e7713fa02207a5eef0e69bf70e0806a21267fc8a6cae629e"
+hash = "297025e6bf45b24cb093e1539eb081de11d9f1e6877edd612313aa317569d548"
 metafile = true
 
 [[files]]
@@ -2322,7 +2322,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "8ef1e5f222e130f3efeb147eba378f00a37dac40680df39ace5235b2e3029984"
+hash = "b494d54fc70b447a1c3ec57e1bb139f35320eec49a41eb5e8149d21a63fabfd0"
 metafile = true
 
 [[files]]
@@ -2442,12 +2442,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "7c86ee2ddf4aeee1bbeb820455e159d3aac824df544a984a90fd24cec81d9222"
+hash = "07c288b638dfb1577e72f8aa677516b64f3e1a73c45ffd6003d97108c0dba07b"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "fb3680fd3d869af750938ffea3ae29884ae2905fa5785e800c9d384b75070a89"
+hash = "2f2a2f4153a34bbc55e4f06a188a2359db4ca870318b54e611530a9c05f5c4d6"
 metafile = true
 
 [[files]]
@@ -3436,11 +3436,6 @@ hash = "a410701b8c45b8b6e1b07ba3fa98a196367c87bfab4426305113f54bd628a406"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-gimnasios-2.1.0.jar.pw.toml"
-hash = "cf24407b937aebba3d133e3259bd9ffed693ba031ff8e9605590f070d7924258"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-definitive-investigaciones-1.0.0.jar.pw.toml"
 hash = "04805c866c5dd3aa3935187ca2eba06ad1777619544fe757b1b94e8107a5efa9"
 metafile = true
@@ -4227,7 +4222,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/zz-Cobblemon-Definitive.zip.pw.toml"
-hash = "a219740bef3f7666165817588e1a61d469903c9a639c8f53b905165f3b14ca58"
+hash = "1e7584ffc5e9c96ae5f14113ea4f3de0ec3ae0e4240c6959a51c092d7571c004"
 metafile = true
 
 [[files]]
