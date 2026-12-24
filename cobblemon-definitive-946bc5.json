@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -595,8 +595,8 @@
     },
     {
       "path": "config/cobblemon-battle-extras.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b7a0fddbd8c52a56-cobblemon-battle-extras.json",
-      "sha1": "b7a0fddbd8c52a564b5a1d710d0e4682120b6c40",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ec6b58d12ef5f8bd-cobblemon-battle-extras.json",
+      "sha1": "ec6b58d12ef5f8bdb5fb06e5168f40cc067f77a3",
       "size": 4030,
       "source": {
         "type": "url"
