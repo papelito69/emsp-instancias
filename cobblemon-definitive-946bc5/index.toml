@@ -2197,7 +2197,7 @@ metafile = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json.pw.toml"
-hash = "0bcf1d36b20e31ca97cfadc6ee4e5e5070b91d7e65c33de6f44b9793c168d68c"
+hash = "2f87f645b9748058d6752be2e424e869c38d7a5d03f6dfe4fc34c269932abdc2"
 metafile = true
 
 [[files]]
@@ -2427,7 +2427,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/config.json5.pw.toml"
-hash = "1a29ba2b83e36fd23857dc6484e2490c85411a533f3c5faa3a1267829e27e861"
+hash = "3c5ada5d2cb1a5ca65de6081fcaa7082f533e5cfbe06cd23b8b5228f3137a83c"
 metafile = true
 
 [[files]]
