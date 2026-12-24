@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "config/accessories.json5.pw.toml"
-hash = "51fa93682fee664a86da372d6d1a1e9aa8284161d7d3855898bfe2adc8cc79a9"
+hash = "ee1e7cdb0dba54e86ac9b24f75d37b4eded7ac8759a485d413e3ce9d32833a92"
 metafile = true
 
 [[files]]
@@ -2202,7 +2202,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "fc4738878bea4c4991493c08ead936205571ddd3cb21efed5f668685f6bc25a7"
+hash = "d5b68ecc752b52606354de19f6f00e706f660c5eb22866e4876a929995286e20"
 metafile = true
 
 [[files]]
