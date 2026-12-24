@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -5665,9 +5665,29 @@
     },
     {
       "path": "config/xaero/minimap/profiles/default.cfg",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a7db4514f658089c-default.cfg",
-      "sha1": "a7db4514f658089cf7a0682c28998f4eb52ef3d5",
-      "size": 3737,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b1c042798382e3de-default.cfg",
+      "sha1": "b1c042798382e3def244079cc526dffae3c12ca8",
+      "size": 3923,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/af3d79f00caad44d-default.cfg.json",
+      "sha1": "af3d79f00caad44dadd83d4140b30e791314b102",
+      "size": 5532,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2b8d12369471b57b-default.cfg.txt",
+      "sha1": "2b8d12369471b57bfa6426254b2170bc8e6b3b88",
+      "size": 684,
       "source": {
         "type": "url"
       },

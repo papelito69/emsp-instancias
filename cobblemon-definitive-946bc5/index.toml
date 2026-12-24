@@ -2827,7 +2827,17 @@ metafile = true
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg.pw.toml"
-hash = "e966ed8e71777c798e74a293a251d650ce89fa1d940c41063500b712a5ab10f1"
+hash = "9c2ae09c350363b17af98fcf567864219665a41bdc619b1408812850e012dc48"
+metafile = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json.pw.toml"
+hash = "92a50069dae94ec3a29155c4975fa8621539e33d51b2db167f585cd006210657"
+metafile = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt.pw.toml"
+hash = "8901eb70f069ce2675da3c92b97b040c9d9d8d2eb5a1187fcd87260c1a772f62"
 metafile = true
 
 [[files]]
