@@ -1,0 +1,8 @@
+name = "leya_solgaleo.json"
+filename = "leya_solgaleo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/996f938e3cc60e02-leya_solgaleo.json"
+hash-format = "sha1"
+hash = "996f938e3cc60e0228d3366f949ee7523ab073e5"

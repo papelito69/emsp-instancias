@@ -1,0 +1,8 @@
+name = "retador_abril.json"
+filename = "retador_abril.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0f5061a48be5d680-retador_abril.json"
+hash-format = "sha1"
+hash = "0f5061a48be5d6803cd985623b47dbee5d89101c"

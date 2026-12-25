@@ -1,0 +1,8 @@
+name = "historia_paldea_1.json"
+filename = "historia_paldea_1.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7cb943f3272a8e5a-historia_paldea_1.json"
+hash-format = "sha1"
+hash = "7cb943f3272a8e5a53777fc0e0802bdd3b7f74bb"

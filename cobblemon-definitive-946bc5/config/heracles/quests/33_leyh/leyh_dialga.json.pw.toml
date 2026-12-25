@@ -1,0 +1,8 @@
+name = "leyh_dialga.json"
+filename = "leyh_dialga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9d03f17d429fc13b-leyh_dialga.json"
+hash-format = "sha1"
+hash = "9d03f17d429fc13b5f6e860b6ad2227c343ed036"

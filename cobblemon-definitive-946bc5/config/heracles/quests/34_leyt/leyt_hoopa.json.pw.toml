@@ -1,0 +1,8 @@
+name = "leyt_hoopa.json"
+filename = "leyt_hoopa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/63afee31d0ba5423-leyt_hoopa.json"
+hash-format = "sha1"
+hash = "63afee31d0ba54234343c1b53984c2b9f1893952"

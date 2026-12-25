@@ -1,0 +1,8 @@
+name = "av_vecinos.json"
+filename = "av_vecinos.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6764125df9f895b3-av_vecinos.json"
+hash-format = "sha1"
+hash = "6764125df9f895b344a2c0230a11543dec036058"

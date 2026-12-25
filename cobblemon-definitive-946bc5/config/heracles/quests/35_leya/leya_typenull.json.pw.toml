@@ -1,0 +1,8 @@
+name = "leya_typenull.json"
+filename = "leya_typenull.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3722f268d7c6d307-leya_typenull.json"
+hash-format = "sha1"
+hash = "3722f268d7c6d30722db864b1461724fc79825be"

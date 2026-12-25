@@ -1,0 +1,8 @@
+name = "leyf_imperagon.json"
+filename = "leyf_imperagon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/685080e876905501-leyf_imperagon.json"
+hash-format = "sha1"
+hash = "685080e876905501b184c7c9c244723bbb495601"

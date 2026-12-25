@@ -1,0 +1,8 @@
+name = "leyg_wochien.json"
+filename = "leyg_wochien.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fb4e8d94c6cd153e-leyg_wochien.json"
+hash-format = "sha1"
+hash = "fb4e8d94c6cd153ef561da96057174b25b36832b"

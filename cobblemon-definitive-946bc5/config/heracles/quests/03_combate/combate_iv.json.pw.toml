@@ -3,6 +3,6 @@ filename = "combate_iv.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c0bee131c4fc6694-combate_iv.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13d03fd718006379-combate_iv.json"
 hash-format = "sha1"
-hash = "c0bee131c4fc66941b9baa3be5880402a37e7d97"
+hash = "13d03fd71800637990545329acfbbff42ddcaa29"

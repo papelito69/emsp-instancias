@@ -1,0 +1,8 @@
+name = "leyp_brutebonnet.json"
+filename = "leyp_brutebonnet.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ee826cacde0b33ab-leyp_brutebonnet.json"
+hash-format = "sha1"
+hash = "ee826cacde0b33ab78d938cf22db44dc2f1603a7"

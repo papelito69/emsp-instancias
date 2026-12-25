@@ -1,0 +1,8 @@
+name = "leyf_griferis.json"
+filename = "leyf_griferis.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/53de6f5ccccb3e28-leyf_griferis.json"
+hash-format = "sha1"
+hash = "53de6f5ccccb3e287bf49db68bff8b2442c85cba"

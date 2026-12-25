@@ -1,0 +1,8 @@
+name = "leyp_walkingwake.json"
+filename = "leyp_walkingwake.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/888beebba0561f40-leyp_walkingwake.json"
+hash-format = "sha1"
+hash = "888beebba0561f40144a4ef89f6d4401fe6dbb1f"

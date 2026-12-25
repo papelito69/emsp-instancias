@@ -1,0 +1,8 @@
+name = "leyh_deoxys.json"
+filename = "leyh_deoxys.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/42fb0fe55051c9c5-leyh_deoxys.json"
+hash-format = "sha1"
+hash = "42fb0fe55051c9c5a9ee8e693dccc670aa3dd253"

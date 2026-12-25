@@ -1,0 +1,8 @@
+name = "leyt_genesect.json"
+filename = "leyt_genesect.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/219ecd12a3628406-leyt_genesect.json"
+hash-format = "sha1"
+hash = "219ecd12a3628406889cb27051d6eba554ae1b41"

@@ -1,0 +1,8 @@
+name = "retador_nerea.json"
+filename = "retador_nerea.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/253cc94de050ce7e-retador_nerea.json"
+hash-format = "sha1"
+hash = "253cc94de050ce7e3a4914d067427226e9c9bfeb"

@@ -1,0 +1,8 @@
+name = "leyu_pheromosa.json"
+filename = "leyu_pheromosa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/517708e35bd9f43b-leyu_pheromosa.json"
+hash-format = "sha1"
+hash = "517708e35bd9f43bda259935307e91d98fb714c7"

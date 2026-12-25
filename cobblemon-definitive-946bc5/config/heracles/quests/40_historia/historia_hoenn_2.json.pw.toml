@@ -1,0 +1,8 @@
+name = "historia_hoenn_2.json"
+filename = "historia_hoenn_2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8b5f30a1a14355d7-historia_hoenn_2.json"
+hash-format = "sha1"
+hash = "8b5f30a1a14355d71404f3c64f428bbc2fa2540e"

@@ -1,0 +1,8 @@
+name = "historia_alola_1.json"
+filename = "historia_alola_1.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9a6a12ccf5d2a53c-historia_alola_1.json"
+hash-format = "sha1"
+hash = "9a6a12ccf5d2a53c024d8c2863f77cd3d8d47c71"

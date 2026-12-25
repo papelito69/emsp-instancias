@@ -1,0 +1,8 @@
+name = "villager-trading-config-v2.json"
+filename = "villager-trading-config-v2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e2593acfcb9d84fa-villager-trading-config-v2.json"
+hash-format = "sha1"
+hash = "e2593acfcb9d84fa2c050b145242d28cc28fb25f"

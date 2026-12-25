@@ -3,6 +3,6 @@ filename = "johto_bugsy.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0ec39082ab058798-johto_bugsy.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a4b0a3ec8f14880b-johto_bugsy.json"
 hash-format = "sha1"
-hash = "0ec39082ab058798109a322292900e84edd2dfc0"
+hash = "a4b0a3ec8f14880bf04446693c375d7d704316a2"

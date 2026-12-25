@@ -1,0 +1,8 @@
+name = "easy-utility-mc.json"
+filename = "easy-utility-mc.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a5f67f7ec18b9f6b-easy-utility-mc.json"
+hash-format = "sha1"
+hash = "a5f67f7ec18b9f6bb157f1e4e5cac2c585584966"

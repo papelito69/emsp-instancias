@@ -1,0 +1,8 @@
+name = "pokedex_galar_100.json"
+filename = "pokedex_galar_100.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1504bbd99d0c75aa-pokedex_galar_100.json"
+hash-format = "sha1"
+hash = "1504bbd99d0c75aa38644e3bd0d7e4f652f6c48f"

@@ -3,6 +3,6 @@ filename = "capture_xp.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0c2eb5fc90eae49c-capture_xp.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/667eeebd27953e48-capture_xp.json"
 hash-format = "sha1"
-hash = "0c2eb5fc90eae49c19b8e3e0eef2d2950b9daf89"
+hash = "667eeebd27953e483772401d1942821096bba1db"

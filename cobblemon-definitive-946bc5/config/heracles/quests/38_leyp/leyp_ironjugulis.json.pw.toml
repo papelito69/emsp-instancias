@@ -1,0 +1,8 @@
+name = "leyp_ironjugulis.json"
+filename = "leyp_ironjugulis.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b515722175e6323a-leyp_ironjugulis.json"
+hash-format = "sha1"
+hash = "b515722175e6323a59dbdbfa9b713fa0b2a8d11f"

@@ -1,0 +1,8 @@
+name = "leyf_guia.json"
+filename = "leyf_guia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c41399076e0dacb2-leyf_guia.json"
+hash-format = "sha1"
+hash = "c41399076e0dacb2b824d27f1298ae0fd8f3ec70"

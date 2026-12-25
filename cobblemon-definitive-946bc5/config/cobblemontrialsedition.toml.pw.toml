@@ -1,0 +1,8 @@
+name = "cobblemontrialsedition.toml"
+filename = "cobblemontrialsedition.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/242bcb8fd669b382-cobblemontrialsedition.toml"
+hash-format = "sha1"
+hash = "242bcb8fd669b38209b47e24db974f0225248890"

@@ -1,0 +1,8 @@
+name = "leyg_spectrier.json"
+filename = "leyg_spectrier.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/29f2e6f02b5458e0-leyg_spectrier.json"
+hash-format = "sha1"
+hash = "29f2e6f02b5458e0789a28a60be112d69b5ce0c6"

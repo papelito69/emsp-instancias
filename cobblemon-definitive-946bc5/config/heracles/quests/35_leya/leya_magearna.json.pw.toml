@@ -1,0 +1,8 @@
+name = "leya_magearna.json"
+filename = "leya_magearna.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2bdcec2e4f71313d-leya_magearna.json"
+hash-format = "sha1"
+hash = "2bdcec2e4f71313de99dbd8ca50741cd94374e38"

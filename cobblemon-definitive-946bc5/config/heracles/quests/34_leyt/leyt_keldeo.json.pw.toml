@@ -1,0 +1,8 @@
+name = "leyt_keldeo.json"
+filename = "leyt_keldeo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/af15fcbf8acb115a-leyt_keldeo.json"
+hash-format = "sha1"
+hash = "af15fcbf8acb115a48e923af7bc69abcf14954f8"

@@ -1,0 +1,8 @@
+name = "leyp_greattusk.json"
+filename = "leyp_greattusk.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/825a4f13057c8420-leyp_greattusk.json"
+hash-format = "sha1"
+hash = "825a4f13057c8420fc9598bb09164b7457097f75"

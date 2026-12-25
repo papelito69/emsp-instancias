@@ -1,0 +1,8 @@
+name = "leyp_ironmoth.json"
+filename = "leyp_ironmoth.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3f33304e65ca15ab-leyp_ironmoth.json"
+hash-format = "sha1"
+hash = "3f33304e65ca15ab98bc1e18b2e963f206e941f9"

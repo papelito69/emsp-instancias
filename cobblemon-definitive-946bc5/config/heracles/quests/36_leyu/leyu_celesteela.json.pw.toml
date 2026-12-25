@@ -1,0 +1,8 @@
+name = "leyu_celesteela.json"
+filename = "leyu_celesteela.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b6bdd1031389a404-leyu_celesteela.json"
+hash-format = "sha1"
+hash = "b6bdd1031389a4047ba5469aa2e69c84fe96cb27"

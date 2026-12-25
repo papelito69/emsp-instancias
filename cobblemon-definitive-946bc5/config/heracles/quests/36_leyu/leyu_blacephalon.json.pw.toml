@@ -1,0 +1,8 @@
+name = "leyu_blacephalon.json"
+filename = "leyu_blacephalon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5d2af6b4cc435a9f-leyu_blacephalon.json"
+hash-format = "sha1"
+hash = "5d2af6b4cc435a9ff5b02b5e0d57254dfdd2c15d"

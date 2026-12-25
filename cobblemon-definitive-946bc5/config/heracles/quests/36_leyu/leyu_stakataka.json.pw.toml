@@ -1,0 +1,8 @@
+name = "leyu_stakataka.json"
+filename = "leyu_stakataka.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e8b23ff2b847a6d7-leyu_stakataka.json"
+hash-format = "sha1"
+hash = "e8b23ff2b847a6d7409e811f4c08b90f7b1292ff"

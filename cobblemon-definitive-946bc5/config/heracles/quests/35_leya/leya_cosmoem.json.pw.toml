@@ -1,0 +1,8 @@
+name = "leya_cosmoem.json"
+filename = "leya_cosmoem.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d747d06e266119dd-leya_cosmoem.json"
+hash-format = "sha1"
+hash = "d747d06e266119dd2105f867ceb7dcf21b7540d2"

@@ -3,6 +3,6 @@ filename = "paldea_grusha.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/02570d5c706c1571-paldea_grusha.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/312dcd411731c76d-paldea_grusha.json"
 hash-format = "sha1"
-hash = "02570d5c706c157102509d5360182e82632fee06"
+hash = "312dcd411731c76d810d3ee61d0027b53bbb1ebd"

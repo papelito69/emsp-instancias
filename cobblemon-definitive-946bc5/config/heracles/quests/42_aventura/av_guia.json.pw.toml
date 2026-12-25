@@ -1,0 +1,8 @@
+name = "av_guia.json"
+filename = "av_guia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/eef848391c8cfa9a-av_guia.json"
+hash-format = "sha1"
+hash = "eef848391c8cfa9a0df175c299d5b8034d07b778"

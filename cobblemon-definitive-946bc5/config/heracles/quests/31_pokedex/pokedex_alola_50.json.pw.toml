@@ -1,0 +1,8 @@
+name = "pokedex_alola_50.json"
+filename = "pokedex_alola_50.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f474c89b850a522c-pokedex_alola_50.json"
+hash-format = "sha1"
+hash = "f474c89b850a522c2f1acd43dd88d2c333b0c5a1"

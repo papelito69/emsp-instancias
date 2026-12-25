@@ -1,0 +1,8 @@
+name = "leyt_volcanion.json"
+filename = "leyt_volcanion.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e0c10ca33ddca0e6-leyt_volcanion.json"
+hash-format = "sha1"
+hash = "e0c10ca33ddca0e67d834531f448fd292853926e"

@@ -1,0 +1,8 @@
+name = "leyp_slitherwing.json"
+filename = "leyp_slitherwing.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6aef8136254cb2df-leyp_slitherwing.json"
+hash-format = "sha1"
+hash = "6aef8136254cb2df6e0e653c1b95b99c49dfd9e9"

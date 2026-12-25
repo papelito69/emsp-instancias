@@ -1,0 +1,8 @@
+name = "leyt_victini.json"
+filename = "leyt_victini.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1371f02787fe437a-leyt_victini.json"
+hash-format = "sha1"
+hash = "1371f02787fe437a9ae924c2cda226d8cad40f6e"

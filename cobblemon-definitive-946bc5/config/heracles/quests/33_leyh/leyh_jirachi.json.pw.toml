@@ -1,0 +1,8 @@
+name = "leyh_jirachi.json"
+filename = "leyh_jirachi.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1db6cad864857d00-leyh_jirachi.json"
+hash-format = "sha1"
+hash = "1db6cad864857d00ca7e1b2a75869299c4a6b381"

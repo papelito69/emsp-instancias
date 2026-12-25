@@ -1,0 +1,8 @@
+name = "pokedex_johto_75.json"
+filename = "pokedex_johto_75.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fce5b01b379626cf-pokedex_johto_75.json"
+hash-format = "sha1"
+hash = "fce5b01b379626cf0e26eb01f8b9ac6681908f2e"

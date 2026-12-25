@@ -1,0 +1,8 @@
+name = "av_noa.json"
+filename = "av_noa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d5e14f5a532264b3-av_noa.json"
+hash-format = "sha1"
+hash = "d5e14f5a532264b30649f4f5533a0831ec831fbb"

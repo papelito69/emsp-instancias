@@ -1,0 +1,8 @@
+name = "leyp_sandyshocks.json"
+filename = "leyp_sandyshocks.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ce1c2d4c022232cf-leyp_sandyshocks.json"
+hash-format = "sha1"
+hash = "ce1c2d4c022232cf22d8edeb13fab4c13f3cb54e"

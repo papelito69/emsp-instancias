@@ -1,0 +1,8 @@
+name = "leyu_kartana.json"
+filename = "leyu_kartana.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e9b38068d797e1e7-leyu_kartana.json"
+hash-format = "sha1"
+hash = "e9b38068d797e1e71c2ca524b394dfd2e70a060f"

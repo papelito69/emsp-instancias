@@ -1,0 +1,8 @@
+name = "leya_marshadow.json"
+filename = "leya_marshadow.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/de1ffc9525c2de9b-leya_marshadow.json"
+hash-format = "sha1"
+hash = "de1ffc9525c2de9bb833aa98730e4bba11090d08"

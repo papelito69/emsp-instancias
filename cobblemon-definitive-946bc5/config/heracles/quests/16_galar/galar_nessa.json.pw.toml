@@ -3,6 +3,6 @@ filename = "galar_nessa.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c78c925cb08b31f1-galar_nessa.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/44c9fc7651042a7a-galar_nessa.json"
 hash-format = "sha1"
-hash = "c78c925cb08b31f1d9909339663bedb205937140"
+hash = "44c9fc7651042a7a020c31ae5eb03419f87ff3b6"

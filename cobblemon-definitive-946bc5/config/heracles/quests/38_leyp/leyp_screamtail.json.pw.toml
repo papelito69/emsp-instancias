@@ -1,0 +1,8 @@
+name = "leyp_screamtail.json"
+filename = "leyp_screamtail.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fa2e4f8cc77b8e39-leyp_screamtail.json"
+hash-format = "sha1"
+hash = "fa2e4f8cc77b8e393df712d0a3ebf4bc4c1a4847"

@@ -1,0 +1,8 @@
+name = "leyg_chienpao.json"
+filename = "leyg_chienpao.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b284185e81f70e49-leyg_chienpao.json"
+hash-format = "sha1"
+hash = "b284185e81f70e49084a6bd822c6166c4e77cec9"

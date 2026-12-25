@@ -3,6 +3,6 @@ filename = "hoenn_brawly.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/42bab5fab65816fc-hoenn_brawly.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/058e16ed101e00a7-hoenn_brawly.json"
 hash-format = "sha1"
-hash = "42bab5fab65816fc7d92f8457ec8edb9ead0d6fc"
+hash = "058e16ed101e00a7b7f7545dfcad740c60e70cf5"

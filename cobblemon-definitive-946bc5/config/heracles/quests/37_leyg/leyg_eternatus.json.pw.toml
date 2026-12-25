@@ -1,0 +1,8 @@
+name = "leyg_eternatus.json"
+filename = "leyg_eternatus.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8929c1aaed9ec57d-leyg_eternatus.json"
+hash-format = "sha1"
+hash = "8929c1aaed9ec57df7bb5c2c7dc45afb8c37541f"

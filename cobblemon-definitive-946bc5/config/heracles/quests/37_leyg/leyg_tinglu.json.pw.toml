@@ -1,0 +1,8 @@
+name = "leyg_tinglu.json"
+filename = "leyg_tinglu.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d6facebe37f295b1-leyg_tinglu.json"
+hash-format = "sha1"
+hash = "d6facebe37f295b17967a651b1a5e25cef81524e"

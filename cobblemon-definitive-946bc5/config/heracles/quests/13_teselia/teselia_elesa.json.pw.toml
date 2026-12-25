@@ -3,6 +3,6 @@ filename = "teselia_elesa.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5b1d5284f27dd256-teselia_elesa.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/002080f9b62a6989-teselia_elesa.json"
 hash-format = "sha1"
-hash = "5b1d5284f27dd256377d9167810123af67f6ee04"
+hash = "002080f9b62a69893002a993e5adedc697ff9990"

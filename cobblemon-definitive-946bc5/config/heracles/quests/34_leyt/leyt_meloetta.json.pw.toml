@@ -1,0 +1,8 @@
+name = "leyt_meloetta.json"
+filename = "leyt_meloetta.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e5e9c92a8d538317-leyt_meloetta.json"
+hash-format = "sha1"
+hash = "e5e9c92a8d538317b4d3fe5e15d9a693b4dbf15d"

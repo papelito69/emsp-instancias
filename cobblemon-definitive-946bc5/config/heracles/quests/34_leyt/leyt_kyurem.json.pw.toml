@@ -1,0 +1,8 @@
+name = "leyt_kyurem.json"
+filename = "leyt_kyurem.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7bd1cd3f62202173-leyt_kyurem.json"
+hash-format = "sha1"
+hash = "7bd1cd3f62202173c452669072a3131285d3169a"

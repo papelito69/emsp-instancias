@@ -1,0 +1,8 @@
+name = "leyp_ragingbolt.json"
+filename = "leyp_ragingbolt.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2923f2809df081a8-leyp_ragingbolt.json"
+hash-format = "sha1"
+hash = "2923f2809df081a8b60c34eb996c9e7349ff556c"

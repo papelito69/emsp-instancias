@@ -1,0 +1,8 @@
+name = "leya_cosmog.json"
+filename = "leya_cosmog.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5f395b32d28f4003-leya_cosmog.json"
+hash-format = "sha1"
+hash = "5f395b32d28f40032d77d87150a5ae0ba37e7ed2"

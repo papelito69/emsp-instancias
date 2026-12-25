@@ -1,0 +1,8 @@
+name = "leyf_pyrong.json"
+filename = "leyf_pyrong.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/36fdbc87c3a65a33-leyf_pyrong.json"
+hash-format = "sha1"
+hash = "36fdbc87c3a65a331eec7798646cc60129df625f"

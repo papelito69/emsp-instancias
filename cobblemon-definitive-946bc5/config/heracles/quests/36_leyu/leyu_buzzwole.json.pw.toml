@@ -1,0 +1,8 @@
+name = "leyu_buzzwole.json"
+filename = "leyu_buzzwole.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/677f006c360113ee-leyu_buzzwole.json"
+hash-format = "sha1"
+hash = "677f006c360113ee582d311c6334083f0e2b36e9"

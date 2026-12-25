@@ -1,0 +1,8 @@
+name = "leyt_yveltal.json"
+filename = "leyt_yveltal.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d5a53e11ef3c7c42-leyt_yveltal.json"
+hash-format = "sha1"
+hash = "d5a53e11ef3c7c42fda2c32d18eb4fa39f568f4f"

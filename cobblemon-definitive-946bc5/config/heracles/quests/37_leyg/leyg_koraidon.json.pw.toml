@@ -1,0 +1,8 @@
+name = "leyg_koraidon.json"
+filename = "leyg_koraidon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/27d9b7b8b4af27cd-leyg_koraidon.json"
+hash-format = "sha1"
+hash = "27d9b7b8b4af27cd9a7f78cb848326f537f3c399"

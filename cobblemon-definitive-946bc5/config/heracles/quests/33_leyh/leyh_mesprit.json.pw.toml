@@ -1,0 +1,8 @@
+name = "leyh_mesprit.json"
+filename = "leyh_mesprit.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b127742b823943f-leyh_mesprit.json"
+hash-format = "sha1"
+hash = "0b127742b823943fbf902099262ac841090c5f0f"

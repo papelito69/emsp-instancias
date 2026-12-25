@@ -1,0 +1,8 @@
+name = "leyt_xerneas.json"
+filename = "leyt_xerneas.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cb336ed03872051d-leyt_xerneas.json"
+hash-format = "sha1"
+hash = "cb336ed03872051d7a367e5a9c681ddbe909b439"

@@ -1,0 +1,8 @@
+name = "leya_necrozma.json"
+filename = "leya_necrozma.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/db71cf9b2ca51b65-leya_necrozma.json"
+hash-format = "sha1"
+hash = "db71cf9b2ca51b659da23da1b801575751368a48"

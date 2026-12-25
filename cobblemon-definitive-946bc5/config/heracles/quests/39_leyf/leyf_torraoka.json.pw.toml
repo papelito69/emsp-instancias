@@ -1,0 +1,8 @@
+name = "leyf_torraoka.json"
+filename = "leyf_torraoka.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/51d20cfaf339ccfd-leyf_torraoka.json"
+hash-format = "sha1"
+hash = "51d20cfaf339ccfdf05974168329075400fceb64"

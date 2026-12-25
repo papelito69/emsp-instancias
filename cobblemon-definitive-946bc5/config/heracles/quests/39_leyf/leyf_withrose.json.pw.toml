@@ -1,0 +1,8 @@
+name = "leyf_withrose.json"
+filename = "leyf_withrose.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/630fa0e4084e08f8-leyf_withrose.json"
+hash-format = "sha1"
+hash = "630fa0e4084e08f8d4bf46acf2aaaaa6fcc480ce"

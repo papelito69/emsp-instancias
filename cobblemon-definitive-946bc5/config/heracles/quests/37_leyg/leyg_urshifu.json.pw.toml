@@ -1,0 +1,8 @@
+name = "leyg_urshifu.json"
+filename = "leyg_urshifu.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cc102c93a5fe0a99-leyg_urshifu.json"
+hash-format = "sha1"
+hash = "cc102c93a5fe0a99a0b62409cc34f54850c3c437"

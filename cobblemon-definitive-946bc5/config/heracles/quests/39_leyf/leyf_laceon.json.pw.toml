@@ -1,0 +1,8 @@
+name = "leyf_laceon.json"
+filename = "leyf_laceon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5c0dd730fec8dd8e-leyf_laceon.json"
+hash-format = "sha1"
+hash = "5c0dd730fec8dd8e5072f57661928be04f6094b1"

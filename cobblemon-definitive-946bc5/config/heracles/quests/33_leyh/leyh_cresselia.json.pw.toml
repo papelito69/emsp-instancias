@@ -1,0 +1,8 @@
+name = "leyh_cresselia.json"
+filename = "leyh_cresselia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9d16ff2d377416a3-leyh_cresselia.json"
+hash-format = "sha1"
+hash = "9d16ff2d377416a314f9f21c8cd5aba0011acd7e"

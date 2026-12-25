@@ -1,0 +1,8 @@
+name = "leyf_tridion.json"
+filename = "leyf_tridion.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/70cd5088feb9ab31-leyf_tridion.json"
+hash-format = "sha1"
+hash = "70cd5088feb9ab31cffa2ff5ca43825f771f713e"

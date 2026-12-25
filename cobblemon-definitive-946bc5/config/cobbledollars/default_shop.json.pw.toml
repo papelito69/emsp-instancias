@@ -3,6 +3,6 @@ filename = "default_shop.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/70714ac4661db930-default_shop.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d0c96e2eebe7e2a2-default_shop.json"
 hash-format = "sha1"
-hash = "70714ac4661db930c2baff0d4b919ed67309a84e"
+hash = "d0c96e2eebe7e2a25d0d40b45b9561dd70d2006a"

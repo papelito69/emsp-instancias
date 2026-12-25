@@ -3,6 +3,6 @@ filename = "kalos_grant.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/90f3405afaec5a76-kalos_grant.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e86850160a23618d-kalos_grant.json"
 hash-format = "sha1"
-hash = "90f3405afaec5a767b0d78078ac5cd2b1165971c"
+hash = "e86850160a23618d15950e62f148892132661f52"

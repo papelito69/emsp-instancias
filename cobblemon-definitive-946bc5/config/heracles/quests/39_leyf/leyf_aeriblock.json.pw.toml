@@ -1,0 +1,8 @@
+name = "leyf_aeriblock.json"
+filename = "leyf_aeriblock.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a43405cc8ecde2ff-leyf_aeriblock.json"
+hash-format = "sha1"
+hash = "a43405cc8ecde2ffe555e7d06b745e18dd683e79"

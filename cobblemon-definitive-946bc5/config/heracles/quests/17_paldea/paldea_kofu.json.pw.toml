@@ -3,6 +3,6 @@ filename = "paldea_kofu.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a53589f6603f25b7-paldea_kofu.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f09c277d314e5f50-paldea_kofu.json"
 hash-format = "sha1"
-hash = "a53589f6603f25b7cb492cd91766f5e6d01c183e"
+hash = "f09c277d314e5f50b9c0f14b9240248985ff928e"

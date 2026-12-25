@@ -1,0 +1,8 @@
+name = "leyh_heatran.json"
+filename = "leyh_heatran.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d2b9e8805601122a-leyh_heatran.json"
+hash-format = "sha1"
+hash = "d2b9e8805601122a67dff23bae27bf35b4f4a94b"

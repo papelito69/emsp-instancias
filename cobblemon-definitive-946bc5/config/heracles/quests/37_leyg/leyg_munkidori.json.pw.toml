@@ -1,0 +1,8 @@
+name = "leyg_munkidori.json"
+filename = "leyg_munkidori.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/94f322243018bdcb-leyg_munkidori.json"
+hash-format = "sha1"
+hash = "94f322243018bdcb3e1ab451c31edfb74ecd7577"

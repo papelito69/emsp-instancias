@@ -1,0 +1,8 @@
+name = "av_mapa.json"
+filename = "av_mapa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0495b7fc46dec6d3-av_mapa.json"
+hash-format = "sha1"
+hash = "0495b7fc46dec6d38a7f1825a062813417fd7280"

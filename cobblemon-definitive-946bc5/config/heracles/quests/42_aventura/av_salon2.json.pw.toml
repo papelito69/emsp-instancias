@@ -1,0 +1,8 @@
+name = "av_salon2.json"
+filename = "av_salon2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a6d3147ebaab8cd9-av_salon2.json"
+hash-format = "sha1"
+hash = "a6d3147ebaab8cd9a659f86c28e11750564b0357"

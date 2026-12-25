@@ -1,0 +1,8 @@
+name = "leyg_zarude.json"
+filename = "leyg_zarude.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4fbe28dc4a8ded22-leyg_zarude.json"
+hash-format = "sha1"
+hash = "4fbe28dc4a8ded22880faae4ed83e705a5722538"

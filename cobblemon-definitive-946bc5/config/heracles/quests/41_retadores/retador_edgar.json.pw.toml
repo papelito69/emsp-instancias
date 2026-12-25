@@ -1,0 +1,8 @@
+name = "retador_edgar.json"
+filename = "retador_edgar.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4da7a286014f339b-retador_edgar.json"
+hash-format = "sha1"
+hash = "4da7a286014f339b1654d94b2099fcc0d28cd03d"

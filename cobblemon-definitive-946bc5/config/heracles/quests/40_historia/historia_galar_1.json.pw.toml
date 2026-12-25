@@ -1,0 +1,8 @@
+name = "historia_galar_1.json"
+filename = "historia_galar_1.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a06c55463a743e38-historia_galar_1.json"
+hash-format = "sha1"
+hash = "a06c55463a743e3843cd36fd4873daaea7060cdc"

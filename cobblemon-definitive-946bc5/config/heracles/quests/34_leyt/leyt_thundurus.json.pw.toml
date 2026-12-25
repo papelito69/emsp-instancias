@@ -1,0 +1,8 @@
+name = "leyt_thundurus.json"
+filename = "leyt_thundurus.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a012398e6085d2f2-leyt_thundurus.json"
+hash-format = "sha1"
+hash = "a012398e6085d2f26411be4c0debe9f0b30e0d13"

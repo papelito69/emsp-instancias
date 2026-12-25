@@ -3,6 +3,6 @@ filename = "kanto_brock.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/48856ad7fabddff7-kanto_brock.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7a74c2f64d70eb1e-kanto_brock.json"
 hash-format = "sha1"
-hash = "48856ad7fabddff709723cfa413d4d422db8a44c"
+hash = "7a74c2f64d70eb1e9d67e0933fef99d5aee0b37a"

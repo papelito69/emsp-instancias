@@ -1,0 +1,8 @@
+name = "pantallas-de-mods.json"
+filename = "pantallas-de-mods.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/29d3c11dd84fb817-pantallas-de-mods.json"
+hash-format = "sha1"
+hash = "29d3c11dd84fb817372e78c6e60564aa14688a75"

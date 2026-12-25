@@ -1,0 +1,8 @@
+name = "leya_guia.json"
+filename = "leya_guia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a8139e11eef9050d-leya_guia.json"
+hash-format = "sha1"
+hash = "a8139e11eef9050d573ac13488b0c45e0a6ee100"

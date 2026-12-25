@@ -1,0 +1,8 @@
+name = "leya_lunala.json"
+filename = "leya_lunala.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2e31557f650546c8-leya_lunala.json"
+hash-format = "sha1"
+hash = "2e31557f650546c87db786674a95c57c0261d9aa"

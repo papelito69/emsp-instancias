@@ -1,0 +1,8 @@
+name = "leyg_pecharunt.json"
+filename = "leyg_pecharunt.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d10345f8ee4f7b4f-leyg_pecharunt.json"
+hash-format = "sha1"
+hash = "d10345f8ee4f7b4fc01f213a28a27d31e8fc4e1e"

@@ -1,0 +1,8 @@
+name = "av_torneo.json"
+filename = "av_torneo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2be54d3c05c1314f-av_torneo.json"
+hash-format = "sha1"
+hash = "2be54d3c05c1314ff6b7b2b24448be0ea778c483"

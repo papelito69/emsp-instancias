@@ -1,0 +1,8 @@
+name = "leya_tapufini.json"
+filename = "leya_tapufini.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6be0569b33f93fc0-leya_tapufini.json"
+hash-format = "sha1"
+hash = "6be0569b33f93fc0ac07288226e3750147805188"

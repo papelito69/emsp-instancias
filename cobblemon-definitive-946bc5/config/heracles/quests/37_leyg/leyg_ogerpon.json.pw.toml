@@ -1,0 +1,8 @@
+name = "leyg_ogerpon.json"
+filename = "leyg_ogerpon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e951963bf27d469-leyg_ogerpon.json"
+hash-format = "sha1"
+hash = "9e951963bf27d46992ebfdca20e341f8900d64fd"

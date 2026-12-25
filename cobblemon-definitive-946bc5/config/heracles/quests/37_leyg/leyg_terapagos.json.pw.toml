@@ -1,0 +1,8 @@
+name = "leyg_terapagos.json"
+filename = "leyg_terapagos.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/09bf6ca7e5e2f5d5-leyg_terapagos.json"
+hash-format = "sha1"
+hash = "09bf6ca7e5e2f5d5cc874cb570776c0e93e07d8f"

@@ -3,6 +3,6 @@ filename = "sinnoh_volkner.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d2ed00397e727109-sinnoh_volkner.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d1573ed1eeb784cd-sinnoh_volkner.json"
 hash-format = "sha1"
-hash = "d2ed00397e727109f33a20dca4990ed3982e5c46"
+hash = "d1573ed1eeb784cd4b655b641550f9dc73a9e562"

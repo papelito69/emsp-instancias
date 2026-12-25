@@ -1,0 +1,8 @@
+name = "pokedex_unova_25.json"
+filename = "pokedex_unova_25.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b6bac74f29f08ba9-pokedex_unova_25.json"
+hash-format = "sha1"
+hash = "b6bac74f29f08ba98e3011deba22a6998799371f"

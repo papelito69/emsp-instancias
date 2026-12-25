@@ -1,0 +1,8 @@
+name = "leyf_putrestar.json"
+filename = "leyf_putrestar.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cd4869e40ed61ddc-leyf_putrestar.json"
+hash-format = "sha1"
+hash = "cd4869e40ed61ddcbb08dc05d007b49953d4baae"

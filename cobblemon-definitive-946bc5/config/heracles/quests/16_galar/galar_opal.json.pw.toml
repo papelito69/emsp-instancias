@@ -3,6 +3,6 @@ filename = "galar_opal.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/638ec8cd712eb0d3-galar_opal.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/89bbff38bdc550b7-galar_opal.json"
 hash-format = "sha1"
-hash = "638ec8cd712eb0d3bec1f4084d1b66e0c8f86c40"
+hash = "89bbff38bdc550b7318b2a8fcb32d9b3ce26ef29"

@@ -1,0 +1,8 @@
+name = "pokedex_kanto_75.json"
+filename = "pokedex_kanto_75.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6b8625aa347adc38-pokedex_kanto_75.json"
+hash-format = "sha1"
+hash = "6b8625aa347adc381486e5d4905d8bbe1c5c7555"

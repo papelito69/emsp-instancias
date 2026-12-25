@@ -1,0 +1,8 @@
+name = "leyt_zygarde.json"
+filename = "leyt_zygarde.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/18b100cfbbf479ae-leyt_zygarde.json"
+hash-format = "sha1"
+hash = "18b100cfbbf479ae2b96b324f54bd398ebd7a8a5"

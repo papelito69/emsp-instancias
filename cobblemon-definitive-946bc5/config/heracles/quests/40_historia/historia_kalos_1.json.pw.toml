@@ -1,0 +1,8 @@
+name = "historia_kalos_1.json"
+filename = "historia_kalos_1.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/17254e98c8b425ce-historia_kalos_1.json"
+hash-format = "sha1"
+hash = "17254e98c8b425ceecc9bbba31ab4d39770a3d1e"

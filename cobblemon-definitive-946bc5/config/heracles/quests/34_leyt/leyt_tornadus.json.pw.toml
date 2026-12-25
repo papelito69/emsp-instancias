@@ -1,0 +1,8 @@
+name = "leyt_tornadus.json"
+filename = "leyt_tornadus.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a4ed6f031f68c17f-leyt_tornadus.json"
+hash-format = "sha1"
+hash = "a4ed6f031f68c17fdb793aded7c7a37b25612bd1"

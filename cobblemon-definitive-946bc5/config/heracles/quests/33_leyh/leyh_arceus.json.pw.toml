@@ -1,0 +1,8 @@
+name = "leyh_arceus.json"
+filename = "leyh_arceus.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/de59671002820d18-leyh_arceus.json"
+hash-format = "sha1"
+hash = "de59671002820d180e40042003b5a8cd150fd3a3"

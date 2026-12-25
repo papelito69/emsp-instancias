@@ -1,0 +1,8 @@
+name = "leyt_diancie.json"
+filename = "leyt_diancie.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f556559104bf925c-leyt_diancie.json"
+hash-format = "sha1"
+hash = "f556559104bf925ca11b7464f5a387ebf5bffe6f"

@@ -1,0 +1,8 @@
+name = "leyu_naganadel.json"
+filename = "leyu_naganadel.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/62ff66c8020c4031-leyu_naganadel.json"
+hash-format = "sha1"
+hash = "62ff66c8020c4031e55e7f0e04873293f474a348"

@@ -1,0 +1,8 @@
+name = "leyh_latias.json"
+filename = "leyh_latias.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/494bbbfa113bee48-leyh_latias.json"
+hash-format = "sha1"
+hash = "494bbbfa113bee481d2d5405fdd9a80809ee8e30"

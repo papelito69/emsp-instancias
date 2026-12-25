@@ -1,0 +1,8 @@
+name = "leyp_gougingfire.json"
+filename = "leyp_gougingfire.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1ec1f7a434a2ee9e-leyp_gougingfire.json"
+hash-format = "sha1"
+hash = "1ec1f7a434a2ee9e19e4989fbf29bc5c0e0c4cc2"

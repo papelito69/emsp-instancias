@@ -1,0 +1,8 @@
+name = "leyf_anvipersial.json"
+filename = "leyf_anvipersial.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2addeefcccd37ce8-leyf_anvipersial.json"
+hash-format = "sha1"
+hash = "2addeefcccd37ce83205743250ebea21732fe59c"

@@ -1,0 +1,8 @@
+name = "leyg_enamorus.json"
+filename = "leyg_enamorus.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2d6b7ec92aae7826-leyg_enamorus.json"
+hash-format = "sha1"
+hash = "2d6b7ec92aae782646099df2364ec2e30a1cdc3d"

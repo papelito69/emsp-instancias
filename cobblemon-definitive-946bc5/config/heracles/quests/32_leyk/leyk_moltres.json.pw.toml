@@ -1,0 +1,8 @@
+name = "leyk_moltres.json"
+filename = "leyk_moltres.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/17b4c3d580ae69cf-leyk_moltres.json"
+hash-format = "sha1"
+hash = "17b4c3d580ae69cfbc26b0dd4db376ba7f0659d7"

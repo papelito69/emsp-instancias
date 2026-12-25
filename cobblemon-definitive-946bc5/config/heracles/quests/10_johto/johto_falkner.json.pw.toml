@@ -3,6 +3,6 @@ filename = "johto_falkner.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3990750fdcca3245-johto_falkner.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/08c384b0678c123b-johto_falkner.json"
 hash-format = "sha1"
-hash = "3990750fdcca3245a0c5fc5b520911cdee56aa18"
+hash = "08c384b0678c123b2a3b9d091d2bf862789f5548"

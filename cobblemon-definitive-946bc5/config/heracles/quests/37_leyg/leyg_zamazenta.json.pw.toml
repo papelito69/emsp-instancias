@@ -1,0 +1,8 @@
+name = "leyg_zamazenta.json"
+filename = "leyg_zamazenta.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f85e686153f846db-leyg_zamazenta.json"
+hash-format = "sha1"
+hash = "f85e686153f846db29e5a8edbeab845c74929056"

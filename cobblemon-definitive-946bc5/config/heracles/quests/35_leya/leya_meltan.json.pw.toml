@@ -1,0 +1,8 @@
+name = "leya_meltan.json"
+filename = "leya_meltan.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7b148a212dbe6f06-leya_meltan.json"
+hash-format = "sha1"
+hash = "7b148a212dbe6f06db701249a18f9de649ef60c9"

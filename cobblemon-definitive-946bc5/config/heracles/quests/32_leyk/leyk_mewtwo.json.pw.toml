@@ -1,0 +1,8 @@
+name = "leyk_mewtwo.json"
+filename = "leyk_mewtwo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/be0f5daea832e424-leyk_mewtwo.json"
+hash-format = "sha1"
+hash = "be0f5daea832e424b8bdb893276b1319d888af51"

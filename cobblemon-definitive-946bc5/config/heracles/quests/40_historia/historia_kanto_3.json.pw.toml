@@ -1,0 +1,8 @@
+name = "historia_kanto_3.json"
+filename = "historia_kanto_3.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/760f186af9fd5641-historia_kanto_3.json"
+hash-format = "sha1"
+hash = "760f186af9fd56413a102f12b42f67ce9265b80f"

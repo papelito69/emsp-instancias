@@ -1,0 +1,8 @@
+name = "leyh_rayquaza.json"
+filename = "leyh_rayquaza.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8f0f605d6d049389-leyh_rayquaza.json"
+hash-format = "sha1"
+hash = "8f0f605d6d049389cd004b9a397d3798a0dc73a1"

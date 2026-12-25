@@ -1,0 +1,8 @@
+name = "leyg_calyrex.json"
+filename = "leyg_calyrex.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dbb71f3cb211a50b-leyg_calyrex.json"
+hash-format = "sha1"
+hash = "dbb71f3cb211a50beb001af8755bfe25aefec285"

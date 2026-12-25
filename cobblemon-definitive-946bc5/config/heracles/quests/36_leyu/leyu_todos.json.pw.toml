@@ -1,0 +1,8 @@
+name = "leyu_todos.json"
+filename = "leyu_todos.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0a723b2b1d0bd99b-leyu_todos.json"
+hash-format = "sha1"
+hash = "0a723b2b1d0bd99bb0da9b7e3158f11924316671"

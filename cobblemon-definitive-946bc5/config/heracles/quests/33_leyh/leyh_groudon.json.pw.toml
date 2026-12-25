@@ -1,0 +1,8 @@
+name = "leyh_groudon.json"
+filename = "leyh_groudon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a7add5ec2044daeb-leyh_groudon.json"
+hash-format = "sha1"
+hash = "a7add5ec2044daebf5256023c4d75e817c641425"

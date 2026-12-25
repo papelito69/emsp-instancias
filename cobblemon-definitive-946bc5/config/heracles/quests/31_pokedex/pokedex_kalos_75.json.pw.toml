@@ -1,0 +1,8 @@
+name = "pokedex_kalos_75.json"
+filename = "pokedex_kalos_75.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8d84ff5f1c89cd8f-pokedex_kalos_75.json"
+hash-format = "sha1"
+hash = "8d84ff5f1c89cd8fe2e6fa87861dd8ef618e3810"

@@ -1,0 +1,8 @@
+name = "leya_tapukoko.json"
+filename = "leya_tapukoko.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/feea35cac00b1eb5-leya_tapukoko.json"
+hash-format = "sha1"
+hash = "feea35cac00b1eb5fd0b50f66f28b55c0ddf19aa"

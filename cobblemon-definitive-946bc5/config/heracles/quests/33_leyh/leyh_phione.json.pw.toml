@@ -1,0 +1,8 @@
+name = "leyh_phione.json"
+filename = "leyh_phione.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b5760041d9365354-leyh_phione.json"
+hash-format = "sha1"
+hash = "b5760041d9365354fbd02389c386182e8630c1b8"

@@ -1,0 +1,8 @@
+name = "historia_inicio.json"
+filename = "historia_inicio.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3481bf58b3aa9370-historia_inicio.json"
+hash-format = "sha1"
+hash = "3481bf58b3aa93703a6bb66371dd5e978bc229af"

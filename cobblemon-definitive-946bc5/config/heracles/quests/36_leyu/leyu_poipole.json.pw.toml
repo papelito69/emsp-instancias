@@ -1,0 +1,8 @@
+name = "leyu_poipole.json"
+filename = "leyu_poipole.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ecb7e6e6139eb9dc-leyu_poipole.json"
+hash-format = "sha1"
+hash = "ecb7e6e6139eb9dc5100315108d7ec6bc20004d3"

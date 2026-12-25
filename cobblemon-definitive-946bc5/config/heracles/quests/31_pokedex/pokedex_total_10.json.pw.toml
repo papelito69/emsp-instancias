@@ -1,0 +1,8 @@
+name = "pokedex_total_10.json"
+filename = "pokedex_total_10.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4079dbc23d7f0e51-pokedex_total_10.json"
+hash-format = "sha1"
+hash = "4079dbc23d7f0e518229281c5a386c9ff8a44e74"

@@ -3,6 +3,6 @@ filename = "alola_ilima.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d0a8ce09e83a1d0d-alola_ilima.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bc9c978f851d8a20-alola_ilima.json"
 hash-format = "sha1"
-hash = "d0a8ce09e83a1d0dc72305cefdce9db8adadc990"
+hash = "bc9c978f851d8a201106471d9746638fdcc1eeb3"

@@ -1,0 +1,8 @@
+name = "leyh_manaphy.json"
+filename = "leyh_manaphy.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0ad9873a11c97ed8-leyh_manaphy.json"
+hash-format = "sha1"
+hash = "0ad9873a11c97ed822fe34f16fd761080db1258f"

@@ -1,0 +1,8 @@
+name = "leya_silvally.json"
+filename = "leya_silvally.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0dc0cec9172abd1c-leya_silvally.json"
+hash-format = "sha1"
+hash = "0dc0cec9172abd1c5de7f0f4268dce7cdf7dd82f"

@@ -1,0 +1,8 @@
+name = "leyk_raikou.json"
+filename = "leyk_raikou.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b94aa60814ef2393-leyk_raikou.json"
+hash-format = "sha1"
+hash = "b94aa60814ef2393d5f89c2c180c1d6cb0433c6e"

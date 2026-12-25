@@ -1,0 +1,8 @@
+name = "leyt_virizion.json"
+filename = "leyt_virizion.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5411e6983959620f-leyt_virizion.json"
+hash-format = "sha1"
+hash = "5411e6983959620f88fd6344976bd19fea071ab6"

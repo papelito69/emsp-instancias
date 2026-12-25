@@ -1,0 +1,8 @@
+name = "leyp_roaringmoon.json"
+filename = "leyp_roaringmoon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/19cf7924c607c7f7-leyp_roaringmoon.json"
+hash-format = "sha1"
+hash = "19cf7924c607c7f743c1a4e75794641f37994b7e"

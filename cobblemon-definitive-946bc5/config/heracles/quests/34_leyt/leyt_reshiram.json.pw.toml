@@ -1,0 +1,8 @@
+name = "leyt_reshiram.json"
+filename = "leyt_reshiram.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/71304b037907c3aa-leyt_reshiram.json"
+hash-format = "sha1"
+hash = "71304b037907c3aa4307ab572cfc7a1304e24912"

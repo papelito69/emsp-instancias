@@ -1,0 +1,8 @@
+name = "leyf_regisculk.json"
+filename = "leyf_regisculk.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1888d95dd4fe8684-leyf_regisculk.json"
+hash-format = "sha1"
+hash = "1888d95dd4fe8684833cdfdbc762ca7c6e515bf4"

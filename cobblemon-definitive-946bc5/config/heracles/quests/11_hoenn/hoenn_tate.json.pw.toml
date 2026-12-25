@@ -3,6 +3,6 @@ filename = "hoenn_tate.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8c7ccfad64db3826-hoenn_tate.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3957db10b1c92c3a-hoenn_tate.json"
 hash-format = "sha1"
-hash = "8c7ccfad64db38260f6d2cf163b471ac52fce739"
+hash = "3957db10b1c92c3a99abdf165f5e51bee823f088"

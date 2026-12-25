@@ -1,0 +1,8 @@
+name = "historia_johto_1.json"
+filename = "historia_johto_1.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/de65e25a6e9ea300-historia_johto_1.json"
+hash-format = "sha1"
+hash = "de65e25a6e9ea300de630cdc46e9aa7dadb2757a"

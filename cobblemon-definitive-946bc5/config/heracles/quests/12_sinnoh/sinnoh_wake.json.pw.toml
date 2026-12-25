@@ -3,6 +3,6 @@ filename = "sinnoh_wake.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ec02412366a13934-sinnoh_wake.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ec3d39f5720e270d-sinnoh_wake.json"
 hash-format = "sha1"
-hash = "ec02412366a1393456eea5098a8568da6d7d4a45"
+hash = "ec3d39f5720e270d957b36fa40b2b4fe0957d86b"

@@ -3,6 +3,6 @@ filename = "kalos_olympia.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4747c864f910a94e-kalos_olympia.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3baa9b6a50d1f378-kalos_olympia.json"
 hash-format = "sha1"
-hash = "4747c864f910a94ec4622c97039067b0a1f4439a"
+hash = "3baa9b6a50d1f37892aea1894742ff1b82810078"

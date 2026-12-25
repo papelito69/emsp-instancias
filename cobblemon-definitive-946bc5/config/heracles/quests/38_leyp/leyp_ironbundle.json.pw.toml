@@ -1,0 +1,8 @@
+name = "leyp_ironbundle.json"
+filename = "leyp_ironbundle.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/22ace86d3cacd649-leyp_ironbundle.json"
+hash-format = "sha1"
+hash = "22ace86d3cacd649b149a025f9bdea26d770130b"

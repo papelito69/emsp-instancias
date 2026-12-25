@@ -1,0 +1,8 @@
+name = "pokedex_paldea_50.json"
+filename = "pokedex_paldea_50.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6b3e9fe2171224b9-pokedex_paldea_50.json"
+hash-format = "sha1"
+hash = "6b3e9fe2171224b9030833c46d34c47b6419b621"

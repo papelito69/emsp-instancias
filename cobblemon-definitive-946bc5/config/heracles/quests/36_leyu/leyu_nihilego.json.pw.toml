@@ -1,0 +1,8 @@
+name = "leyu_nihilego.json"
+filename = "leyu_nihilego.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13541a398d78b4ab-leyu_nihilego.json"
+hash-format = "sha1"
+hash = "13541a398d78b4abcbc084f811b8e32cee13bee8"

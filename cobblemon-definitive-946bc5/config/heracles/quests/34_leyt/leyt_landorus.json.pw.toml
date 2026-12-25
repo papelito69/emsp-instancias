@@ -1,0 +1,8 @@
+name = "leyt_landorus.json"
+filename = "leyt_landorus.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8052cbd3ee04fbd5-leyt_landorus.json"
+hash-format = "sha1"
+hash = "8052cbd3ee04fbd5ce5a3e47c96331927f6a787c"

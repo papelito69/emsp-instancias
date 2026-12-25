@@ -1,0 +1,8 @@
+name = "leyk_suicune.json"
+filename = "leyk_suicune.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e03e39d63b3aba2e-leyk_suicune.json"
+hash-format = "sha1"
+hash = "e03e39d63b3aba2e132e8aa0b025e5421472271b"

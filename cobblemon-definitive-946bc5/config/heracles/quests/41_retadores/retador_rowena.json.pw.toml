@@ -1,0 +1,8 @@
+name = "retador_rowena.json"
+filename = "retador_rowena.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c3c17f88c6d8292c-retador_rowena.json"
+hash-format = "sha1"
+hash = "c3c17f88c6d8292c5543a378ba6f7ff48b36d997"

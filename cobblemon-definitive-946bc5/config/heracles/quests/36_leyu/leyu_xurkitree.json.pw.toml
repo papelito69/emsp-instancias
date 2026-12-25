@@ -1,0 +1,8 @@
+name = "leyu_xurkitree.json"
+filename = "leyu_xurkitree.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a40658e0a6190163-leyu_xurkitree.json"
+hash-format = "sha1"
+hash = "a40658e0a61901637d3b475911a9fa00bcece46c"

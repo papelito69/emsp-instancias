@@ -1,0 +1,8 @@
+name = "pokedex_sinnoh_50.json"
+filename = "pokedex_sinnoh_50.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8eac3c3c8c1a9a95-pokedex_sinnoh_50.json"
+hash-format = "sha1"
+hash = "8eac3c3c8c1a9a95c6ba3400300a89a8f718d909"

@@ -1,0 +1,8 @@
+name = "leyk_lugia.json"
+filename = "leyk_lugia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/22da1b78e8edf15c-leyk_lugia.json"
+hash-format = "sha1"
+hash = "22da1b78e8edf15c23e644b14f8a2fd96562bc4f"

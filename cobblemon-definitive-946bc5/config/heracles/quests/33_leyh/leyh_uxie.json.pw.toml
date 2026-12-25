@@ -1,0 +1,8 @@
+name = "leyh_uxie.json"
+filename = "leyh_uxie.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ac3e227a08d10751-leyh_uxie.json"
+hash-format = "sha1"
+hash = "ac3e227a08d10751a3f0593c2b1cfc4017c3dde6"

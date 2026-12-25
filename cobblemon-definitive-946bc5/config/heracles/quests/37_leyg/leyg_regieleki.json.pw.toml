@@ -1,0 +1,8 @@
+name = "leyg_regieleki.json"
+filename = "leyg_regieleki.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/54e5e048c0d6d49f-leyg_regieleki.json"
+hash-format = "sha1"
+hash = "54e5e048c0d6d49f44d3ce901bf5744d8eaf253b"

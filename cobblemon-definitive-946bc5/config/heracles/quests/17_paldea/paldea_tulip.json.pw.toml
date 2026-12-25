@@ -3,6 +3,6 @@ filename = "paldea_tulip.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4ebb5d0faa80c9a0-paldea_tulip.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e998fa28e758810-paldea_tulip.json"
 hash-format = "sha1"
-hash = "4ebb5d0faa80c9a09ab24ec7f042829c52820422"
+hash = "9e998fa28e758810ac0fc7f139fb1dc9a468cd6f"

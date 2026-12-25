@@ -1,0 +1,8 @@
+name = "historia_teselia_3.json"
+filename = "historia_teselia_3.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dc1c3edaf2d7cbde-historia_teselia_3.json"
+hash-format = "sha1"
+hash = "dc1c3edaf2d7cbde472b50ae41be03ac49161bdb"

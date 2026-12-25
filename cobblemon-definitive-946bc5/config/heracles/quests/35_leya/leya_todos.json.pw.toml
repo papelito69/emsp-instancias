@@ -1,0 +1,8 @@
+name = "leya_todos.json"
+filename = "leya_todos.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ece5e404611c7f36-leya_todos.json"
+hash-format = "sha1"
+hash = "ece5e404611c7f36e71230b020d1940870ad36b2"

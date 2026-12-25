@@ -1,0 +1,8 @@
+name = "leyk_zapdos.json"
+filename = "leyk_zapdos.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3e48fa5295cb65ca-leyk_zapdos.json"
+hash-format = "sha1"
+hash = "3e48fa5295cb65ca69c2df3ed5944652f7dc890b"

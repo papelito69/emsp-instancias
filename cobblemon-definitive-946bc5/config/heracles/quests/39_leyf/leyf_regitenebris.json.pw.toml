@@ -1,0 +1,8 @@
+name = "leyf_regitenebris.json"
+filename = "leyf_regitenebris.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/efa34be690cbcb36-leyf_regitenebris.json"
+hash-format = "sha1"
+hash = "efa34be690cbcb36d53238ec3786976509334714"

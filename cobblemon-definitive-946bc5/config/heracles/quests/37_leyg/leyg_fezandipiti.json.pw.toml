@@ -1,0 +1,8 @@
+name = "leyg_fezandipiti.json"
+filename = "leyg_fezandipiti.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fbfe4e76812af1b0-leyg_fezandipiti.json"
+hash-format = "sha1"
+hash = "fbfe4e76812af1b06f0d339231986a49721f8828"

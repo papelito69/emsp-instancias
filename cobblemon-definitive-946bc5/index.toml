@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "b7b6ebda54f263fa4d9cb3ca2a17bf756cf3f125f0098d763b5ca9d5c9da3cd4"
+hash = "caee4f0e41c3cc9725e1a0b0ec145980df6bffae68d311dfe552e1a702d34a2d"
 metafile = true
 
 [[files]]
@@ -207,7 +207,7 @@ metafile = true
 
 [[files]]
 file = "config/capture_xp.json.pw.toml"
-hash = "cd7d3efafd457f83f304244786d06e447dae5c44f7c0c27c3a17e347312bff96"
+hash = "eead93073484307d7b1456da5b5b4545b63753b48f27f4b8cad5cf9aece7431d"
 metafile = true
 
 [[files]]
@@ -247,7 +247,7 @@ metafile = true
 
 [[files]]
 file = "config/cobbledollars/bank.json.pw.toml"
-hash = "b6f782f11d4d5d6ca776ea466f932b2b074b36a17ec78167bdd06ffab03e7608"
+hash = "6763dd163fb1ca14527060b60cc39a86737eff9e297d6707c690433f5c237cdb"
 metafile = true
 
 [[files]]
@@ -262,7 +262,7 @@ metafile = true
 
 [[files]]
 file = "config/cobbledollars/default_shop.json.pw.toml"
-hash = "e6645084ac40a290dd3a53e91d6b0798ce26a5be05a7105cd12d6f396f78aeb6"
+hash = "68d7abead8ad3ab888c4e1daa3ae1079fa3b4ae48774aba05ea8cd6e99ae9faf"
 metafile = true
 
 [[files]]
@@ -312,7 +312,7 @@ metafile = true
 
 [[files]]
 file = "config/cobblemon_battle_tower/bp_shop_items.json.pw.toml"
-hash = "da22ac9e815ad5905bb0a521029848b9b575f15e9a2f8abcde758fbe8d22fc2a"
+hash = "1a59217ea11dedf3f1d3c1fe23aacb5379c5abe05558059946747602264fd676"
 metafile = true
 
 [[files]]
@@ -546,6 +546,11 @@ hash = "69e1b31ed5b2d64d62c53b35da3a760e1bd83053805d299f0a180444c558d89d"
 metafile = true
 
 [[files]]
+file = "config/cobblemontrialsedition.toml.pw.toml"
+hash = "fdc43068b164f25e2b3b8b14c8ac5b0244a6893a196813dffa20264d1abfdb71"
+metafile = true
+
+[[files]]
 file = "config/cobblenav/client-config.json.pw.toml"
 hash = "e8de669c9186db93cebc3d6c0fbc75aa152cd10cbf873672f3b4bbe7e25c3fc7"
 metafile = true
@@ -641,6 +646,11 @@ hash = "96fae4bd9d8117b8b19cff96cc46983dfa2ad8c7fda330d2fbeefff25b54a295"
 metafile = true
 
 [[files]]
+file = "config/easy-utility-mc.json.pw.toml"
+hash = "8494f6a7bfd0a31f0c55dbb4ba45f09c1d525276d36623f9913b678ca1f87cf7"
+metafile = true
+
+[[files]]
 file = "config/emotecraft.json.pw.toml"
 hash = "46f3f580e58ee04c71597dc3cbbb70a83e960f7faf9756f12bfa62c7608777f3"
 metafile = true
@@ -687,7 +697,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "93a26dd24160bd42c14c00dcfaf28a0cfb1e0d901381f1c399ba1f26ccffd1e8"
+hash = "14145011c9d349307dd10b36df53a14afe5e4dc83a24a9c0de24a00e6858a5b4"
 metafile = true
 
 [[files]]
@@ -722,12 +732,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/group_settings.json.pw.toml"
-hash = "2eea58f207a65bf71eb59e13d15cda15d9f6bbc1f6cadf3603a56d365c0726f8"
+hash = "21786c4c956bf6ac3f17212a4ad4be3f150afab39967f4a7756488fb91fe00b9"
 metafile = true
 
 [[files]]
 file = "config/heracles/groups.txt.pw.toml"
-hash = "2bd9475740176996d0762901fb2e04fd3aad5deff51a6227a6d9b0313f69d903"
+hash = "624a6f32a7e8d5047cf8d2dc43416fd510244a4ac9cf4242acd386b9ed5ba6cf"
 metafile = true
 
 [[files]]
@@ -757,7 +767,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/01_inicio/inicio_hola.json.pw.toml"
-hash = "53e52db56c6c04b5988ed4fef4ea7fbc7c08f72d1c1951db35cb498d7f6520f4"
+hash = "42bf44c7c74fcb77a2dc73517a76fd846e9c7c27993c723526c22d8af1a0d849"
 metafile = true
 
 [[files]]
@@ -877,12 +887,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/03_combate/combate_experiencia.json.pw.toml"
-hash = "3f161836b5aadbcfbbb1d84b2aab4200f7d94ce179367afd5e8284c4bb5bcd50"
+hash = "775aeb27b9e29ddc07ee441f946340127edd038d7a0c4a45764924def801c86e"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/03_combate/combate_iv.json.pw.toml"
-hash = "721d61a26561b54a34d0b6ea865f2741561551e801b8d3a1eb1545faec7d3e7f"
+hash = "37f328b0783e7e406d32f02c6596d330d5ff7d342b520c4bc338d6ced53d3010"
 metafile = true
 
 [[files]]
@@ -1162,22 +1172,22 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/09_kanto/kanto_blaine.json.pw.toml"
-hash = "916476763c3346bcb06c2b011b987de555b9cd65a8bc664c8ccc4fc8945e645c"
+hash = "cc6937aafb2fc739b1146e3aae6020d731f82b31ba149c0eb8f29fb642be9f32"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/09_kanto/kanto_brock.json.pw.toml"
-hash = "762abe19ae624a83b403c9b6c6650d4148ec41b51c2690125be7128b6bdba676"
+hash = "73f066389589593f1660d518208982a29eeefaba9a9e94c4c0eefaf5f3abeb92"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/09_kanto/kanto_erika.json.pw.toml"
-hash = "5d49261ccea1bcf4ea5c2b35d0bc077f50fe32117a69f32ee33d3662726030bb"
+hash = "81653c738e1448fe66129135ecac84912501b27c3cf80c7f63e7935341a36fe4"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/09_kanto/kanto_giovanni.json.pw.toml"
-hash = "7f010d0c70b6c2cdafdd090d34aa092aef84c081089d2c45840e6828c4999f5a"
+hash = "2e5d8e64aa0426d01dcc8a6213a36547db8e0878ffffdaef1d13631c63b7f2cb"
 metafile = true
 
 [[files]]
@@ -1187,7 +1197,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/09_kanto/kanto_koga.json.pw.toml"
-hash = "4f194b2f6d4b402704a8b1cdb7c9cad9d2d176140181f59c961ee6200ac0bb28"
+hash = "a7ccd5dcff7625f5c0e33a1c6486c48687d5cdf19396b7544ecb973ffa83f4ab"
 metafile = true
 
 [[files]]
@@ -1197,7 +1207,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/09_kanto/kanto_misty.json.pw.toml"
-hash = "d934b3e1d947a064adcd5f410e7727cc3d094ba476d294ed984594a265a57062"
+hash = "de595abed04be0d85c6cec96c943737fda32b71be52ef5ce30e6a37623212c6e"
 metafile = true
 
 [[files]]
@@ -1217,22 +1227,22 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/10_johto/johto_bugsy.json.pw.toml"
-hash = "cddada583ce0a55f4a8805e9e7dd0e0ee30dada053d24761e89c5ff5ea28ebe9"
+hash = "e5666cf54e2bcc297877cd6b56a1326ec38e8a036a84cfe40a35f4fb957d6962"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/10_johto/johto_chuck.json.pw.toml"
-hash = "5cb3c745e5f01f006556c924db5a03f6128662f7d2e0eff85d4db0da50848589"
+hash = "7aa237a399e0091492143e08fd5f4ce503ce29586f35eda8d08e89038d73ef74"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/10_johto/johto_clair.json.pw.toml"
-hash = "9af3013a7e94f24befb8f591d214e9f511e50569a78f4a8ea0ba7c1c9abf1c94"
+hash = "46e03febfaa79a6236d70dc8cf624130dde2ab0c24e1894fd1fd09ce1f4623ed"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/10_johto/johto_falkner.json.pw.toml"
-hash = "b1d50b2b4eac9cf33ca2aa16da04c9d08741e2c5f5ca9158950524f86106d8a4"
+hash = "8b53575eec2344fcd561329ef887b8c5c28c3e484b2221d185ccc838d46fb0b8"
 metafile = true
 
 [[files]]
@@ -1252,12 +1262,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/10_johto/johto_morty.json.pw.toml"
-hash = "8ff97416a6b3e70d62e3cc97cc08d4a622e82f4f28da2f71dca24ff5bd9ead42"
+hash = "54007d166d554559c4dda62cdb34076b97b2c2299272908e29b55507d4321352"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/10_johto/johto_pryce.json.pw.toml"
-hash = "29ba4bc49e772c985dd5f0a319fc5d0919e5b7f7c713aba19c8898cfe37880eb"
+hash = "370d0343ac8018abe21c9ae38efe8cc6f44096ec302292cf7e69a599b4d91ddf"
 metafile = true
 
 [[files]]
@@ -1272,12 +1282,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/11_hoenn/hoenn_brawly.json.pw.toml"
-hash = "a0bed328d84f8bdd0f0392f18e65a761b0ca9d02f8ea93ac59c252ddf7e8bdb6"
+hash = "50e53ce264baf93120a2315083b1b6d8087da446e2ba703d881cf7b3792b2c4b"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/11_hoenn/hoenn_flannery.json.pw.toml"
-hash = "7f439a244c38df0e83eca10409b58c80081395a27a9d62b5fdadef53a3cf8c1e"
+hash = "fd56dba3ba4fadf5e4e2cdc6b684b1a17da8c809542648e90eaecd1cda1395b3"
 metafile = true
 
 [[files]]
@@ -1292,7 +1302,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/11_hoenn/hoenn_norman.json.pw.toml"
-hash = "28f77c5dae1c581d2cef095c96ca1ef7c86b2b4bce13feaad508f7b59597b1ca"
+hash = "3a58cbe00ca2a05b92be46ba490ad0a74beab188130d669aecf0c9b65a9e9b2c"
 metafile = true
 
 [[files]]
@@ -1302,17 +1312,17 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/11_hoenn/hoenn_roxanne.json.pw.toml"
-hash = "476e96c5c0c5aaa99ad8b5c86ec888ed3798de0d7620bad2315659cc2490e8d2"
+hash = "b76875bbf4078c4c179e835b866d2d80f70c36ddae564f5bf948dcaed3b19bcc"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/11_hoenn/hoenn_tate.json.pw.toml"
-hash = "68ddf9ec06d2f185d4faed5aa34b052eb0f142acf161d2765299fa73f09b6257"
+hash = "4b27a864963017503a48067aebdc28a1ac8270f77210c5f08634e1e5b57f46a3"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/11_hoenn/hoenn_wallace.json.pw.toml"
-hash = "968070f442cbfa3668c0077635e676cb9e117a34aeaa06cab9df5167ca190a02"
+hash = "cf895a92e2f05906682f28383d09c72fa9f3d3eea90d83dc5bea4925ec25bc8f"
 metafile = true
 
 [[files]]
@@ -1332,17 +1342,17 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/12_sinnoh/sinnoh_candice.json.pw.toml"
-hash = "46382585b812adcd212efbcca5a86c7e6c958c06dd4787bddc99f362f1312e22"
+hash = "4af7666dd136084249bf696b582b437aab80a63c7acd0844227fdcb5989afe62"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/12_sinnoh/sinnoh_fantina.json.pw.toml"
-hash = "4582712a03c34b611633a1aae63d49857949bb77ff2ef01b504bb7f2981d6fd9"
+hash = "0fe0de2d511dbf2d4892d07f342a411df397e9ecc0c62a4d9c19f707ac84e2e3"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/12_sinnoh/sinnoh_gardenia.json.pw.toml"
-hash = "b00c79a2ee466c8a634e226e7fd77439c00fc7c9359433aacf63678580b5c20c"
+hash = "3a6773519ebbd00da1fba4ec4c2a47afbcfc0efe0199159028a6d55f69308807"
 metafile = true
 
 [[files]]
@@ -1367,22 +1377,22 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/12_sinnoh/sinnoh_roark.json.pw.toml"
-hash = "a7458f3aacbe6599482f2d09a1cdaa414dcabfcd3a629c131a25a70d11d3be9c"
+hash = "be3135622c011d72c3067ca6aea374ade4ba117c57ba7a523471c7ff598652d8"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/12_sinnoh/sinnoh_volkner.json.pw.toml"
-hash = "ab5ef901e7d3d1862bf8e1c0950e438c0ff172b467840985eb675635a7ea76b0"
+hash = "2d5dad2e6eb54b12b76ea6cae785c5dbfc2e20378d391cb1ef578e246e7b9a1e"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/12_sinnoh/sinnoh_wake.json.pw.toml"
-hash = "fa51e04eabdf96800b8b88146011a3f7296e29e155fb3f16197b5cfafd236c02"
+hash = "ac057fa38e85813290b954abe4aa626a1ffaa0f3f467b01b3866a6bb7b5dbdcc"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/13_teselia/teselia_brycen.json.pw.toml"
-hash = "08ea59e6842d17d49d2e178de7d357f0a11fe138458646e7c955d5f058892136"
+hash = "8ca1e16a651a00b53a67be4a25ea8d23f2d8ed79b9aa9059cb4a61fd3eca1968"
 metafile = true
 
 [[files]]
@@ -1392,22 +1402,22 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/13_teselia/teselia_cilan.json.pw.toml"
-hash = "6534a1bb9c39f47510fa72f3a53d87b54b32837b231c8347da3ec8a41569fcaf"
+hash = "8234491dcc5ed1713b0502e6dc9b51f3ea028b6050130ad52091910fb4661da5"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/13_teselia/teselia_clay.json.pw.toml"
-hash = "9eb86251f0a36d639cc42d0b84fcf2f9b207fb890594aa15304937c9cae36e0c"
+hash = "ad44be5d1230d6996fc2a5d5fbfbbde94c909fd52d09b51763c2d4566309345e"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/13_teselia/teselia_drayden.json.pw.toml"
-hash = "93284d61fe7938818edbbd83a604aedf85c95d5382ae4d1ccec90ee47fbe1e09"
+hash = "3eb8466eaa9e15ba806356dbb81ed593535bc24c4784ce672668fe1441932228"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/13_teselia/teselia_elesa.json.pw.toml"
-hash = "45141deb07de8a84afbf789cb6ecd76b7a91f564f1a03f3eef3cf09bc66f4395"
+hash = "0fecd4f88aa132f14a7d226c8b0e4f05c391a669853dcabc538e60b4d4ce3ab4"
 metafile = true
 
 [[files]]
@@ -1417,7 +1427,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/13_teselia/teselia_lenora.json.pw.toml"
-hash = "10bb4d6e2766fe59734daa8023de1d8e1f0540fe058a97dbe1e9abe29bfc9b0c"
+hash = "f3aaead41ae949ad10dc2171b1622ced64602504401bdd0a15b9fd88fafcb25a"
 metafile = true
 
 [[files]]
@@ -1437,12 +1447,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/14_kalos/kalos_clemont.json.pw.toml"
-hash = "3f4c6004fb8aa7f19d8e5e51722e5e93014f1a97a3288fa685ec3e62be0c2fab"
+hash = "ad7e3290ed38495279001c1ccbb7881ff9d9f1c7325107dce14cc3aa053e40c9"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/14_kalos/kalos_grant.json.pw.toml"
-hash = "cacde2bc68237bc3303dfd9960b27612303d45bf7e35913f5a01603b20d3600a"
+hash = "c63394d97c8861627a1f5ae3ffc9302510b622c4bb5acc91b4e92b6e8ac502d2"
 metafile = true
 
 [[files]]
@@ -1462,12 +1472,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/14_kalos/kalos_olympia.json.pw.toml"
-hash = "8a035b55a1baa437be2da635b84ad380ffa77d43bc5c451896e2d7353d9a523c"
+hash = "b733c741d65aba323ce3bbbc46b53db3706a86e937353200981f9b5d8505c093"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/14_kalos/kalos_ramos.json.pw.toml"
-hash = "907281d7de7c2ba009d9e40af5c1d6882af401c35fa042c39f7c5ebdf3b92a0f"
+hash = "d004021c87188c84dbbb63c8a6721a254c82ac01c75dd51532121d6355c63ae8"
 metafile = true
 
 [[files]]
@@ -1482,22 +1492,22 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/14_kalos/kalos_viola.json.pw.toml"
-hash = "63874a9834f07bde3fef6cd9b27ccc25ff2fa9205f336b6c62c609f6fd67d25f"
+hash = "d7cce106602c0c2ed649c193a9b949f2ff8c03937d49291aff9d739cc43d85fe"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/14_kalos/kalos_wulfric.json.pw.toml"
-hash = "2b41ec124347eb63cf66f273fb94f5664bd3472863d465be73393f5f584643dc"
+hash = "4fb873bc05a185708999ab321e5221f4522e31a3e94fb5cd576df51014aa522e"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/15_alola/alola_acerola.json.pw.toml"
-hash = "c6f4f66d5e8dc9343295834a8fdeee1f1a9732e7fa1dc75156f0e9e6911cca2a"
+hash = "807b3555dd9b6c8a6029e71563483950f46bb0aca45f9b1081fcfd60adfc760e"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/15_alola/alola_hala.json.pw.toml"
-hash = "ec08c093f7815dc95470b3c063a677359c06131f7b5a9324dc2bb9114ccb27fc"
+hash = "64c34e1f6b219169d31a222c8204a2eec01be101e05aa8bb9b7d7a6d6c0fe4ef"
 metafile = true
 
 [[files]]
@@ -1507,7 +1517,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/15_alola/alola_ilima.json.pw.toml"
-hash = "4cc166c02f3170ccb1d4f7521b59ab2b1f2ba2c5271127d28f45876821d19f37"
+hash = "7771e3caf75b26d3aeb54670d3ec395c2fb8fd6c3880101c53d0269ecbd6d90b"
 metafile = true
 
 [[files]]
@@ -1517,7 +1527,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/15_alola/alola_kiawe.json.pw.toml"
-hash = "f2813dbfd73e00520f6972b6bcbc88f5aacae57b4b30aa27bc92c697de3c1f55"
+hash = "f451c1bf7ae3f42fab8d8cb7ca06b740f6ba8ac07a60286245377946d045561e"
 metafile = true
 
 [[files]]
@@ -1532,7 +1542,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/15_alola/alola_mallow.json.pw.toml"
-hash = "2f39586473208c63ea5fd33bbd07ebfb4bdd20602ef4124dec88b9e8d7aa1c79"
+hash = "0850d5bc0214a5a703a64bcc12e38dfcae3447603fc1b237cb8dc96a614a02ff"
 metafile = true
 
 [[files]]
@@ -1557,12 +1567,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/15_alola/alola_sophocles.json.pw.toml"
-hash = "b3249e09affec55790faad69ed155800ed71c222e0957e6c341de65b6a55ee41"
+hash = "40ee7921095105b2fdfe54aaa919f14b287e85e50ae4cef0b2f1175e399f90b1"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/16_galar/galar_bea.json.pw.toml"
-hash = "c56211a2341d9a65270e7e2604f5decc1fff8b18456281feda4fcc2b5da02412"
+hash = "7c366afcecb1d31ac6703d8ef5f5d08b55e4b1e1bed079c751b50b7c52005d42"
 metafile = true
 
 [[files]]
@@ -1587,27 +1597,27 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/16_galar/galar_milo.json.pw.toml"
-hash = "bc4b79d348d7341333d88fc996e4dcc62d97223e2744bae21480092b77bdeffd"
+hash = "5ea27697d766df11477aad9aa316f729f0c2d517f5e52619252a795b25ee7e17"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/16_galar/galar_nessa.json.pw.toml"
-hash = "fc88530bfd4e232e93bf20db41e82b6adaf8bbef1e506115955f13e96935fbf8"
+hash = "85799e6f4887e9864bdb747def2be270b2f51b6023e46c21fef03b4a0cf694f8"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/16_galar/galar_opal.json.pw.toml"
-hash = "b322be14f5da30370dab53cdb6f715a14d4525f12d9c842b429e18b72a9a5a62"
+hash = "eb66da9270c9f592b20872d08860dfd9d3220cf3d83f4db9b623725c7e444433"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/16_galar/galar_piers.json.pw.toml"
-hash = "be751bbaf750a5bb7692a2b49b36fb1ad3a00504d2b3622d74328640d3dd96bb"
+hash = "bc8bfa8323ea3d16298d69963dedda19e734a7229b01b236a657f0692f482a2a"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/16_galar/galar_raihan.json.pw.toml"
-hash = "f31712c8a534eebfe19dc4649c89a61a0439f8af6257d40846121debb7fd1205"
+hash = "6ff1937451595d0533c25145e4310a1cdb67ff1a1ba88be41b5cae726626459c"
 metafile = true
 
 [[files]]
@@ -1617,12 +1627,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/17_paldea/paldea_brassius.json.pw.toml"
-hash = "cb85f702da67610bfb2ea4016eae27a34c5b2744d7123c9efbbcb735f362c82e"
+hash = "675d0e40dd0ac504be07fab10e2dcd2359a7a0699769c74fe4683761dcfb7726"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/17_paldea/paldea_grusha.json.pw.toml"
-hash = "541645cf4f196ca011091b6dfac5bc92a01038be394267a70f45cbcf9e553c09"
+hash = "bebcec6aff3069e0ecbf31175aeb7ef02113993380855fc89c5b32923b1551b3"
 metafile = true
 
 [[files]]
@@ -1637,17 +1647,17 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/17_paldea/paldea_katy.json.pw.toml"
-hash = "e84f93c5cc75c0604e3340e644e31d9f3165fd2fd78069d044f23387fbede914"
+hash = "502da72d53049a0c6adfdccff39e3ba8620472609837490506fefec7300532fd"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/17_paldea/paldea_kofu.json.pw.toml"
-hash = "5058a246e04e54c0a0f62b18c275db51d0e49d54a504283fd4b446babf79dcee"
+hash = "12cc3a905e376da593f405d61038a310edf56f744a7685534ed4a99ea0c920d6"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/17_paldea/paldea_larry.json.pw.toml"
-hash = "a3359f0c93ce408316c4cfb724d3ac8c5f3e0cb2e9e6972778ea7dbb997a1a0b"
+hash = "1afa6c91cc7eed29ffbef273aa43b4b91335edc52674dc323117f0ae23602af3"
 metafile = true
 
 [[files]]
@@ -1667,7 +1677,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/17_paldea/paldea_tulip.json.pw.toml"
-hash = "7277299e08824217333823c600252d92ad5ca293218780dcdd164da46c829446"
+hash = "a7e7021f02c7ffc4c011ea35d16818ea291bf78c828d2eec844d9e62c883b042"
 metafile = true
 
 [[files]]
@@ -2156,8 +2166,1298 @@ hash = "9d34fa1e5e5d5c43eea1f196746dbeeb25f93661cf595544e79602c39d24aeb3"
 metafile = true
 
 [[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_alola_100.json.pw.toml"
+hash = "9667363a4cb5e031213f83b178a54efc29174bdeaeeccf6dad8bf5f64fdece36"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_alola_25.json.pw.toml"
+hash = "41fde00e290dcbc51840bfbd311c4c1fd75146dc03c0332e069f1784881802c2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_alola_50.json.pw.toml"
+hash = "af3dfe724175eac16e5ec6f4fdfca9fd179ab4cfd9234fc6ab00d7c8e3561601"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_alola_75.json.pw.toml"
+hash = "a51d7f1bc5c0661b5c5899776902dadb288b89a395ea19994b3b402e4c1d3ca3"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_galar_100.json.pw.toml"
+hash = "c328fecceb8e84c99ef18fb41f0569064c3569a11b869a24d68bb5788bb6d124"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_galar_25.json.pw.toml"
+hash = "dbd419edf58678502468e124151ba9033a296fd2b3d5f6caec71b6ce833d605d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_galar_50.json.pw.toml"
+hash = "b63293cedb8045a8b416002dad5a4d3685928f3948b81a9a44152db793a04499"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_galar_75.json.pw.toml"
+hash = "f933c5d126139c65f8636665e6587cb8b535922b81234ec3869daa87c6900a44"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_hisui_100.json.pw.toml"
+hash = "30a7c45d6b430d64cec173dd29b841ac794ed3272022c6f0434e3df84e112036"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_hisui_25.json.pw.toml"
+hash = "73fdd45eb23c81c3f6e27c566a74c8bb00f9ead4b241acc9ff454fdfb6a37058"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_hisui_50.json.pw.toml"
+hash = "fb6bb819bbd2af74655a6cf71749a6cd93f730c4484916f8db3359f779474f50"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_hisui_75.json.pw.toml"
+hash = "4b5c1b2f769d5f3de52c30f61350f9b0006df595231ab27678a7a991ef1a80be"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_hoenn_100.json.pw.toml"
+hash = "f9497cbd460952d0842b746a00efffbc420e3e1f46f7912d9dbc1cabed7ce5b9"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_hoenn_25.json.pw.toml"
+hash = "979ab3bc5431e60d4aa6099911341e97ee64dd80117e5d1251e29b5c088fdaa4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_hoenn_50.json.pw.toml"
+hash = "1225d4c33d2b17c68d48c0ecad49bf728cc4ed163eb4c4c20dfc36235e0bab17"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_hoenn_75.json.pw.toml"
+hash = "cfa7d4c6d7df21a71244a941c55bf08b5a0cccf4d777e083ea7904f03baad94f"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_johto_100.json.pw.toml"
+hash = "36d282cda98035fbfd0815133426fe3a0a08f20711c87c3dee95c15d16fe9543"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_johto_25.json.pw.toml"
+hash = "33ec5d5acb7880844d79b0e2e8d5abc22894439eb3260c3301c6006f42eac3a0"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_johto_50.json.pw.toml"
+hash = "5dfb1e79845f01fddbc95fceb71f4fb2f5c31cbad13e43b2f7d2d64623dc3507"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_johto_75.json.pw.toml"
+hash = "c2cc8fae67178c4a6d186f093b334cbc4c193b9a0581db73cfaf75d6254fe452"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_kalos_100.json.pw.toml"
+hash = "cc2ef6f6ef892b4504a04f6478cfbea1000ea71c28cf3675fa87889e60f518ee"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_kalos_25.json.pw.toml"
+hash = "80c1b4cab3689944e377eee693e09bc65455419d2305cb35a5354c10608159a0"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_kalos_50.json.pw.toml"
+hash = "31318cd253780fd84d758068031565b3b70117923469cc151b4701efe1ff3b17"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_kalos_75.json.pw.toml"
+hash = "55f24bc993c9622b931824bbaf12f738a4aed6992c013621bc7cde08b0e0c2d1"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_kanto_100.json.pw.toml"
+hash = "467a701f575373a65bb0ad3972aa33fc19dcc77ad255a169199a72baf9715e52"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_kanto_25.json.pw.toml"
+hash = "6c14bf7166c583789ad876e7cf8e13094882d9cc96e3497aed0ba543baffbdbe"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_kanto_50.json.pw.toml"
+hash = "338bceb78e0b6df3ff6111cb28cbfc5ba92d952548fcc3ebde95a9295a1e0d5b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_kanto_75.json.pw.toml"
+hash = "a61a2784d0d33325d5acd3d21d5260997f64423ce3b54115390f9bf6fec70e96"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_paldea_100.json.pw.toml"
+hash = "b267b3d4ee5b980e3c1db5e977fbd3bed50614247b1bebdc7fd13e6764b65911"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_paldea_25.json.pw.toml"
+hash = "e4cc503270c3446013095b33b0fdfab1cccebb58e942db225bf1658089657701"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_paldea_50.json.pw.toml"
+hash = "f7c57904ad489249f374bf90df211e36ecddaf0abeda5e1d1af3de6f7fc82f8c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_paldea_75.json.pw.toml"
+hash = "43dead372bc8ac54bb63bb803b87aab3e8dbf0234091203abf29595c473ca8f9"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_sinnoh_100.json.pw.toml"
+hash = "1364fa6a47be9eda4916c0b77b641f3d82861e9c60a7442ea055cd1da2e0efb4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_sinnoh_25.json.pw.toml"
+hash = "c53699e6ba2a7aff1dcc5c6363193cb02d825ffb3f71e2a4e2a0b87778d16b02"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_sinnoh_50.json.pw.toml"
+hash = "6a2561a7d2a0e7201ada50daffd84e1409c7131359c86e026d4107639ba0297b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_sinnoh_75.json.pw.toml"
+hash = "32d4e9ffee9ace8bf7d54b8d4381153ce4d5b1fd3a2b7a3114df37df2c2b488d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_total_10.json.pw.toml"
+hash = "6fbb54ccfd6be85de9ca7ffa0abee2e252d5aa8c7882725381c17ced41880828"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_total_100.json.pw.toml"
+hash = "a09c800739d77ac2da01dad5a177edf5fb7b9bfc3acb5031eec6311b84e25e59"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_total_1000.json.pw.toml"
+hash = "0c5ed2ea4b50080df31002554c74724ecec9911cc37947e84a497032d496a586"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_total_25.json.pw.toml"
+hash = "48948b5b9eba5dca2a17937bfea1cbf6e615fef79d573ca47731ef1d57dddda8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_total_250.json.pw.toml"
+hash = "2ad7272f5e11c6e2a991f6e1574d8300d73cc159bdfb9f259d055458630f7278"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_total_500.json.pw.toml"
+hash = "d5f068c60dd3a7d59d6b4f0a7b063ff52180ff99f9be8651761bad136ab8f1d7"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_total_75.json.pw.toml"
+hash = "8f4ae1047a2b3aa3e174c6866ce5f3a2890f062e4a99a34773d07772ace7506f"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_total_750.json.pw.toml"
+hash = "7219bc9cbb6e9cbedcaabbd4b799da18fa86556bf69a7b1de75162ead82926a2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_unova_100.json.pw.toml"
+hash = "4b6735a872021f1c00d2769cefe8b42a82e3db759af1ccc30c7ba72a40fa281c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_unova_25.json.pw.toml"
+hash = "5cb70d690f511451e9e909ed4ea7f1d40659ab60d947bbc3c242e3333f9868e8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_unova_50.json.pw.toml"
+hash = "45fc814db939f97fa183272838c0a17f3f862e68e16d34ee0f6dffd5ff0ab306"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/31_pokedex/pokedex_unova_75.json.pw.toml"
+hash = "8b49d40bef0afbfa2d4cc5a9ba558bd1ef39005044ae9916efbbb4d67480af7a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_articuno.json.pw.toml"
+hash = "96f811c4f6b4c7522b9610bd9e4c6b46806724369c43ff875af8f51d6a3b36a8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_celebi.json.pw.toml"
+hash = "da36e7814ad0ce0445c9982359d5b9ef90e6ce8d9a19959cffe10660e36bd43f"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_entei.json.pw.toml"
+hash = "5617ab6d6f04a97e5eaa27c9b24e67b6c723f8aa3e40898c48a7d9b3015543b1"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_guia.json.pw.toml"
+hash = "4aae64ea7dd9e2c78763df66a4853dfe0810d178b38d0ad44aaa94d0f34884fc"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_hooh.json.pw.toml"
+hash = "df062fea8d34eae80d15d74be1c3db30fa5162565acfe480532cfc23dde59655"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_lugia.json.pw.toml"
+hash = "df9c8f5d4811a8c162e7a2ac8494fff495b226629112d771a5254b9eb3219acc"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_mew.json.pw.toml"
+hash = "2dd7e2a5511987694a323a8b2f046f4f37865bc285031da89d5aa09c88f722b0"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_mewtwo.json.pw.toml"
+hash = "9012d54cdeefcd3d9e4544feab457f6ebb14408fbf0f258adbba3ec4dc9dbf6f"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_moltres.json.pw.toml"
+hash = "f3c2ec34806683f8dfefa58262ab2c9ebe0154d5e1422fb2f7a838986c73e49d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_raikou.json.pw.toml"
+hash = "c0fcb6788f21e9843870bdb7835d0132529866e2d124b016a063a58ed3fd92e6"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_suicune.json.pw.toml"
+hash = "5dc56cb73c7cd664de09f296d83295c06e0480844ad6a0fa27fdbf4b5830f200"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_todos.json.pw.toml"
+hash = "591fa6b682e72ddfdde92002175ea4a6b47c946b0995e2b26a3a8a4906e3c834"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/32_leyk/leyk_zapdos.json.pw.toml"
+hash = "c33f5e0e1468bc1e686d60165beb42e16d4898281eff98e202c27efe937e58f8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_arceus.json.pw.toml"
+hash = "cca156b747564784a454b7524273eefa60646367d5b62771eed42eaf95856875"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_azelf.json.pw.toml"
+hash = "4ef0468c636803f4a22280cc9feaa0384c4456d70caa520d0ee7611e17d637a4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_cresselia.json.pw.toml"
+hash = "92a86a275da2a7a449b03e36570d83d10f9955d2b38ed06b9f5f5a1b11a49d74"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_darkrai.json.pw.toml"
+hash = "6abb74f0c3a9b4173618a4075d61281186d8ee93bbfb478130ab1288435392b1"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_deoxys.json.pw.toml"
+hash = "bdef079629d06ded4494af3d01e85644070821435623b933da7d3ecbcf462dfc"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_dialga.json.pw.toml"
+hash = "6391345f1f086000be5a5a5ab81d01e3602e87c9c451f79efedff1f505b26e8a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_giratina.json.pw.toml"
+hash = "4000e9169dbb5f552bed8d017fdd797c81049cedb2cc0e03d851d20c673dc1b7"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_groudon.json.pw.toml"
+hash = "248ce8322b784c2959c2f85c36de26f0c28187d0960f0920b684c25767a2656d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_guia.json.pw.toml"
+hash = "3c02bae8e6b3e66bc0b0c1736581e69df61de41d4ac0cc1cd73afd6a58959057"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_heatran.json.pw.toml"
+hash = "1c54038fbde60d3b7fc706bd71d1f5bbe6db09c4a49ee74e3a8f686f87d08e67"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_jirachi.json.pw.toml"
+hash = "d6edd6fc77afa87c849dda6ae672fd5bb9ee0655ec68794221c14694a0a2025b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_kyogre.json.pw.toml"
+hash = "ac547b6edf738d592e4270445ecbd5d261888a489f9840303f25df9d0f854f6a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_latias.json.pw.toml"
+hash = "2214ff4f9f2b24fc78565eb62cc0648a725520dca95fbe622fa7af1f17c41503"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_latios.json.pw.toml"
+hash = "3d510e7f23dd98def1d6e656944672f88ec5d0746af157e19d986a9785a09657"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_manaphy.json.pw.toml"
+hash = "4ce9c9e37650b99c6648cae3c368f36d4125c4c346d04fe632902177aca96a38"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_mesprit.json.pw.toml"
+hash = "f343eb1dccd636793102eeb20d14b35853e151d653ac6d2d27faa20af90bb324"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_palkia.json.pw.toml"
+hash = "94999e3881c72802ae825753993a9bb3dd2e71f8f8de627bc2b60ea15b840c68"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_phione.json.pw.toml"
+hash = "b6e74faaedef34109b5e389378a28d74fba5591d5b79b78030110131b52f7d65"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_rayquaza.json.pw.toml"
+hash = "9572e60908d5010f76d9597b64e74319cd281f059b7219d27e40c3a819a9e8c2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_regice.json.pw.toml"
+hash = "a145d7fd7ad986df9e5493a838308ac79a62c98a9724b1eedc3d52135b3ac051"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_regigigas.json.pw.toml"
+hash = "bc1a045e544f3fbbb2a536105ccd8315b51e06f3d2eb09306804c3a64d1623c4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_regirock.json.pw.toml"
+hash = "979f33eeeaee74b3dc4a7a6947c34d8f706ae790f052c0ec4fed38e33c4170b6"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_registeel.json.pw.toml"
+hash = "15934689098de725222bb91374d64ee52396a2fc0a5085ebd87fa9adb0722d0a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_shaymin.json.pw.toml"
+hash = "774a61e90b7fa17121df89b4b8c1c449da70e1099db285f0ab8750f118b1b866"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_todos.json.pw.toml"
+hash = "b2c00d8384fb87b7c6f8144617f5b10e8794a3474607baab416c978d5eadd1b0"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/33_leyh/leyh_uxie.json.pw.toml"
+hash = "5a5e5f7c9453e736130102622890203cd20b05befd1e77adcb9a1c21801713a6"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_cobalion.json.pw.toml"
+hash = "14767d93a814efa093b492e97a34956d88a00ec8441a877fa6c7fc3dd2cd3f96"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_diancie.json.pw.toml"
+hash = "ea69d227aab0bca0127849ffd01a957cd6c622a1d31e0989d1a8b33ecbb25ce4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_genesect.json.pw.toml"
+hash = "386fb8bea1446084431da46dd380e947cb12dd9df043eae39362e04c1af05a3b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_guia.json.pw.toml"
+hash = "8954bff48f320c9858ab940e544b0645006bab83560478e65fcafe9f4526f400"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_hoopa.json.pw.toml"
+hash = "46a8d61da306fef20617f0392e229245bfa9d6f221041362b0a711e54f934d87"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_keldeo.json.pw.toml"
+hash = "eb17cac55601354ca1a2d50d00ea04e869ff9b5b91648add0e78c5431718226a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_kyurem.json.pw.toml"
+hash = "d837c3d4d21dfe5ee43e1c9687708576ef1a3dc6f7c22f287611187bf3f444db"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_landorus.json.pw.toml"
+hash = "16600a757e9ae6cf70941351bb4108b317cd4700c7d666f03492e81f2745a715"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_meloetta.json.pw.toml"
+hash = "b1caa37b810ccafdf4950593fc96619abeb8b56168eba8e707f9b921d20d6685"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_reshiram.json.pw.toml"
+hash = "ec78681445660e8a8eb01bc0bb289bb358217c77b384b4fcfe7df32d99ab6c0d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_terrakion.json.pw.toml"
+hash = "5ded3617d28ccbd4f12a517956d8a700b07c699ed2c226a7183743e0a9ff5175"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_thundurus.json.pw.toml"
+hash = "e81853fd1f8ed5319ad5dbb83bfc992575ddecffed9af332f2a8185cc7632caa"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_todos.json.pw.toml"
+hash = "fc21e724b79e95b191a4cca8ad1642adb8e8a696fa9def135d4cb767e3de2ed2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_tornadus.json.pw.toml"
+hash = "8599ab52e965a6e0b29ecb84c776fe754a50c206030b0d9d9fb3aa7a2ab2d877"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_victini.json.pw.toml"
+hash = "3839a44f6809b9a471a230990a942bd12ef365de89728a5fafc054098bedc4b0"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_virizion.json.pw.toml"
+hash = "ec968e7ad618543fcdb345c29c0f56cd2097446344cd0410e93c7d2d85775e57"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_volcanion.json.pw.toml"
+hash = "7c8e643e7379923e43cbdc42559ecb29de3db27295a6bd9c046372fa8493b333"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_xerneas.json.pw.toml"
+hash = "39ad2f044cf7a224b0f9fc560d4768fbb7529bce67cef870479ec30ff0b80697"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_yveltal.json.pw.toml"
+hash = "b0eeeefcb95ed5260ec5e1194d572470c2ff839f6645eaf3fd2a34c9aa49aff1"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_zekrom.json.pw.toml"
+hash = "7bffd03ea2efab8908c70c4f199a67903feb5109d878b5dfdf7dc7fa68702897"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/34_leyt/leyt_zygarde.json.pw.toml"
+hash = "1f7ab3d4ec521c0fac72e94c1305461ea0886718774036ce76c24dad738266d7"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_cosmoem.json.pw.toml"
+hash = "6922406cd3390f53da433f2d621f5e24c246230d4fce6f2b98a85cae54267120"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_cosmog.json.pw.toml"
+hash = "6a7542771b139465d7ce707de8b95552b3788d50dbdb12ac830ba2a47eedc6fd"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_guia.json.pw.toml"
+hash = "6cb7507d07151a2ee2c3636a55af7ce5939fdf364f2ce761e0ccf7fe71bac157"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_lunala.json.pw.toml"
+hash = "439fb014a6c745d72be2cfbf38764fe16589d65b8f4cbdda56665bd51cf5dd1d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_magearna.json.pw.toml"
+hash = "6327cd250fa498d061ebda11a6ad912fded9036ca94bdc243c05447c437196ef"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_marshadow.json.pw.toml"
+hash = "5359cbf06da1bea06d2736c18513f6a92022b6cf7becbfca9f974bedf0e1c0ed"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_melmetal.json.pw.toml"
+hash = "c6b13d77ee8d525f5cb4f97416e34739ba784c542348054cf1272f49dd518564"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_meltan.json.pw.toml"
+hash = "5202e5703471aac8a2e1ff1acfabe4be71970362f6be85316c4e972b419d6fb1"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_necrozma.json.pw.toml"
+hash = "4452037aaa169a785690865a20fecb667b36ce042da7ca3276abcf035bea9adc"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_silvally.json.pw.toml"
+hash = "b4349a69feaec3f4b554d7b07ca08c1e7a6feff637d7ddc5acca2c67d8b27669"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_solgaleo.json.pw.toml"
+hash = "8f990c1ba6cb3f5102183e65949be6dd24aea40ccb2e602d2fd47bd22e3aaff8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_tapubulu.json.pw.toml"
+hash = "c6d8e50a37a73fa30f958baf8bc56863752403cac4fb1ac0723efd3dac989e2f"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_tapufini.json.pw.toml"
+hash = "51094437fd6411b0283be173b990d0c495b15980a83aa59dbff98afe2e494ccc"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_tapukoko.json.pw.toml"
+hash = "60c59f4748bc873342fddd86d57bb93e6823c5cb80651931dabb571d8f1efa43"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_tapulele.json.pw.toml"
+hash = "64246bc177f2865332a3bc93a8a1c91dcacdd057392099b2c77419aad4f8a96e"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_todos.json.pw.toml"
+hash = "bb572bb5985c7980f7e6a8beb48fe2d4f947245c14415986d8f4f6e3cbe02a7d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_typenull.json.pw.toml"
+hash = "03f2309727359e7323e03306d5fa8a65c4ea3ebf93cbcd550d834aaeae0f269d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/35_leya/leya_zeraora.json.pw.toml"
+hash = "239148c727a10f35d48884ead8acbdc4d90fd76ef752a07a52841fa1fcc7fd3e"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_blacephalon.json.pw.toml"
+hash = "ed9008a0b3c457b0a80830d9a06cc4d7d2f9d302c9717724e9b43a3fb522640b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_buzzwole.json.pw.toml"
+hash = "ad3b79fbb8f7316ece588b7452a33a03332055198ccfbc8e37cbc74b6db81b74"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_celesteela.json.pw.toml"
+hash = "10bdfe9af4aedfd00d633d092d385288f4c51f6e7f6da2f36eb697b695b3792c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_guia.json.pw.toml"
+hash = "afddfe3295a4dac669dbf8fc98769d90e87d9ce78d19a95e0b8a8d6bfa1b5c46"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_guzzlord.json.pw.toml"
+hash = "fb6c4be273b4c736d77b2e7ec85f2c7cab3853f30ef2b50209f1ba5aa773c285"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_kartana.json.pw.toml"
+hash = "c05dda5538f034ce1f9094a26343d7fc80c5c27ac470f750d007003d3cb3bd8f"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_naganadel.json.pw.toml"
+hash = "54561eaa2520d7e08030b87a331ad46365c953a604aed4b8f5eed94392cbdec4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_nihilego.json.pw.toml"
+hash = "5c4782a46ba5fb2064b2111773ec8b3e4a1917bac5d934b66f90c26328aa9c3c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_pheromosa.json.pw.toml"
+hash = "c1b05ffd2f9a3bbc692a1537ddec164fa207ed72fe39e59c351b655346e2698e"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_poipole.json.pw.toml"
+hash = "39ccc34cfe4de2244bb3579bdd0ec83d4569b0fffd1c35fc12642cd9c506820e"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_stakataka.json.pw.toml"
+hash = "21fac0b784890eb4b25b4d714eb2fc4ef3ddf7b576222b9c40995a41692cc23b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_todos.json.pw.toml"
+hash = "99ac6d62e7b17eaa41f1ec4c24265e5ef8a81b5334eb54dc0663ea01201bc031"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/36_leyu/leyu_xurkitree.json.pw.toml"
+hash = "95127dec2315a523f450be8102abdaa53df887219e2594b097ced751ddccaafe"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_calyrex.json.pw.toml"
+hash = "dee89d09ee1719dd59dc91eb6cf0a3aeac44af84016ccad8c11534cb72da3b93"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_chienpao.json.pw.toml"
+hash = "2380e05f840210a0ae2c878ec11c9552dd013381e32520f520a2e32c21be5c17"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_chiyu.json.pw.toml"
+hash = "32fef10ccd7a7b64f1a9067c3261d42bd8bec6d0467a8d69fd4a5892e815c1ef"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_enamorus.json.pw.toml"
+hash = "6d472a58aa8a31e05f14704458660e170069b0f9871c1a3b4464a5454ed3b4c9"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_eternatus.json.pw.toml"
+hash = "b4fac28a3e993638cd58db722519f16938648b28f94b86e91ef845387c5daf7a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_fezandipiti.json.pw.toml"
+hash = "2baa6ade65f012af9f2b26c2595f2e39e5abdaf45868a7760811a8656eefe37c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_glastrier.json.pw.toml"
+hash = "1534256e980024080d7fccfa99a4a6ae453a87ab058f177cf6ceff470e9c12f8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_guia.json.pw.toml"
+hash = "5b37b3289f859a5ca988efec55f72e89fc187374355f42b366e15ab6075f8194"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_koraidon.json.pw.toml"
+hash = "11fed990f3dd8ff1fa3030a03b63634255b886a1011f47777056d29ea881768e"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_kubfu.json.pw.toml"
+hash = "e0d18555c5c5ca8a9158837a1672682806960adcf89e5e2701bd834f2807eadc"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_miraidon.json.pw.toml"
+hash = "7773df2481b649a1efe56bce7be2a075ba9018f79b0e8d9a6ca1a2b49f1be574"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_munkidori.json.pw.toml"
+hash = "1a3711e1791a4531a47be2f8697373fcdc69419c19fe57de3fc679442c53538d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_ogerpon.json.pw.toml"
+hash = "c8d925549c9e274b24df3d9597ceba954ebccf92af0fe9d0940f110ba8836688"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_okidogi.json.pw.toml"
+hash = "86b0f113c885cf3d375bdef7da61d5c58b1ddf7319042d079c2bf40abcfc3f00"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_pecharunt.json.pw.toml"
+hash = "68c761d8e68f459ccf229ca28a706fb10f191676ba65f7c51b6fdb824e2bde01"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_regidrago.json.pw.toml"
+hash = "549ccf5249252f338920ea0bdebeb683ffd7a72cff47086b66b5b9799722f723"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_regieleki.json.pw.toml"
+hash = "30cb56315ced2a9f731142bfc0f872dc77cd2dcda8762b0a468e5ae7ea15b57c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_spectrier.json.pw.toml"
+hash = "515a057335ec7d725016c49fe72ecb11f1b9a0506051c6140f669804b43e6413"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_terapagos.json.pw.toml"
+hash = "37d7f538a3c4243cc363d443c732596d42e594cf84373185ab399d611b916dd0"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_tinglu.json.pw.toml"
+hash = "48d834dca347c11d624fabf90f9790e8dbddda9198d49c1447d14e0785d4d827"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_todos.json.pw.toml"
+hash = "feff7398817bb5050141ca50e8f0565af158e5d48733fac0988cfe55ae3902fd"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_urshifu.json.pw.toml"
+hash = "0e7f4f6009b67b500b4eb3d16fa89ad63704f08a439eb0e588b35a4d15b5b6fe"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_wochien.json.pw.toml"
+hash = "00d43fb4adf19896c60d9acf164e713642371a847479658220422b881ae918c4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_zacian.json.pw.toml"
+hash = "f5d889687f0961297112417c5e9652ee7ed898d8b9e4d542b4b211858e38de6a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_zamazenta.json.pw.toml"
+hash = "7fad5265ab65a4c41b36772b93070ebc92f938a4896dab0de27d6250ac641269"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/37_leyg/leyg_zarude.json.pw.toml"
+hash = "9a689b1d430d9e012eed37e4f388089385420094d5f95f57f4d888fa02204c39"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_brutebonnet.json.pw.toml"
+hash = "0888f7134016a7a929d6d3d9c326bd7d2f5aef62181373c5ee3391ad61ddeac8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_fluttermane.json.pw.toml"
+hash = "df71a4a382a187665a5d88e3cfe3a66310fd5590bd23c0387aa4271f5edc6892"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_gougingfire.json.pw.toml"
+hash = "c14a2f5052dd04a55188784cb04ca423d63ce1c231b12bcef2dc3531d91a3af4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_greattusk.json.pw.toml"
+hash = "a8db3cb7d40d7ea50d874545dcb2b35bb67c1d5c0119ad879dda177247716962"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_guia.json.pw.toml"
+hash = "0de3ddb6882d4424084d68ff01defeeacfbbd6ee0a30a8c09e0d116ac27c6cda"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironboulder.json.pw.toml"
+hash = "c7f55fbcc7a48788f42ede37dc298e8308d5b9198877c251bf89c2d55ff85186"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironbundle.json.pw.toml"
+hash = "b5ec4d73d651fad996737a005d60c2fd703b6c8ab15034aa58faa1de85234088"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironcrown.json.pw.toml"
+hash = "c7648c9cf2a617c320430ed9dd6db99220855791d5816ea6da33371705dc61eb"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironhands.json.pw.toml"
+hash = "878b2a0e14587e1bd72738e4076f41a954fb06f97b562556ab253215d9301bfe"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironjugulis.json.pw.toml"
+hash = "48b0c6c1143ff5aa0f434cb464ad866e6f834f5bde0e234aeb304ebbf9e62c9d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironleaves.json.pw.toml"
+hash = "ea929218a5e48a225846e0181a9e4f6208f28378775bf6e98796557de6584823"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironmoth.json.pw.toml"
+hash = "d0241256443bfbdff15ae842bffa17e5ea7af43d9bfb40771ce7e108e858859f"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironthorns.json.pw.toml"
+hash = "7b26c149cbbfdd2ae0eeafcb81c2ebb33a782e8847fcc852c086b184e4ede331"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_irontreads.json.pw.toml"
+hash = "63625332390a23e995a9dafd00036cfd1c7d60e78417d3d35dc0dd717b0e8d73"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ironvaliant.json.pw.toml"
+hash = "0e398d6cc8406278f97ac1b92fb8c9c56be76ac8663a3e696ad8335f996dd282"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_ragingbolt.json.pw.toml"
+hash = "7c8c5fe6c03e40fdbfe480ab32d7b418a6ffda6617defab5296b335c908cdec8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_roaringmoon.json.pw.toml"
+hash = "bc10d1447f9ba1987455727c2f5345fcdca9fe9aae8aeaf63b2864c612a9bd1e"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_sandyshocks.json.pw.toml"
+hash = "af6b6ce0475a2bcc15325390f98fa328438f1857152fb3a0545230218f534594"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_screamtail.json.pw.toml"
+hash = "7b022b94741ec5e9ab3cf4ca63603a9f7d73323b80bcc9f09ca49189cc7c0756"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_slitherwing.json.pw.toml"
+hash = "c26df0c8f94097521dd838bd6addda99d3acd0e8bac26752e5da561570c5f5bc"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_todos.json.pw.toml"
+hash = "cd2202523b913a3c911fa5121bfa6e55785ae9af2ece5762c576025996fe03da"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/38_leyp/leyp_walkingwake.json.pw.toml"
+hash = "84696658b041f927c1a3df68f95391711f0ddda2573f8cc8f5f163389162c364"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_aeriblock.json.pw.toml"
+hash = "41d1af56493c08547462dfc6de32e37f9f55472cce655b5383e4d9a45650ff0a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_anvipersial.json.pw.toml"
+hash = "5cb97c7461822c924612359b5dffaf81fca79cda4227318f6f5f7e0af4970df2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_griferis.json.pw.toml"
+hash = "bfd575f31c96c2ce42a9d5130bce0edb44172f75c3a60c73b487dffae3ebc890"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_guia.json.pw.toml"
+hash = "01f2a6620ca8cf61e276ec16d54da15404487ded5bdeaa13cfeaaf6870e80b82"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_imperagon.json.pw.toml"
+hash = "ac801a54f6ea4659f7f22bd6685a6f82f72bac16805dd8c272006630797c0c11"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_koranubis.json.pw.toml"
+hash = "cab492279d0c550b557273f9ab943437ab7debc28151a18ea2c530cd5ecadc59"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_laceon.json.pw.toml"
+hash = "eda4a9686e48975eaf48a9260edc4e066b448a51033206e47db34051e96e190a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_larvragon.json.pw.toml"
+hash = "4df8d0abe9043451afd1ae0e9a2ed0843ebbd2f590d580d71fcc42a629beab0b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_putrestar.json.pw.toml"
+hash = "8b310eae581311dd6c85ed62553f68ed32d5f795e8191fb55ce2d96aa59f526a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_pyrong.json.pw.toml"
+hash = "4935d0a36b73712538e8bd910ddab6369e2903ea792903031b6ac908e8c3b662"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_regisculk.json.pw.toml"
+hash = "537c94de4e57ebe40e0f591bd6c9ad0d6193c9ccdeab2bef42eeb5eac602d117"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_regitenebris.json.pw.toml"
+hash = "fa2ad92d581aa423baf4018dd9a103cbe96ef3c0a85ee3f5e3f8c00f9886d40c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_todos.json.pw.toml"
+hash = "4a2069314c9327b5da49b1553cc3a04517ad3108e07947dea1dde267da6b2ee2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_torraoka.json.pw.toml"
+hash = "85b9c5f9e2a86d868724be052e2f344df9346752fd5da7219602720255689548"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_tridion.json.pw.toml"
+hash = "1a2b019687ea055110efeb98ae2e7a2577bd29db8b2d5975cb769db182679608"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/39_leyf/leyf_withrose.json.pw.toml"
+hash = "9c98d1470cc96c2b718fa0b55f7fa427f8454b804680bb1215e15312850b7e4b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_alola_1.json.pw.toml"
+hash = "e502d81871eceb940ae4eaa52ba9f9383e9e83ab475d4bb05535969335878e20"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_alola_2.json.pw.toml"
+hash = "1c86dcdae75d2c469c0f07a34ec51c66d53b4983003e99ba4fa7b7165e2abdad"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_alola_3.json.pw.toml"
+hash = "f4b6809737b442ce783a329ac54f13ae0f2f18f7da3fc9e26f50941bc778a0e3"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_galar_1.json.pw.toml"
+hash = "50b0a2b905ebe62aeed2d414488553b5e1be8489baf13384a435f91ee2a61666"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_galar_2.json.pw.toml"
+hash = "df66823c4475db1dbe7b78b84149668431f0e8f4ef270d889096f3d1c99ca1ab"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_galar_3.json.pw.toml"
+hash = "9fa677aee3c5466af635004732cf66c389fb4e0856794d37151868597c64e451"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_hoenn_1.json.pw.toml"
+hash = "23b583ac88714d9b51d142b79c735253cc7a4150801e15b691da3bcc5aa96c46"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_hoenn_2.json.pw.toml"
+hash = "757c37572c71c1a9d5fe89328cf9e44c4b85b302910e818abd4f42050ff57eb6"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_hoenn_3.json.pw.toml"
+hash = "0b3072ac922075e29c410ea01f436bdf0789461cf3444feeb2c759f5444b3cf1"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_inicio.json.pw.toml"
+hash = "38c604703422086e03ec05ff0aaf103e4f760b8f87ba402de18537fb10bf8c58"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_johto_1.json.pw.toml"
+hash = "185211e31d3eff3bb1b7912319201bd204ff0127dc8590ee5fee2c43ac7697f2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_johto_2.json.pw.toml"
+hash = "f1a402f0ff4af825f4c605f42dae73a3fe04ef0cbc4107b1c2ba0291a2d390e7"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_johto_3.json.pw.toml"
+hash = "8d846d494b639e0207f70d613e4f377c6e8ace098476e6b5f5e7b0ddfed01f39"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_kalos_1.json.pw.toml"
+hash = "d1688f8e3b4d8cefd77c1542b336ec1c2a2f93e969ef1790efc98cc69db191c8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_kalos_2.json.pw.toml"
+hash = "7cb4b887fbdb9048e6b2676e7cfeda186caf50a0cd4e24f3bd05f5a38d260519"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_kalos_3.json.pw.toml"
+hash = "9256b01ad478f87edd7f32dac2e784f72c8fafbe5dbfe9559be3879082cb18b3"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_kanto_1.json.pw.toml"
+hash = "746ac83719e78e7d12a511aed8aff7dee235ebd393c570d143939685f22c9d3a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_kanto_2.json.pw.toml"
+hash = "003434b5637a57ffc7495b0c6d27afe96ee1cf8cfa10ecfcd19bdd21d9eae4e3"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_kanto_3.json.pw.toml"
+hash = "577b543774fc20d64ff523c1810b7565e97897f689ff8ed875202125fdfdcd59"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_paldea_1.json.pw.toml"
+hash = "85f52d78cb07afe61eae54d02f22b859b6e5f8df70ad2e7fa38fdd9ce55a6ac9"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_paldea_2.json.pw.toml"
+hash = "d3772c4b619fc0006145ccb085ffa97637a1c53d366bb0fdd13a3df239298082"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_paldea_3.json.pw.toml"
+hash = "ad442e9e0065f60d7d14c37a44dd91f1bb4aebc3d374385aa97bff9201018073"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_sinnoh_1.json.pw.toml"
+hash = "47a04db5cdb8ca40554dc6fb0fbb2a6c326a91e430e8f39228648f5c62d685a9"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_sinnoh_2.json.pw.toml"
+hash = "e0402b338d6a81485d26a35889fcd553a739c36674d058dd697b6cf85bec91d4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_sinnoh_3.json.pw.toml"
+hash = "03680be969e44f3f2cc19fd86549b552e4002ce8f7cad508975ee09fb0484303"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_teselia_1.json.pw.toml"
+hash = "541c969c8f5a911d2030ca3eafb23c86e1d2e068e1f1de0d4bad2a52ec90b715"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_teselia_2.json.pw.toml"
+hash = "14cb574d2d4f96d146c9eff4dc45f4f01b32518c99cf5a58b067e8098bafb442"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/40_historia/historia_teselia_3.json.pw.toml"
+hash = "0b473920a5045a268c425a4ed9548e6438a1ae75440a7ac5effb65f33aeb14f2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_abril.json.pw.toml"
+hash = "bdd76d59a50a34e4b8cb0c7d11a3224dae597f0b882fddcfaa225ee591e2a051"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_bastian.json.pw.toml"
+hash = "fa5da88f26027635edbbd13fceb54411ecc25ee90fc49c4f58618db280beb480"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_edgar.json.pw.toml"
+hash = "bb26742be9d8b940d5606ba7d5a514fd29dc931fce37173402febf88d7855b7a"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_ines.json.pw.toml"
+hash = "155a3230b7022642ae03e26100faaf45c76ea4fb942114a11b2359ef15107952"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_koa.json.pw.toml"
+hash = "d54f70d8133675354344d80efc20fbb3f6e74be2732062102518f6278b3dd3d4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_lia.json.pw.toml"
+hash = "6b6a8fc1bca55f574ef45a48897ddac6e47fc0f05253d5da26c0d8113064643c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_nerea.json.pw.toml"
+hash = "2bc88235b846a8aef7d8b391fb6a2f3272a76683cae290c3ff44298468667c02"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_rowena.json.pw.toml"
+hash = "7ac1d66bc39b1f4bf899a1a48afac268f852cc8bdcfcf9312999af193bd618af"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/41_retadores/retador_tadeo.json.pw.toml"
+hash = "5240540e448f98170a064554bf1f5994c97a4e3c49ddfd142db43e6bca80d7f9"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_copas.json.pw.toml"
+hash = "d40a6d8c5c104269dc5943917cf7f5c375ea335e3b37abbf18b0af4da250d95c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_copas20.json.pw.toml"
+hash = "d1a8434476d25beb78f2478190eecad41779ff774e24bcfecd91b88110bf36a8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_copas5.json.pw.toml"
+hash = "bfc65fa30d7c1b9ade69eb0ee7b97452a4f4fdb12a3e8526c77ac355e83d62e4"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_dificultad.json.pw.toml"
+hash = "260a11c04ec4f10c1421dd8f0a2a4bd17896a7e4f47901cea7766bf3df74bb1f"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_guia.json.pw.toml"
+hash = "723786cb9734545f268c4bcc70ac53899b062c13b3028c8207c01381266e85ea"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_jefes.json.pw.toml"
+hash = "84afc473f2323b36c39875e5eecd385c3d77f0a04cd72f7fd8797be6d138a232"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_jefes2.json.pw.toml"
+hash = "9fe68eaa92a8474029a9cf7605e85a4da0a0057ec1426d8ed4c670ede1d9dc86"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_mapa.json.pw.toml"
+hash = "2e48418e9d880dad6a3b0afa8c6d3593ae6c48a7000e6d7ada6ecf6c06381726"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_noa.json.pw.toml"
+hash = "aed2dbf4502f45ba69dad0f853d52894a060a06fee5e6dc8c789b67b7d7fc415"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_noa2.json.pw.toml"
+hash = "d218b4df21e7c7dcb5de6692d145260d49079e0db3818d9f587bcd437fd80b4b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_noa3.json.pw.toml"
+hash = "eac9970a59665d2edef30ee58ee69d1634800553fa3b6258c530554895360484"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_salon.json.pw.toml"
+hash = "910bb3ba25d38a2cd5dac0e5c366f8ca116dfa94e13fd1e38594025c41ee52bf"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_salon2.json.pw.toml"
+hash = "19c3d2d335b1e30e34625f44e789d9aca4b5561e88d958f3f4ed1e5702f8fb60"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_torneo.json.pw.toml"
+hash = "400ecc19cb8574f0e12ea81f940cecebe9acac3cd172653b0d5a8b0210037ed8"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_vecinos.json.pw.toml"
+hash = "89f6b5d7240e4179129bd6e3417454c2c4aa33abb427b316c9b374b051753374"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_vecinos2.json.pw.toml"
+hash = "2481f6c3e7461ac64fc791609c08e85f3c2a6b193a534fae5c1460f5c0a4741c"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_vecinos3.json.pw.toml"
+hash = "500b16c9b40fff4154af50ec98ec861cb638f8e7ad79b4b5972caaa77317ea44"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/42_aventura/av_vecinos4.json.pw.toml"
+hash = "315cdc06aaddee9a3d85fba058d0b7c3c8b9e5e94376493de6c8962c201a0057"
+metafile = true
+
+[[files]]
 file = "config/heracles/tutorial.html.pw.toml"
-hash = "4bf2b07b313a905e750036b183507d42381e9d7a627ff5b76d563777916af9e1"
+hash = "6cb4e24a1d8e8633a9f9bd1ac7906579e1b7694886a188f043ae56a67dc9b0a0"
 metafile = true
 
 [[files]]
@@ -2181,6 +3481,11 @@ hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
 metafile = true
 
 [[files]]
+file = "config/inventoryprofilesnext/Marico hay que atraparlos/villager-trading-config-v2.json.pw.toml"
+hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
+metafile = true
+
+[[files]]
 file = "config/inventoryprofilesnext/ZZ_prueba/villager-trading-config-v2.json.pw.toml"
 hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
 metafile = true
@@ -2196,8 +3501,13 @@ hash = "82e0558304941b8fff4bf4ab8dc120b89dcdad0ade5d5937a2f4a9f90a566c2a"
 metafile = true
 
 [[files]]
+file = "config/inventoryprofilesnext/integrationHints/pantallas-de-mods.json.pw.toml"
+hash = "2a9a4860515ad60f3d446d0c4f01c05fdcb1507010debb31e41bebbef8dc0b4e"
+metafile = true
+
+[[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json.pw.toml"
-hash = "2f87f645b9748058d6752be2e424e869c38d7a5d03f6dfe4fc34c269932abdc2"
+hash = "519a31f0310478b2982047ce15202838a76023c4628a3c51605c6a0e5d73b079"
 metafile = true
 
 [[files]]
@@ -2207,7 +3517,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "4fccfe1cca1175416d172d0de876143877658c1e00bc6b5fbf51c4f56c2bb06b"
+hash = "afefd2893d1e1e6a7fbbc0a6f2800e13640b166ff1a968691dbe9198f3df8188"
 metafile = true
 
 [[files]]
@@ -2322,7 +3632,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "b494d54fc70b447a1c3ec57e1bb139f35320eec49a41eb5e8149d21a63fabfd0"
+hash = "74f6d88698499532fcf8c592d42b7979a9cb02c2d2cf07b20061c19fb15a0c70"
 metafile = true
 
 [[files]]
@@ -2442,12 +3752,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "07c288b638dfb1577e72f8aa677516b64f3e1a73c45ffd6003d97108c0dba07b"
+hash = "6e24faffb83a0ae3907e1ed93636e2b1255263589d07a001dcbcd23d7486650b"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "2f2a2f4153a34bbc55e4f06a188a2359db4ca870318b54e611530a9c05f5c4d6"
+hash = "5bcca6a4f9463ca3eb430e5f070efe422ba350cb34212a3024bdc920aa78f3c3"
 metafile = true
 
 [[files]]
@@ -2577,7 +3887,7 @@ metafile = true
 
 [[files]]
 file = "config/tim_core.json.pw.toml"
-hash = "c8be6b19e748cf396b8a9cba8b567784caef9dfb96d702387f1153311d68944a"
+hash = "0fc30a54c2430487a59e1b37893f16caf473e01c043522cfeea4d306b180a2b3"
 metafile = true
 
 [[files]]
@@ -2992,7 +4302,7 @@ metafile = true
 
 [[files]]
 file = "datapacks/zz-Cobblemon-Definitive---Ajustes.zip.pw.toml"
-hash = "751fc06b8769f0ea7939119d367db5f4caf7689c19617342c4f8e914195f2892"
+hash = "68ae813af68fa3701a60a3d401287b917f45190d4b15f4498a71159444790412"
 metafile = true
 
 [[files]]
@@ -3063,6 +4373,11 @@ metafile = true
 [[files]]
 file = "mods/CobblemonSizeVariationFabric-1.4.0-1.7.0.jar.pw.toml"
 hash = "a3b75c3b72ce630056ef750b4d82ac29e558765f05b615ef7a724e9509a13db0"
+metafile = true
+
+[[files]]
+file = "mods/CobblemonTrialsEdition-fabric-3.0.1.jar.pw.toml"
+hash = "a3129a2ed4566883b2033a58ed6e08acbca46fe914947faec0daff765b5a8d0c"
 metafile = true
 
 [[files]]
@@ -3426,11 +4741,6 @@ hash = "78c199f9b6967caddbea3392073826977bf9f3c7f1e10916504415eade981bfa"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-espanol-1.0.0.jar.pw.toml"
-hash = "d57f362a16806a97290ebe3f119e9cd969b4f05e05494967503ce0ed598295ee"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-definitive-fakemon-dimensiones-1.0.0.jar.pw.toml"
 hash = "a410701b8c45b8b6e1b07ba3fa98a196367c87bfab4426305113f54bd628a406"
 metafile = true
@@ -3438,16 +4748,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-investigaciones-1.0.0.jar.pw.toml"
 hash = "04805c866c5dd3aa3935187ca2eba06ad1777619544fe757b1b94e8107a5efa9"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-laboratorio-1.0.0.jar.pw.toml"
-hash = "6cf97e73e817523570ab8fcf923b3cf92ff3d3dbae56a5ff90f468ff17682a55"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-misiones-1.0.0.jar.pw.toml"
-hash = "1d4cde5dbcc001f296aba39d82f5b877b99620fe6559bf6a5064e78bed3de366"
 metafile = true
 
 [[files]]
@@ -4222,7 +5522,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/zz-Cobblemon-Definitive.zip.pw.toml"
-hash = "1e7584ffc5e9c96ae5f14113ea4f3de0ec3ae0e4240c6959a51c092d7571c004"
+hash = "8928187feaac30a98c61fda2beda198fda698c6c1eb3e8d2b6de53ed09171a65"
 metafile = true
 
 [[files]]

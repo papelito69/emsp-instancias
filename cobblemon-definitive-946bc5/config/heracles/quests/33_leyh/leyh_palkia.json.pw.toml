@@ -1,0 +1,8 @@
+name = "leyh_palkia.json"
+filename = "leyh_palkia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/911487637f3ac026-leyh_palkia.json"
+hash-format = "sha1"
+hash = "911487637f3ac026a73e6240065bf6ab415f1e25"

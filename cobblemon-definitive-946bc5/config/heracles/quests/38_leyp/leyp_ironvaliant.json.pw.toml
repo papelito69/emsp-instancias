@@ -1,0 +1,8 @@
+name = "leyp_ironvaliant.json"
+filename = "leyp_ironvaliant.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c30c2eeb2337ef1c-leyp_ironvaliant.json"
+hash-format = "sha1"
+hash = "c30c2eeb2337ef1c0cd2b416afff5dd0e1397e67"

@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.30",
+  "version": "1.0.31",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -45,9 +45,9 @@
     },
     {
       "path": "config/ReactiveMusic.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/aa65fbe7a6814b68-ReactiveMusic.json5",
-      "sha1": "aa65fbe7a6814b685459daa35802a08ebb212645",
-      "size": 453,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/05c2b030249ee708-ReactiveMusic.json5",
+      "sha1": "05c2b030249ee7080f712fb29846fb34629c3cfc",
+      "size": 458,
       "source": {
         "type": "url"
       },
@@ -425,9 +425,9 @@
     },
     {
       "path": "config/capture_xp.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0c2eb5fc90eae49c-capture_xp.json",
-      "sha1": "0c2eb5fc90eae49c19b8e3e0eef2d2950b9daf89",
-      "size": 312,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/667eeebd27953e48-capture_xp.json",
+      "sha1": "667eeebd27953e483772401d1942821096bba1db",
+      "size": 310,
       "source": {
         "type": "url"
       },
@@ -505,9 +505,9 @@
     },
     {
       "path": "config/cobbledollars/bank.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e97c39cdf28a9390-bank.json",
-      "sha1": "e97c39cdf28a9390e9b8dcbb229dbd94b404020e",
-      "size": 85,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/db0d5945e42a92f4-bank.json",
+      "sha1": "db0d5945e42a92f46403b84e9ace6e065232ec2c",
+      "size": 1576276,
       "source": {
         "type": "url"
       },
@@ -535,9 +535,9 @@
     },
     {
       "path": "config/cobbledollars/default_shop.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/70714ac4661db930-default_shop.json",
-      "sha1": "70714ac4661db930c2baff0d4b919ed67309a84e",
-      "size": 5053,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d0c96e2eebe7e2a2-default_shop.json",
+      "sha1": "d0c96e2eebe7e2a25d0d40b45b9561dd70d2006a",
+      "size": 5261,
       "source": {
         "type": "url"
       },
@@ -635,9 +635,9 @@
     },
     {
       "path": "config/cobblemon_battle_tower/bp_shop_items.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/387779f3a41861b9-bp_shop_items.json",
-      "sha1": "387779f3a41861b9f9d96cb236bdf73a535ffe32",
-      "size": 13968,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2bf0b567d1da728b-bp_shop_items.json",
+      "sha1": "2bf0b567d1da728be254d05d320256c0afc78e46",
+      "size": 14284,
       "source": {
         "type": "url"
       },
@@ -1104,6 +1104,16 @@
       "side": "both"
     },
     {
+      "path": "config/cobblemontrialsedition.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/242bcb8fd669b382-cobblemontrialsedition.toml",
+      "sha1": "242bcb8fd669b38209b47e24db974f0225248890",
+      "size": 743,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/cobblenav/client-config.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9375793c6f6d7658-client-config.json",
       "sha1": "9375793c6f6d7658d0365829072922d0e82d3b6d",
@@ -1294,6 +1304,16 @@
       "side": "both"
     },
     {
+      "path": "config/easy-utility-mc.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a5f67f7ec18b9f6b-easy-utility-mc.json",
+      "sha1": "a5f67f7ec18b9f6bb157f1e4e5cac2c585584966",
+      "size": 508,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/emotecraft.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/46b34d6ad5ce1ad7-emotecraft.json",
       "sha1": "46b34d6ad5ce1ad7846e67a0c1a529b146571245",
@@ -1385,8 +1405,8 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/704a31073aa88eec-indigo-renderer.properties",
-      "sha1": "704a31073aa88eec61d9c0ecac03b433a821e95d",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b818349c90fca5ee-indigo-renderer.properties",
+      "sha1": "b818349c90fca5ee01fc0268184d091c63ed80a7",
       "size": 290,
       "source": {
         "type": "url"
@@ -1455,9 +1475,9 @@
     },
     {
       "path": "config/heracles/group_settings.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a9690df2dd147404-group_settings.json",
-      "sha1": "a9690df2dd147404b2fa8ef5922ae66b94da3c94",
-      "size": 4146,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b70ba21ea8eb826a-group_settings.json",
+      "sha1": "b70ba21ea8eb826aa197070ac807cddd72d11902",
+      "size": 6207,
       "source": {
         "type": "url"
       },
@@ -1465,9 +1485,9 @@
     },
     {
       "path": "config/heracles/groups.txt",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2ddbc3b0011417ba-groups.txt",
-      "sha1": "2ddbc3b0011417ba109001a4c524856bb91f8206",
-      "size": 548,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/83223ea0c0f94f82-groups.txt",
+      "sha1": "83223ea0c0f94f82ed62034f72821779090838a8",
+      "size": 757,
       "source": {
         "type": "url"
       },
@@ -1525,9 +1545,9 @@
     },
     {
       "path": "config/heracles/quests/01_inicio/inicio_hola.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/06a251b38d2af590-inicio_hola.json",
-      "sha1": "06a251b38d2af590d437b1504b9885404c589e5a",
-      "size": 1951,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/577bfd4f233716cb-inicio_hola.json",
+      "sha1": "577bfd4f233716cbc19d01515f06e8bc24b5d1b1",
+      "size": 2209,
       "source": {
         "type": "url"
       },
@@ -1765,9 +1785,9 @@
     },
     {
       "path": "config/heracles/quests/03_combate/combate_experiencia.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a1ad98cc88d0124d-combate_experiencia.json",
-      "sha1": "a1ad98cc88d0124d22bffa2b261831e30614bbcb",
-      "size": 1446,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/51576baca11b7e08-combate_experiencia.json",
+      "sha1": "51576baca11b7e0820f2feaf0bbafef2120f56b3",
+      "size": 1418,
       "source": {
         "type": "url"
       },
@@ -1775,9 +1795,9 @@
     },
     {
       "path": "config/heracles/quests/03_combate/combate_iv.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c0bee131c4fc6694-combate_iv.json",
-      "sha1": "c0bee131c4fc66941b9baa3be5880402a37e7d97",
-      "size": 1332,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13d03fd718006379-combate_iv.json",
+      "sha1": "13d03fd71800637990545329acfbbff42ddcaa29",
+      "size": 1589,
       "source": {
         "type": "url"
       },
@@ -2335,9 +2355,9 @@
     },
     {
       "path": "config/heracles/quests/09_kanto/kanto_blaine.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d5b953debee72887-kanto_blaine.json",
-      "sha1": "d5b953debee72887752c6614a12ad66b8819dc00",
-      "size": 2009,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ec016b8027ebb43b-kanto_blaine.json",
+      "sha1": "ec016b8027ebb43bc55c049a6d573de3d0163586",
+      "size": 2091,
       "source": {
         "type": "url"
       },
@@ -2345,9 +2365,9 @@
     },
     {
       "path": "config/heracles/quests/09_kanto/kanto_brock.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/48856ad7fabddff7-kanto_brock.json",
-      "sha1": "48856ad7fabddff709723cfa413d4d422db8a44c",
-      "size": 1967,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7a74c2f64d70eb1e-kanto_brock.json",
+      "sha1": "7a74c2f64d70eb1e9d67e0933fef99d5aee0b37a",
+      "size": 2049,
       "source": {
         "type": "url"
       },
@@ -2355,9 +2375,9 @@
     },
     {
       "path": "config/heracles/quests/09_kanto/kanto_erika.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/83e9a683461bf31d-kanto_erika.json",
-      "sha1": "83e9a683461bf31d85db4dd5b16a69b0a740ebc2",
-      "size": 1982,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/847d7b07641d5d0f-kanto_erika.json",
+      "sha1": "847d7b07641d5d0fbcd133b67be0f1180545f45b",
+      "size": 2064,
       "source": {
         "type": "url"
       },
@@ -2365,9 +2385,9 @@
     },
     {
       "path": "config/heracles/quests/09_kanto/kanto_giovanni.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/516480e48e46b6a9-kanto_giovanni.json",
-      "sha1": "516480e48e46b6a97203c43e08d60f4f2b20f49d",
-      "size": 1998,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/44efc287b3b672d3-kanto_giovanni.json",
+      "sha1": "44efc287b3b672d3306f5b46e49337dc958d5f11",
+      "size": 2020,
       "source": {
         "type": "url"
       },
@@ -2385,9 +2405,9 @@
     },
     {
       "path": "config/heracles/quests/09_kanto/kanto_koga.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fae0b21f8d8c60ff-kanto_koga.json",
-      "sha1": "fae0b21f8d8c60ff66fb88500ef4a7934bfe9b99",
-      "size": 1996,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6f3ff6ec71d3e5b7-kanto_koga.json",
+      "sha1": "6f3ff6ec71d3e5b7b92e4b614e890df430d1c817",
+      "size": 2018,
       "source": {
         "type": "url"
       },
@@ -2405,9 +2425,9 @@
     },
     {
       "path": "config/heracles/quests/09_kanto/kanto_misty.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/413d6ed3d228e05d-kanto_misty.json",
-      "sha1": "413d6ed3d228e05de97ea51d695109ce970b7d40",
-      "size": 1940,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3c36206d52e43736-kanto_misty.json",
+      "sha1": "3c36206d52e437364f9260de678226510b8eab3b",
+      "size": 1962,
       "source": {
         "type": "url"
       },
@@ -2445,9 +2465,9 @@
     },
     {
       "path": "config/heracles/quests/10_johto/johto_bugsy.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0ec39082ab058798-johto_bugsy.json",
-      "sha1": "0ec39082ab058798109a322292900e84edd2dfc0",
-      "size": 1932,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a4b0a3ec8f14880b-johto_bugsy.json",
+      "sha1": "a4b0a3ec8f14880bf04446693c375d7d704316a2",
+      "size": 1954,
       "source": {
         "type": "url"
       },
@@ -2455,9 +2475,9 @@
     },
     {
       "path": "config/heracles/quests/10_johto/johto_chuck.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3f29d8520f31d3dd-johto_chuck.json",
-      "sha1": "3f29d8520f31d3dd9b0cdec092a9a3273af302f8",
-      "size": 1942,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/74562fb32994dee6-johto_chuck.json",
+      "sha1": "74562fb32994dee6429a0dcefa0a16db5d3d2c6f",
+      "size": 1964,
       "source": {
         "type": "url"
       },
@@ -2465,9 +2485,9 @@
     },
     {
       "path": "config/heracles/quests/10_johto/johto_clair.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c23d64df6541646a-johto_clair.json",
-      "sha1": "c23d64df6541646a41156ef357748f99a892d5b3",
-      "size": 1972,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e7906cc7fd02732-johto_clair.json",
+      "sha1": "9e7906cc7fd02732c349d983de7fb12fb23170a4",
+      "size": 1994,
       "source": {
         "type": "url"
       },
@@ -2475,9 +2495,9 @@
     },
     {
       "path": "config/heracles/quests/10_johto/johto_falkner.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3990750fdcca3245-johto_falkner.json",
-      "sha1": "3990750fdcca3245a0c5fc5b520911cdee56aa18",
-      "size": 1975,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/08c384b0678c123b-johto_falkner.json",
+      "sha1": "08c384b0678c123b2a3b9d091d2bf862789f5548",
+      "size": 2057,
       "source": {
         "type": "url"
       },
@@ -2515,9 +2535,9 @@
     },
     {
       "path": "config/heracles/quests/10_johto/johto_morty.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3b980112959a90b9-johto_morty.json",
-      "sha1": "3b980112959a90b9da2717fde4522135020922a2",
-      "size": 1922,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1ecdf096489d9a4a-johto_morty.json",
+      "sha1": "1ecdf096489d9a4a9ac3be736774b3aa4433ba27",
+      "size": 2004,
       "source": {
         "type": "url"
       },
@@ -2525,9 +2545,9 @@
     },
     {
       "path": "config/heracles/quests/10_johto/johto_pryce.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/367b48ba9796b32d-johto_pryce.json",
-      "sha1": "367b48ba9796b32ddaaf5b42cbd61c4313c915da",
-      "size": 1943,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ea13cd3ab33e3943-johto_pryce.json",
+      "sha1": "ea13cd3ab33e3943f2f2806a59849cae871d9b73",
+      "size": 2025,
       "source": {
         "type": "url"
       },
@@ -2555,9 +2575,9 @@
     },
     {
       "path": "config/heracles/quests/11_hoenn/hoenn_brawly.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/42bab5fab65816fc-hoenn_brawly.json",
-      "sha1": "42bab5fab65816fc7d92f8457ec8edb9ead0d6fc",
-      "size": 1913,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/058e16ed101e00a7-hoenn_brawly.json",
+      "sha1": "058e16ed101e00a7b7f7545dfcad740c60e70cf5",
+      "size": 1935,
       "source": {
         "type": "url"
       },
@@ -2565,9 +2585,9 @@
     },
     {
       "path": "config/heracles/quests/11_hoenn/hoenn_flannery.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7c46cb4f2c8fca97-hoenn_flannery.json",
-      "sha1": "7c46cb4f2c8fca970c0d1a504a91a600f57b1aa3",
-      "size": 1918,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/739d50190493e73c-hoenn_flannery.json",
+      "sha1": "739d50190493e73c4b6f35c2a9b50b47030f0258",
+      "size": 2000,
       "source": {
         "type": "url"
       },
@@ -2595,9 +2615,9 @@
     },
     {
       "path": "config/heracles/quests/11_hoenn/hoenn_norman.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ead8f4b6b482dc1b-hoenn_norman.json",
-      "sha1": "ead8f4b6b482dc1bd967fd664858396b2eb711c2",
-      "size": 1930,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/75753d891c5bda6e-hoenn_norman.json",
+      "sha1": "75753d891c5bda6e497ea11acafaf50e86fd5567",
+      "size": 1952,
       "source": {
         "type": "url"
       },
@@ -2615,9 +2635,9 @@
     },
     {
       "path": "config/heracles/quests/11_hoenn/hoenn_roxanne.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e77704f57bf6ec0e-hoenn_roxanne.json",
-      "sha1": "e77704f57bf6ec0e69ef8669db3887d1949d13d7",
-      "size": 1890,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6cf1e5e9eb35af57-hoenn_roxanne.json",
+      "sha1": "6cf1e5e9eb35af57deffeb80f66047e7a2618105",
+      "size": 1972,
       "source": {
         "type": "url"
       },
@@ -2625,9 +2645,9 @@
     },
     {
       "path": "config/heracles/quests/11_hoenn/hoenn_tate.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8c7ccfad64db3826-hoenn_tate.json",
-      "sha1": "8c7ccfad64db38260f6d2cf163b471ac52fce739",
-      "size": 1970,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3957db10b1c92c3a-hoenn_tate.json",
+      "sha1": "3957db10b1c92c3a99abdf165f5e51bee823f088",
+      "size": 2052,
       "source": {
         "type": "url"
       },
@@ -2635,9 +2655,9 @@
     },
     {
       "path": "config/heracles/quests/11_hoenn/hoenn_wallace.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/18f4d735482e48e7-hoenn_wallace.json",
-      "sha1": "18f4d735482e48e7e6aab0b4e153311c2e37e160",
-      "size": 1936,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ad979dbc75e1cbf6-hoenn_wallace.json",
+      "sha1": "ad979dbc75e1cbf6e37cbb96bde035b09d393501",
+      "size": 1958,
       "source": {
         "type": "url"
       },
@@ -2675,9 +2695,9 @@
     },
     {
       "path": "config/heracles/quests/12_sinnoh/sinnoh_candice.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d955ccb72c83c4a8-sinnoh_candice.json",
-      "sha1": "d955ccb72c83c4a8d13dfff5f25304bef03f5eb0",
-      "size": 1961,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ea73dee5b7895ca6-sinnoh_candice.json",
+      "sha1": "ea73dee5b7895ca68274fad06802888d4e39b90d",
+      "size": 2043,
       "source": {
         "type": "url"
       },
@@ -2685,9 +2705,9 @@
     },
     {
       "path": "config/heracles/quests/12_sinnoh/sinnoh_fantina.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/570e16b80d4211ef-sinnoh_fantina.json",
-      "sha1": "570e16b80d4211ef7889adc9196284d5d7745d1a",
-      "size": 1937,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/908a57a06593fd1b-sinnoh_fantina.json",
+      "sha1": "908a57a06593fd1b264df74b7794d89cc9d53ca4",
+      "size": 1960,
       "source": {
         "type": "url"
       },
@@ -2695,9 +2715,9 @@
     },
     {
       "path": "config/heracles/quests/12_sinnoh/sinnoh_gardenia.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a964c11ba84567c5-sinnoh_gardenia.json",
-      "sha1": "a964c11ba84567c58fa29d56da128fbcb9ed5c56",
-      "size": 1948,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5377a86a81aa9973-sinnoh_gardenia.json",
+      "sha1": "5377a86a81aa9973fe9c6dca0b46dd2da0912bf7",
+      "size": 1971,
       "source": {
         "type": "url"
       },
@@ -2745,9 +2765,9 @@
     },
     {
       "path": "config/heracles/quests/12_sinnoh/sinnoh_roark.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/76c448171c98e423-sinnoh_roark.json",
-      "sha1": "76c448171c98e4233d2695fc1da9c6c20ab1c799",
-      "size": 1898,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f34a91159151de4b-sinnoh_roark.json",
+      "sha1": "f34a91159151de4b6011615493f6539bca9a8155",
+      "size": 1980,
       "source": {
         "type": "url"
       },
@@ -2755,9 +2775,9 @@
     },
     {
       "path": "config/heracles/quests/12_sinnoh/sinnoh_volkner.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d2ed00397e727109-sinnoh_volkner.json",
-      "sha1": "d2ed00397e727109f33a20dca4990ed3982e5c46",
-      "size": 1953,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d1573ed1eeb784cd-sinnoh_volkner.json",
+      "sha1": "d1573ed1eeb784cd4b655b641550f9dc73a9e562",
+      "size": 1976,
       "source": {
         "type": "url"
       },
@@ -2765,9 +2785,9 @@
     },
     {
       "path": "config/heracles/quests/12_sinnoh/sinnoh_wake.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ec02412366a13934-sinnoh_wake.json",
-      "sha1": "ec02412366a1393456eea5098a8568da6d7d4a45",
-      "size": 1965,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ec3d39f5720e270d-sinnoh_wake.json",
+      "sha1": "ec3d39f5720e270d957b36fa40b2b4fe0957d86b",
+      "size": 2047,
       "source": {
         "type": "url"
       },
@@ -2775,9 +2795,9 @@
     },
     {
       "path": "config/heracles/quests/13_teselia/teselia_brycen.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bc5b18cfbffc0760-teselia_brycen.json",
-      "sha1": "bc5b18cfbffc07605f5cd3e0630b489605e1e9d5",
-      "size": 1896,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8283c38629359105-teselia_brycen.json",
+      "sha1": "8283c386293591058f9dc0e265f09b45edd5bbe6",
+      "size": 1978,
       "source": {
         "type": "url"
       },
@@ -2795,9 +2815,9 @@
     },
     {
       "path": "config/heracles/quests/13_teselia/teselia_cilan.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/54c12e3147f781b0-teselia_cilan.json",
-      "sha1": "54c12e3147f781b0dd6528b26d35752db7c95d4e",
-      "size": 1971,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c0180015296c32b6-teselia_cilan.json",
+      "sha1": "c0180015296c32b6c967288afbcf7ae0a52d3ac3",
+      "size": 2053,
       "source": {
         "type": "url"
       },
@@ -2805,9 +2825,9 @@
     },
     {
       "path": "config/heracles/quests/13_teselia/teselia_clay.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/77aee3cf7a16be74-teselia_clay.json",
-      "sha1": "77aee3cf7a16be747a6b384943a324ce6ee9e5ff",
-      "size": 1936,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/af167379c2f6b587-teselia_clay.json",
+      "sha1": "af167379c2f6b58740a865455850efdd4eb2dfba",
+      "size": 1960,
       "source": {
         "type": "url"
       },
@@ -2815,9 +2835,9 @@
     },
     {
       "path": "config/heracles/quests/13_teselia/teselia_drayden.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5ca6b4cb8b0783de-teselia_drayden.json",
-      "sha1": "5ca6b4cb8b0783de3b001aa24e60dbd9ce6597ae",
-      "size": 1957,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/40b42e08e9882ec9-teselia_drayden.json",
+      "sha1": "40b42e08e9882ec9fef6068300f8dc0d38236159",
+      "size": 1981,
       "source": {
         "type": "url"
       },
@@ -2825,9 +2845,9 @@
     },
     {
       "path": "config/heracles/quests/13_teselia/teselia_elesa.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5b1d5284f27dd256-teselia_elesa.json",
-      "sha1": "5b1d5284f27dd256377d9167810123af67f6ee04",
-      "size": 1947,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/002080f9b62a6989-teselia_elesa.json",
+      "sha1": "002080f9b62a69893002a993e5adedc697ff9990",
+      "size": 2029,
       "source": {
         "type": "url"
       },
@@ -2845,9 +2865,9 @@
     },
     {
       "path": "config/heracles/quests/13_teselia/teselia_lenora.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8b3aa7f4700cfba0-teselia_lenora.json",
-      "sha1": "8b3aa7f4700cfba0550540d2ee7f70b1e88c169a",
-      "size": 1882,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8d1c0cef34d87e21-teselia_lenora.json",
+      "sha1": "8d1c0cef34d87e21120bfb6ddc9ad9dbe506f040",
+      "size": 1906,
       "source": {
         "type": "url"
       },
@@ -2885,9 +2905,9 @@
     },
     {
       "path": "config/heracles/quests/14_kalos/kalos_clemont.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c961a3be6ca53ec4-kalos_clemont.json",
-      "sha1": "c961a3be6ca53ec4d54e5407b8b1b99afad03e6c",
-      "size": 1953,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6a3923636406eeb0-kalos_clemont.json",
+      "sha1": "6a3923636406eeb0b0ae5a3e345e0394043110f1",
+      "size": 1975,
       "source": {
         "type": "url"
       },
@@ -2895,9 +2915,9 @@
     },
     {
       "path": "config/heracles/quests/14_kalos/kalos_grant.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/90f3405afaec5a76-kalos_grant.json",
-      "sha1": "90f3405afaec5a767b0d78078ac5cd2b1165971c",
-      "size": 1933,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e86850160a23618d-kalos_grant.json",
+      "sha1": "e86850160a23618d15950e62f148892132661f52",
+      "size": 1955,
       "source": {
         "type": "url"
       },
@@ -2935,9 +2955,9 @@
     },
     {
       "path": "config/heracles/quests/14_kalos/kalos_olympia.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4747c864f910a94e-kalos_olympia.json",
-      "sha1": "4747c864f910a94ec4622c97039067b0a1f4439a",
-      "size": 1959,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3baa9b6a50d1f378-kalos_olympia.json",
+      "sha1": "3baa9b6a50d1f37892aea1894742ff1b82810078",
+      "size": 2041,
       "source": {
         "type": "url"
       },
@@ -2945,9 +2965,9 @@
     },
     {
       "path": "config/heracles/quests/14_kalos/kalos_ramos.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0c0101c0ab3185f0-kalos_ramos.json",
-      "sha1": "0c0101c0ab3185f0f06c4febbdac1f0229f33d74",
-      "size": 1952,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1d50e8122b7c3891-kalos_ramos.json",
+      "sha1": "1d50e8122b7c38918db16b385887493de8882996",
+      "size": 2034,
       "source": {
         "type": "url"
       },
@@ -2975,9 +2995,9 @@
     },
     {
       "path": "config/heracles/quests/14_kalos/kalos_viola.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3ca60c0904bce4ff-kalos_viola.json",
-      "sha1": "3ca60c0904bce4ffb3183a68df4871d9e2bc7af1",
-      "size": 1880,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/29c12851e265372b-kalos_viola.json",
+      "sha1": "29c12851e265372bc8ebbc2117191e50f1c9c147",
+      "size": 1962,
       "source": {
         "type": "url"
       },
@@ -2985,9 +3005,9 @@
     },
     {
       "path": "config/heracles/quests/14_kalos/kalos_wulfric.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b973e980e9efb74e-kalos_wulfric.json",
-      "sha1": "b973e980e9efb74ef20aad885514b601a05110ec",
-      "size": 1958,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/319368f23f1856d5-kalos_wulfric.json",
+      "sha1": "319368f23f1856d5951d7e8982f98ea85dd78690",
+      "size": 1980,
       "source": {
         "type": "url"
       },
@@ -2995,9 +3015,9 @@
     },
     {
       "path": "config/heracles/quests/15_alola/alola_acerola.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4b6dbc90ae53b19d-alola_acerola.json",
-      "sha1": "4b6dbc90ae53b19d06f548b8408fc61e80fdf27d",
-      "size": 1975,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c7d59370a23283bc-alola_acerola.json",
+      "sha1": "c7d59370a23283bc63c47371712b56ef24e8c2fd",
+      "size": 1997,
       "source": {
         "type": "url"
       },
@@ -3005,9 +3025,9 @@
     },
     {
       "path": "config/heracles/quests/15_alola/alola_hala.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6c158cab59dc3c46-alola_hala.json",
-      "sha1": "6c158cab59dc3c461064d36e5260480a5f485c0f",
-      "size": 1874,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4f20caf35078e762-alola_hala.json",
+      "sha1": "4f20caf35078e7622786ffc47556e950d541754a",
+      "size": 1896,
       "source": {
         "type": "url"
       },
@@ -3025,9 +3045,9 @@
     },
     {
       "path": "config/heracles/quests/15_alola/alola_ilima.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d0a8ce09e83a1d0d-alola_ilima.json",
-      "sha1": "d0a8ce09e83a1d0dc72305cefdce9db8adadc990",
-      "size": 1884,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bc9c978f851d8a20-alola_ilima.json",
+      "sha1": "bc9c978f851d8a201106471d9746638fdcc1eeb3",
+      "size": 1966,
       "source": {
         "type": "url"
       },
@@ -3045,9 +3065,9 @@
     },
     {
       "path": "config/heracles/quests/15_alola/alola_kiawe.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f48312485dcec087-alola_kiawe.json",
-      "sha1": "f48312485dcec087aab288daf10501d340532018",
-      "size": 1928,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3cd121cafd7c9394-alola_kiawe.json",
+      "sha1": "3cd121cafd7c939493e86b19737716666fabdf9c",
+      "size": 2010,
       "source": {
         "type": "url"
       },
@@ -3075,9 +3095,9 @@
     },
     {
       "path": "config/heracles/quests/15_alola/alola_mallow.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d692d50056ae79ec-alola_mallow.json",
-      "sha1": "d692d50056ae79ecba5890e2448eb4f749efe20e",
-      "size": 1953,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d78820fd2b5743ca-alola_mallow.json",
+      "sha1": "d78820fd2b5743cae1246a6531323a88c271deb3",
+      "size": 1975,
       "source": {
         "type": "url"
       },
@@ -3125,9 +3145,9 @@
     },
     {
       "path": "config/heracles/quests/15_alola/alola_sophocles.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3aa32cbdabfd6ae6-alola_sophocles.json",
-      "sha1": "3aa32cbdabfd6ae665a807ae828d58de1667c174",
-      "size": 1994,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8dcbb1ebc223d03f-alola_sophocles.json",
+      "sha1": "8dcbb1ebc223d03fd440b003c4ce80552ee67470",
+      "size": 2076,
       "source": {
         "type": "url"
       },
@@ -3135,9 +3155,9 @@
     },
     {
       "path": "config/heracles/quests/16_galar/galar_bea.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/aa86bd44779d635d-galar_bea.json",
-      "sha1": "aa86bd44779d635d244e8e74791cbd693d10b245",
-      "size": 1914,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ea3944c77d2197c2-galar_bea.json",
+      "sha1": "ea3944c77d2197c22f4a049167c6495e541cf88f",
+      "size": 1996,
       "source": {
         "type": "url"
       },
@@ -3185,9 +3205,9 @@
     },
     {
       "path": "config/heracles/quests/16_galar/galar_milo.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dcf68d5a360580c9-galar_milo.json",
-      "sha1": "dcf68d5a360580c90802840a64d6357bdfaeef56",
-      "size": 1907,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/816edd27d920a485-galar_milo.json",
+      "sha1": "816edd27d920a4851689204ba3fa96a9e88972c5",
+      "size": 1989,
       "source": {
         "type": "url"
       },
@@ -3195,9 +3215,9 @@
     },
     {
       "path": "config/heracles/quests/16_galar/galar_nessa.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c78c925cb08b31f1-galar_nessa.json",
-      "sha1": "c78c925cb08b31f1d9909339663bedb205937140",
-      "size": 1889,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/44c9fc7651042a7a-galar_nessa.json",
+      "sha1": "44c9fc7651042a7a020c31ae5eb03419f87ff3b6",
+      "size": 1911,
       "source": {
         "type": "url"
       },
@@ -3205,9 +3225,9 @@
     },
     {
       "path": "config/heracles/quests/16_galar/galar_opal.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/638ec8cd712eb0d3-galar_opal.json",
-      "sha1": "638ec8cd712eb0d3bec1f4084d1b66e0c8f86c40",
-      "size": 1917,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/89bbff38bdc550b7-galar_opal.json",
+      "sha1": "89bbff38bdc550b7318b2a8fcb32d9b3ce26ef29",
+      "size": 1939,
       "source": {
         "type": "url"
       },
@@ -3215,9 +3235,9 @@
     },
     {
       "path": "config/heracles/quests/16_galar/galar_piers.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c779b278d766d4fa-galar_piers.json",
-      "sha1": "c779b278d766d4fadc615abeb29749ebc6b121c4",
-      "size": 1932,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2fc3ba13577aba72-galar_piers.json",
+      "sha1": "2fc3ba13577aba720e6844fb20ef9c13c794447f",
+      "size": 2014,
       "source": {
         "type": "url"
       },
@@ -3225,9 +3245,9 @@
     },
     {
       "path": "config/heracles/quests/16_galar/galar_raihan.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/92081f2cc519d592-galar_raihan.json",
-      "sha1": "92081f2cc519d592912ca4282150649f2b6bbc5f",
-      "size": 1967,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ab5c202a63bb7222-galar_raihan.json",
+      "sha1": "ab5c202a63bb7222686103b09552d2291bf316fb",
+      "size": 1989,
       "source": {
         "type": "url"
       },
@@ -3245,9 +3265,9 @@
     },
     {
       "path": "config/heracles/quests/17_paldea/paldea_brassius.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f92bc83fdb6f0fd2-paldea_brassius.json",
-      "sha1": "f92bc83fdb6f0fd24080e9014f1f521988068d8b",
-      "size": 1942,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5c04bca539dce493-paldea_brassius.json",
+      "sha1": "5c04bca539dce4931910efeed22b9e6fadc6f870",
+      "size": 1965,
       "source": {
         "type": "url"
       },
@@ -3255,9 +3275,9 @@
     },
     {
       "path": "config/heracles/quests/17_paldea/paldea_grusha.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/02570d5c706c1571-paldea_grusha.json",
-      "sha1": "02570d5c706c157102509d5360182e82632fee06",
-      "size": 1921,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/312dcd411731c76d-paldea_grusha.json",
+      "sha1": "312dcd411731c76d810d3ee61d0027b53bbb1ebd",
+      "size": 1944,
       "source": {
         "type": "url"
       },
@@ -3285,9 +3305,9 @@
     },
     {
       "path": "config/heracles/quests/17_paldea/paldea_katy.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b45c2a2204eccbd-paldea_katy.json",
-      "sha1": "0b45c2a2204eccbd1eee435b5aad3dc6e692bc47",
-      "size": 1945,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c149c041150cfdb1-paldea_katy.json",
+      "sha1": "c149c041150cfdb191742c256782c012af98338f",
+      "size": 2027,
       "source": {
         "type": "url"
       },
@@ -3295,9 +3315,9 @@
     },
     {
       "path": "config/heracles/quests/17_paldea/paldea_kofu.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a53589f6603f25b7-paldea_kofu.json",
-      "sha1": "a53589f6603f25b7cb492cd91766f5e6d01c183e",
-      "size": 1921,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f09c277d314e5f50-paldea_kofu.json",
+      "sha1": "f09c277d314e5f50b9c0f14b9240248985ff928e",
+      "size": 2003,
       "source": {
         "type": "url"
       },
@@ -3305,9 +3325,9 @@
     },
     {
       "path": "config/heracles/quests/17_paldea/paldea_larry.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/65cdfb4100e7f166-paldea_larry.json",
-      "sha1": "65cdfb4100e7f166bc47c3ee0b8175b02213d055",
-      "size": 1900,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e436a1afd0e0176-paldea_larry.json",
+      "sha1": "9e436a1afd0e01763bcefb053146041280fc7b22",
+      "size": 1923,
       "source": {
         "type": "url"
       },
@@ -3345,9 +3365,9 @@
     },
     {
       "path": "config/heracles/quests/17_paldea/paldea_tulip.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4ebb5d0faa80c9a0-paldea_tulip.json",
-      "sha1": "4ebb5d0faa80c9a09ab24ec7f042829c52820422",
-      "size": 1965,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e998fa28e758810-paldea_tulip.json",
+      "sha1": "9e998fa28e758810ac0fc7f139fb1dc9a468cd6f",
+      "size": 2047,
       "source": {
         "type": "url"
       },
@@ -4324,10 +4344,2590 @@
       "side": "both"
     },
     {
+      "path": "config/heracles/quests/31_pokedex/pokedex_alola_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/64521d6f6e60eb4f-pokedex_alola_100.json",
+      "sha1": "64521d6f6e60eb4fc0dc304b60718b880d260e73",
+      "size": 1501,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_alola_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ca43c8e3ead63165-pokedex_alola_25.json",
+      "sha1": "ca43c8e3ead631653ddc26ca6f9c420c574d183a",
+      "size": 1255,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_alola_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f474c89b850a522c-pokedex_alola_50.json",
+      "sha1": "f474c89b850a522c2f1acd43dd88d2c333b0c5a1",
+      "size": 1380,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_alola_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/782f90c225594316-pokedex_alola_75.json",
+      "sha1": "782f90c2255943164300cc0b91ee96985b8a03bf",
+      "size": 1500,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_galar_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1504bbd99d0c75aa-pokedex_galar_100.json",
+      "sha1": "1504bbd99d0c75aa38644e3bd0d7e4f652f6c48f",
+      "size": 1499,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_galar_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/45344155ba8dba73-pokedex_galar_25.json",
+      "sha1": "45344155ba8dba730b077ac3f999782ca5677041",
+      "size": 1253,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_galar_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/559d4ae411aee01f-pokedex_galar_50.json",
+      "sha1": "559d4ae411aee01fd315ae5144141991ad1292e8",
+      "size": 1378,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_galar_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/15f492ec0633a996-pokedex_galar_75.json",
+      "sha1": "15f492ec0633a99687f1c63dd10e211ebe7cc413",
+      "size": 1498,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_hisui_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bfdd4a4ec6870e76-pokedex_hisui_100.json",
+      "sha1": "bfdd4a4ec6870e768e82df74e96d5362110f255b",
+      "size": 1499,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_hisui_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6ad0fafc7360c36e-pokedex_hisui_25.json",
+      "sha1": "6ad0fafc7360c36e93e4227b779f88272a85d293",
+      "size": 1253,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_hisui_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4345facc6473512e-pokedex_hisui_50.json",
+      "sha1": "4345facc6473512e0b3f71568ab617ef5722bb50",
+      "size": 1382,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_hisui_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/231e98ea34472360-pokedex_hisui_75.json",
+      "sha1": "231e98ea34472360618115a74b218315250e9b47",
+      "size": 1502,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_hoenn_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b935b96d94af9828-pokedex_hoenn_100.json",
+      "sha1": "b935b96d94af982821678d1491391c186a9cc7b6",
+      "size": 1504,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_hoenn_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5e49a749a0c11b2d-pokedex_hoenn_25.json",
+      "sha1": "5e49a749a0c11b2d8c0bec81a17f0ff0a2bb2729",
+      "size": 1257,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_hoenn_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f5399336b3bc4309-pokedex_hoenn_50.json",
+      "sha1": "f5399336b3bc4309bff190d6bbbeadb1c0bf064e",
+      "size": 1382,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_hoenn_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6af68ba1b3bcd408-pokedex_hoenn_75.json",
+      "sha1": "6af68ba1b3bcd4084c0c00e5934bf87c5e601dd8",
+      "size": 1507,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_johto_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/56219be1f8a677a9-pokedex_johto_100.json",
+      "sha1": "56219be1f8a677a98a9a66d8f1f895c8b68307f3",
+      "size": 1506,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_johto_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/71b6d5594df6e110-pokedex_johto_25.json",
+      "sha1": "71b6d5594df6e11099cee647620febf89e49eaa3",
+      "size": 1259,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_johto_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/476c6468345ffcd7-pokedex_johto_50.json",
+      "sha1": "476c6468345ffcd706dc4f0bcb3727b3793c9871",
+      "size": 1384,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_johto_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fce5b01b379626cf-pokedex_johto_75.json",
+      "sha1": "fce5b01b379626cf0e26eb01f8b9ac6681908f2e",
+      "size": 1505,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_kalos_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9d8c53dbbaf46223-pokedex_kalos_100.json",
+      "sha1": "9d8c53dbbaf462238db8d299d79a28ae106d51ac",
+      "size": 1497,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_kalos_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/527e81d6be11ef09-pokedex_kalos_25.json",
+      "sha1": "527e81d6be11ef0992346a4775578c915178ad7b",
+      "size": 1255,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_kalos_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/89f6592714aa7122-pokedex_kalos_50.json",
+      "sha1": "89f6592714aa7122ef719f55923fe5fe5d2ebe3c",
+      "size": 1380,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_kalos_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8d84ff5f1c89cd8f-pokedex_kalos_75.json",
+      "sha1": "8d84ff5f1c89cd8fe2e6fa87861dd8ef618e3810",
+      "size": 1500,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_kanto_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f804172759ba67ce-pokedex_kanto_100.json",
+      "sha1": "f804172759ba67cecfb9db892d2b72f4f78e10a7",
+      "size": 1500,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_kanto_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/22f978aaf4ab39fd-pokedex_kanto_25.json",
+      "sha1": "22f978aaf4ab39fdf62b977459b862bddc305362",
+      "size": 1253,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_kanto_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/389f995cf634b762-pokedex_kanto_50.json",
+      "sha1": "389f995cf634b7629494a68d24e4e0d86a48bc60",
+      "size": 1378,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_kanto_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6b8625aa347adc38-pokedex_kanto_75.json",
+      "sha1": "6b8625aa347adc381486e5d4905d8bbe1c5c7555",
+      "size": 1503,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_paldea_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f74c91df1410249e-pokedex_paldea_100.json",
+      "sha1": "f74c91df1410249e8585332016fc1dd1f3d5ef4c",
+      "size": 1505,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_paldea_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c92f09c9eac86f73-pokedex_paldea_25.json",
+      "sha1": "c92f09c9eac86f73e8f2168253b4f6b93e6074e2",
+      "size": 1258,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_paldea_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6b3e9fe2171224b9-pokedex_paldea_50.json",
+      "sha1": "6b3e9fe2171224b9030833c46d34c47b6419b621",
+      "size": 1384,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_paldea_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9ee669f1db1fc593-pokedex_paldea_75.json",
+      "sha1": "9ee669f1db1fc5934ed3ec8b3f94e16c5863e9f0",
+      "size": 1504,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_sinnoh_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d556410e0e8e8002-pokedex_sinnoh_100.json",
+      "sha1": "d556410e0e8e8002eec80083da8d05349490a793",
+      "size": 1506,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_sinnoh_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d5632f65387a8a64-pokedex_sinnoh_25.json",
+      "sha1": "d5632f65387a8a6404b030780974c66682beedc5",
+      "size": 1258,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_sinnoh_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8eac3c3c8c1a9a95-pokedex_sinnoh_50.json",
+      "sha1": "8eac3c3c8c1a9a95c6ba3400300a89a8f718d909",
+      "size": 1384,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_sinnoh_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1a16b40b62c27af1-pokedex_sinnoh_75.json",
+      "sha1": "1a16b40b62c27af147bed2ab043c0367f6f75e0b",
+      "size": 1505,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_total_10.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4079dbc23d7f0e51-pokedex_total_10.json",
+      "sha1": "4079dbc23d7f0e518229281c5a386c9ff8a44e74",
+      "size": 1138,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_total_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4cfc398e2b388ddb-pokedex_total_100.json",
+      "sha1": "4cfc398e2b388ddba741b15613aa740e61aff6c9",
+      "size": 1269,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_total_1000.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/00406764f3a481a1-pokedex_total_1000.json",
+      "sha1": "00406764f3a481a19f71454212fbc10fa751d4dd",
+      "size": 1390,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_total_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/959c7daf7c7e8e63-pokedex_total_25.json",
+      "sha1": "959c7daf7c7e8e63913fe5fd5ccc9d1790269000",
+      "size": 1272,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_total_250.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/264d72f278c2acd2-pokedex_total_250.json",
+      "sha1": "264d72f278c2acd2c19a057e07ceb0d9db0f94ef",
+      "size": 1269,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_total_500.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/29ba294e1fef95f0-pokedex_total_500.json",
+      "sha1": "29ba294e1fef95f02b8187c0fff18a171e1f196d",
+      "size": 1275,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_total_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4726a73151130589-pokedex_total_75.json",
+      "sha1": "4726a7315113058985c3bf904ce3ed17bbe190c9",
+      "size": 1271,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_total_750.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f8a717cff36d7d85-pokedex_total_750.json",
+      "sha1": "f8a717cff36d7d8577a91a0172b53ffdc9547f46",
+      "size": 1277,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_unova_100.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4f7abd0fc380fd06-pokedex_unova_100.json",
+      "sha1": "4f7abd0fc380fd06593fbb6723273d153d22b986",
+      "size": 1508,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_unova_25.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b6bac74f29f08ba9-pokedex_unova_25.json",
+      "sha1": "b6bac74f29f08ba98e3011deba22a6998799371f",
+      "size": 1261,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_unova_50.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e60be38173c942ac-pokedex_unova_50.json",
+      "sha1": "e60be38173c942ac9972db2c2f612fe5927ca3e3",
+      "size": 1386,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/31_pokedex/pokedex_unova_75.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/34c301f4ab6b494f-pokedex_unova_75.json",
+      "sha1": "34c301f4ab6b494f2b9a3a4fa4dd2370fb84fa57",
+      "size": 1511,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_articuno.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c72e9c39b4e274a2-leyk_articuno.json",
+      "sha1": "c72e9c39b4e274a25a3ded2b8f7a351a17a50cbd",
+      "size": 2422,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_celebi.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6b7eaab9ff278cbe-leyk_celebi.json",
+      "sha1": "6b7eaab9ff278cbeb84cf746112903c753f853e0",
+      "size": 1904,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_entei.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/99b64ec9d98197aa-leyk_entei.json",
+      "sha1": "99b64ec9d98197aa66b85e859ff2326c2a337be4",
+      "size": 2141,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e0a413ce7e3464b4-leyk_guia.json",
+      "sha1": "e0a413ce7e3464b46680c554412bd60b90de9d91",
+      "size": 1782,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_hooh.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/72537ecf43eabfb5-leyk_hooh.json",
+      "sha1": "72537ecf43eabfb5625fd6402f2aaa9df3914a42",
+      "size": 2016,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_lugia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/22da1b78e8edf15c-leyk_lugia.json",
+      "sha1": "22da1b78e8edf15c23e644b14f8a2fd96562bc4f",
+      "size": 2012,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_mew.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1c9c25228f65ce45-leyk_mew.json",
+      "sha1": "1c9c25228f65ce45ddf4264b9953679d34e162bc",
+      "size": 2030,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_mewtwo.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/be0f5daea832e424-leyk_mewtwo.json",
+      "sha1": "be0f5daea832e424b8bdb893276b1319d888af51",
+      "size": 2142,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_moltres.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/17b4c3d580ae69cf-leyk_moltres.json",
+      "sha1": "17b4c3d580ae69cfbc26b0dd4db376ba7f0659d7",
+      "size": 2208,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_raikou.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b94aa60814ef2393-leyk_raikou.json",
+      "sha1": "b94aa60814ef2393d5f89c2c180c1d6cb0433c6e",
+      "size": 2156,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_suicune.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e03e39d63b3aba2e-leyk_suicune.json",
+      "sha1": "e03e39d63b3aba2e132e8aa0b025e5421472271b",
+      "size": 2223,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_todos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9ae10db3da4b4ee1-leyk_todos.json",
+      "sha1": "9ae10db3da4b4ee18d8028343d4de3dcd4e5ff51",
+      "size": 1411,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/32_leyk/leyk_zapdos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3e48fa5295cb65ca-leyk_zapdos.json",
+      "sha1": "3e48fa5295cb65ca69c2df3ed5944652f7dc890b",
+      "size": 2217,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_arceus.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/de59671002820d18-leyh_arceus.json",
+      "sha1": "de59671002820d180e40042003b5a8cd150fd3a3",
+      "size": 2120,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_azelf.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a13eea98b41e206d-leyh_azelf.json",
+      "sha1": "a13eea98b41e206d970a4a6aa41da874f32abf6e",
+      "size": 2065,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_cresselia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9d16ff2d377416a3-leyh_cresselia.json",
+      "sha1": "9d16ff2d377416a314f9f21c8cd5aba0011acd7e",
+      "size": 2074,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_darkrai.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/232639b063250b5f-leyh_darkrai.json",
+      "sha1": "232639b063250b5fdf59fc034fd8ed9e83bf1699",
+      "size": 2214,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_deoxys.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/42fb0fe55051c9c5-leyh_deoxys.json",
+      "sha1": "42fb0fe55051c9c5a9ee8e693dccc670aa3dd253",
+      "size": 1600,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_dialga.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9d03f17d429fc13b-leyh_dialga.json",
+      "sha1": "9d03f17d429fc13b5f6e860b6ad2227c343ed036",
+      "size": 1996,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_giratina.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d6a68efefdddbc9f-leyh_giratina.json",
+      "sha1": "d6a68efefdddbc9f8cd50169618d463797cdc2b3",
+      "size": 2369,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_groudon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a7add5ec2044daeb-leyh_groudon.json",
+      "sha1": "a7add5ec2044daebf5256023c4d75e817c641425",
+      "size": 2215,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e292b8d6b8729a45-leyh_guia.json",
+      "sha1": "e292b8d6b8729a453a98b630b9bf8ba5d00fe6a9",
+      "size": 1620,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_heatran.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d2b9e8805601122a-leyh_heatran.json",
+      "sha1": "d2b9e8805601122a67dff23bae27bf35b4f4a94b",
+      "size": 2027,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_jirachi.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1db6cad864857d00-leyh_jirachi.json",
+      "sha1": "1db6cad864857d00ca7e1b2a75869299c4a6b381",
+      "size": 1645,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_kyogre.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/291cba39ac49f175-leyh_kyogre.json",
+      "sha1": "291cba39ac49f175e9df1c1da77624b3a262a152",
+      "size": 2197,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_latias.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/494bbbfa113bee48-leyh_latias.json",
+      "sha1": "494bbbfa113bee481d2d5405fdd9a80809ee8e30",
+      "size": 2098,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_latios.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/78739b258ef103f4-leyh_latios.json",
+      "sha1": "78739b258ef103f4f842d4c8f0ec3c8f8efde9ac",
+      "size": 2078,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_manaphy.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0ad9873a11c97ed8-leyh_manaphy.json",
+      "sha1": "0ad9873a11c97ed822fe34f16fd761080db1258f",
+      "size": 1682,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_mesprit.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b127742b823943f-leyh_mesprit.json",
+      "sha1": "0b127742b823943fbf902099262ac841090c5f0f",
+      "size": 2119,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_palkia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/911487637f3ac026-leyh_palkia.json",
+      "sha1": "911487637f3ac026a73e6240065bf6ab415f1e25",
+      "size": 2022,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_phione.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b5760041d9365354-leyh_phione.json",
+      "sha1": "b5760041d9365354fbd02389c386182e8630c1b8",
+      "size": 1542,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_rayquaza.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8f0f605d6d049389-leyh_rayquaza.json",
+      "sha1": "8f0f605d6d049389cd004b9a397d3798a0dc73a1",
+      "size": 2389,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_regice.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d51f5f8743173d81-leyh_regice.json",
+      "sha1": "d51f5f8743173d81168da347a28088eb27acd3f0",
+      "size": 2370,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_regigigas.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d793eb4879a14be1-leyh_regigigas.json",
+      "sha1": "d793eb4879a14be11f231d3398e8cec978e5ba35",
+      "size": 1978,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_regirock.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/93cd25290cc234dc-leyh_regirock.json",
+      "sha1": "93cd25290cc234dc02cfa32d7156ade8392c7c8d",
+      "size": 2282,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_registeel.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/699698f96a5391ba-leyh_registeel.json",
+      "sha1": "699698f96a5391bafed4a829b2d5f9f3fdadefad",
+      "size": 2326,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_shaymin.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e068edc433fce46c-leyh_shaymin.json",
+      "sha1": "e068edc433fce46c0336a79d9f1bf776a7927a9f",
+      "size": 1587,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_todos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/465329c71e3dbbe4-leyh_todos.json",
+      "sha1": "465329c71e3dbbe475003258a89bf7d2afcad47a",
+      "size": 1664,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/33_leyh/leyh_uxie.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ac3e227a08d10751-leyh_uxie.json",
+      "sha1": "ac3e227a08d10751a3f0593c2b1cfc4017c3dde6",
+      "size": 2057,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_cobalion.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/03a9060de5815b21-leyt_cobalion.json",
+      "sha1": "03a9060de5815b214ef7e9de5db67a7788bee876",
+      "size": 1946,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_diancie.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f556559104bf925c-leyt_diancie.json",
+      "sha1": "f556559104bf925ca11b7464f5a387ebf5bffe6f",
+      "size": 1729,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_genesect.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/219ecd12a3628406-leyt_genesect.json",
+      "sha1": "219ecd12a3628406889cb27051d6eba554ae1b41",
+      "size": 1562,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bbf407321a072473-leyt_guia.json",
+      "sha1": "bbf407321a072473db863b4f84b39c186ab035b5",
+      "size": 1621,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_hoopa.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/63afee31d0ba5423-leyt_hoopa.json",
+      "sha1": "63afee31d0ba54234343c1b53984c2b9f1893952",
+      "size": 2091,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_keldeo.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/af15fcbf8acb115a-leyt_keldeo.json",
+      "sha1": "af15fcbf8acb115a48e923af7bc69abcf14954f8",
+      "size": 1913,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_kyurem.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7bd1cd3f62202173-leyt_kyurem.json",
+      "sha1": "7bd1cd3f62202173c452669072a3131285d3169a",
+      "size": 2123,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_landorus.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8052cbd3ee04fbd5-leyt_landorus.json",
+      "sha1": "8052cbd3ee04fbd5ce5a3e47c96331927f6a787c",
+      "size": 1661,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_meloetta.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e5e9c92a8d538317-leyt_meloetta.json",
+      "sha1": "e5e9c92a8d538317b4d3fe5e15d9a693b4dbf15d",
+      "size": 2160,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_reshiram.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/71304b037907c3aa-leyt_reshiram.json",
+      "sha1": "71304b037907c3aa4307ab572cfc7a1304e24912",
+      "size": 2259,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_terrakion.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/970f4b0083ca7cd2-leyt_terrakion.json",
+      "sha1": "970f4b0083ca7cd2ce744fa00b1de05cd7b9a5d7",
+      "size": 1952,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_thundurus.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a012398e6085d2f2-leyt_thundurus.json",
+      "sha1": "a012398e6085d2f26411be4c0debe9f0b30e0d13",
+      "size": 1605,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_todos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2f25372992b9a7a6-leyt_todos.json",
+      "sha1": "2f25372992b9a7a6cd19ac4b071ff569e1c859c7",
+      "size": 1587,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_tornadus.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a4ed6f031f68c17f-leyt_tornadus.json",
+      "sha1": "a4ed6f031f68c17fdb793aded7c7a37b25612bd1",
+      "size": 1594,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_victini.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1371f02787fe437a-leyt_victini.json",
+      "sha1": "1371f02787fe437a9ae924c2cda226d8cad40f6e",
+      "size": 1884,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_virizion.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5411e6983959620f-leyt_virizion.json",
+      "sha1": "5411e6983959620f88fd6344976bd19fea071ab6",
+      "size": 1932,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_volcanion.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e0c10ca33ddca0e6-leyt_volcanion.json",
+      "sha1": "e0c10ca33ddca0e67d834531f448fd292853926e",
+      "size": 1711,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_xerneas.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cb336ed03872051d-leyt_xerneas.json",
+      "sha1": "cb336ed03872051d7a367e5a9c681ddbe909b439",
+      "size": 2236,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_yveltal.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d5a53e11ef3c7c42-leyt_yveltal.json",
+      "sha1": "d5a53e11ef3c7c42fda2c32d18eb4fa39f568f4f",
+      "size": 2143,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_zekrom.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/25fb967f6455b9d1-leyt_zekrom.json",
+      "sha1": "25fb967f6455b9d132917ebd255a2073f3600ce9",
+      "size": 2200,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/34_leyt/leyt_zygarde.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/18b100cfbbf479ae-leyt_zygarde.json",
+      "sha1": "18b100cfbbf479ae2b96b324f54bd398ebd7a8a5",
+      "size": 1778,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_cosmoem.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d747d06e266119dd-leya_cosmoem.json",
+      "sha1": "d747d06e266119dd2105f867ceb7dcf21b7540d2",
+      "size": 1745,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_cosmog.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5f395b32d28f4003-leya_cosmog.json",
+      "sha1": "5f395b32d28f40032d77d87150a5ae0ba37e7ed2",
+      "size": 2032,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a8139e11eef9050d-leya_guia.json",
+      "sha1": "a8139e11eef9050d573ac13488b0c45e0a6ee100",
+      "size": 1792,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_lunala.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2e31557f650546c8-leya_lunala.json",
+      "sha1": "2e31557f650546c87db786674a95c57c0261d9aa",
+      "size": 1859,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_magearna.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2bdcec2e4f71313d-leya_magearna.json",
+      "sha1": "2bdcec2e4f71313de99dbd8ca50741cd94374e38",
+      "size": 1575,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_marshadow.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/de1ffc9525c2de9b-leya_marshadow.json",
+      "sha1": "de1ffc9525c2de9bb833aa98730e4bba11090d08",
+      "size": 2133,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_melmetal.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1689265014aa316d-leya_melmetal.json",
+      "sha1": "1689265014aa316dc4c2e19307c184d690fd4254",
+      "size": 1836,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_meltan.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7b148a212dbe6f06-leya_meltan.json",
+      "sha1": "7b148a212dbe6f06db701249a18f9de649ef60c9",
+      "size": 1846,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_necrozma.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/db71cf9b2ca51b65-leya_necrozma.json",
+      "sha1": "db71cf9b2ca51b659da23da1b801575751368a48",
+      "size": 1592,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_silvally.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0dc0cec9172abd1c-leya_silvally.json",
+      "sha1": "0dc0cec9172abd1c5de7f0f4268dce7cdf7dd82f",
+      "size": 1699,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_solgaleo.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/996f938e3cc60e02-leya_solgaleo.json",
+      "sha1": "996f938e3cc60e0228d3366f949ee7523ab073e5",
+      "size": 1867,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_tapubulu.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9a5d8c36b6e15567-leya_tapubulu.json",
+      "sha1": "9a5d8c36b6e15567e0b654791555412b1e21a00e",
+      "size": 2094,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_tapufini.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6be0569b33f93fc0-leya_tapufini.json",
+      "sha1": "6be0569b33f93fc0ac07288226e3750147805188",
+      "size": 2110,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_tapukoko.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/feea35cac00b1eb5-leya_tapukoko.json",
+      "sha1": "feea35cac00b1eb5fd0b50f66f28b55c0ddf19aa",
+      "size": 2133,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_tapulele.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6cbc433f27874404-leya_tapulele.json",
+      "sha1": "6cbc433f27874404ea4c21b5e8ab39ec761edf35",
+      "size": 2144,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_todos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ece5e404611c7f36-leya_todos.json",
+      "sha1": "ece5e404611c7f36e71230b020d1940870ad36b2",
+      "size": 1519,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_typenull.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3722f268d7c6d307-leya_typenull.json",
+      "sha1": "3722f268d7c6d30722db864b1461724fc79825be",
+      "size": 1666,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/35_leya/leya_zeraora.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/826ddf406901a1ee-leya_zeraora.json",
+      "sha1": "826ddf406901a1ee96b9ebccc2ed404b33c9ae6d",
+      "size": 1516,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_blacephalon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5d2af6b4cc435a9f-leyu_blacephalon.json",
+      "sha1": "5d2af6b4cc435a9ff5b02b5e0d57254dfdd2c15d",
+      "size": 1629,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_buzzwole.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/677f006c360113ee-leyu_buzzwole.json",
+      "sha1": "677f006c360113ee582d311c6334083f0e2b36e9",
+      "size": 1536,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_celesteela.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b6bdd1031389a404-leyu_celesteela.json",
+      "sha1": "b6bdd1031389a4047ba5469aa2e69c84fe96cb27",
+      "size": 1632,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/89ae99f96a7edfba-leyu_guia.json",
+      "sha1": "89ae99f96a7edfbaf13df222f8c2aed2e3dc835f",
+      "size": 1411,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_guzzlord.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/23762520b5912572-leyu_guzzlord.json",
+      "sha1": "23762520b591257271788830c8ae786edc0663c8",
+      "size": 1641,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_kartana.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e9b38068d797e1e7-leyu_kartana.json",
+      "sha1": "e9b38068d797e1e71c2ca524b394dfd2e70a060f",
+      "size": 1552,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_naganadel.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/62ff66c8020c4031-leyu_naganadel.json",
+      "sha1": "62ff66c8020c4031e55e7f0e04873293f474a348",
+      "size": 1673,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_nihilego.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13541a398d78b4ab-leyu_nihilego.json",
+      "sha1": "13541a398d78b4abcbc084f811b8e32cee13bee8",
+      "size": 1670,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_pheromosa.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/517708e35bd9f43b-leyu_pheromosa.json",
+      "sha1": "517708e35bd9f43bda259935307e91d98fb714c7",
+      "size": 1597,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_poipole.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ecb7e6e6139eb9dc-leyu_poipole.json",
+      "sha1": "ecb7e6e6139eb9dc5100315108d7ec6bc20004d3",
+      "size": 1649,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_stakataka.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e8b23ff2b847a6d7-leyu_stakataka.json",
+      "sha1": "e8b23ff2b847a6d7409e811f4c08b90f7b1292ff",
+      "size": 1572,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_todos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0a723b2b1d0bd99b-leyu_todos.json",
+      "sha1": "0a723b2b1d0bd99bb0da9b7e3158f11924316671",
+      "size": 1431,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/36_leyu/leyu_xurkitree.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a40658e0a6190163-leyu_xurkitree.json",
+      "sha1": "a40658e0a61901637d3b475911a9fa00bcece46c",
+      "size": 1596,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_calyrex.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dbb71f3cb211a50b-leyg_calyrex.json",
+      "sha1": "dbb71f3cb211a50beb001af8755bfe25aefec285",
+      "size": 1973,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_chienpao.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b284185e81f70e49-leyg_chienpao.json",
+      "sha1": "b284185e81f70e49084a6bd822c6166c4e77cec9",
+      "size": 2026,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_chiyu.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ed8082b19bf17abc-leyg_chiyu.json",
+      "sha1": "ed8082b19bf17abc710583355733ed01a233f5a8",
+      "size": 2074,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_enamorus.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2d6b7ec92aae7826-leyg_enamorus.json",
+      "sha1": "2d6b7ec92aae782646099df2364ec2e30a1cdc3d",
+      "size": 2068,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_eternatus.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8929c1aaed9ec57d-leyg_eternatus.json",
+      "sha1": "8929c1aaed9ec57df7bb5c2c7dc45afb8c37541f",
+      "size": 2064,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_fezandipiti.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fbfe4e76812af1b0-leyg_fezandipiti.json",
+      "sha1": "fbfe4e76812af1b06f0d339231986a49721f8828",
+      "size": 1533,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_glastrier.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1095fb19252a36e0-leyg_glastrier.json",
+      "sha1": "1095fb19252a36e0b587b289da3689cdacdce5da",
+      "size": 1969,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/472d4821ecacb539-leyg_guia.json",
+      "sha1": "472d4821ecacb539d171365cf362533756f151f2",
+      "size": 1768,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_koraidon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/27d9b7b8b4af27cd-leyg_koraidon.json",
+      "sha1": "27d9b7b8b4af27cd9a7f78cb848326f537f3c399",
+      "size": 1624,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_kubfu.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d05a7abfb42767b7-leyg_kubfu.json",
+      "sha1": "d05a7abfb42767b7377f8ec49f5c42ff20ef293e",
+      "size": 1965,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_miraidon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/858fe1ab00ba8b20-leyg_miraidon.json",
+      "sha1": "858fe1ab00ba8b208a70aad27d2bf8d740557a3e",
+      "size": 1604,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_munkidori.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/94f322243018bdcb-leyg_munkidori.json",
+      "sha1": "94f322243018bdcb3e1ab451c31edfb74ecd7577",
+      "size": 1541,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_ogerpon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e951963bf27d469-leyg_ogerpon.json",
+      "sha1": "9e951963bf27d46992ebfdca20e341f8900d64fd",
+      "size": 1566,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_okidogi.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/56a1beb126d34364-leyg_okidogi.json",
+      "sha1": "56a1beb126d343647105451e56228feeee173955",
+      "size": 1525,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_pecharunt.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d10345f8ee4f7b4f-leyg_pecharunt.json",
+      "sha1": "d10345f8ee4f7b4fc01f213a28a27d31e8fc4e1e",
+      "size": 1537,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_regidrago.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/06f0e7299cd59435-leyg_regidrago.json",
+      "sha1": "06f0e7299cd59435085a543380c9584534eddcda",
+      "size": 2334,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_regieleki.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/54e5e048c0d6d49f-leyg_regieleki.json",
+      "sha1": "54e5e048c0d6d49f44d3ce901bf5744d8eaf253b",
+      "size": 2296,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_spectrier.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/29f2e6f02b5458e0-leyg_spectrier.json",
+      "sha1": "29f2e6f02b5458e0789a28a60be112d69b5ce0c6",
+      "size": 1992,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_terapagos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/09bf6ca7e5e2f5d5-leyg_terapagos.json",
+      "sha1": "09bf6ca7e5e2f5d5cc874cb570776c0e93e07d8f",
+      "size": 1703,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_tinglu.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d6facebe37f295b1-leyg_tinglu.json",
+      "sha1": "d6facebe37f295b17967a651b1a5e25cef81524e",
+      "size": 2050,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_todos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a80d8e63a573c063-leyg_todos.json",
+      "sha1": "a80d8e63a573c06342058e36abaad9afe287add5",
+      "size": 1688,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_urshifu.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cc102c93a5fe0a99-leyg_urshifu.json",
+      "sha1": "cc102c93a5fe0a99a0b62409cc34f54850c3c437",
+      "size": 1823,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_wochien.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fb4e8d94c6cd153e-leyg_wochien.json",
+      "sha1": "fb4e8d94c6cd153ef561da96057174b25b36832b",
+      "size": 2036,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_zacian.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b0227cf949d288ed-leyg_zacian.json",
+      "sha1": "b0227cf949d288ed0677680c8533b68f76670c40",
+      "size": 2060,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_zamazenta.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f85e686153f846db-leyg_zamazenta.json",
+      "sha1": "f85e686153f846db29e5a8edbeab845c74929056",
+      "size": 2085,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/37_leyg/leyg_zarude.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4fbe28dc4a8ded22-leyg_zarude.json",
+      "sha1": "4fbe28dc4a8ded22880faae4ed83e705a5722538",
+      "size": 1510,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_brutebonnet.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ee826cacde0b33ab-leyp_brutebonnet.json",
+      "sha1": "ee826cacde0b33ab78d938cf22db44dc2f1603a7",
+      "size": 1658,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_fluttermane.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/25e741d725b3cf44-leyp_fluttermane.json",
+      "sha1": "25e741d725b3cf44a379e47940ad17239219f5d4",
+      "size": 1708,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_gougingfire.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1ec1f7a434a2ee9e-leyp_gougingfire.json",
+      "sha1": "1ec1f7a434a2ee9e19e4989fbf29bc5c0e0c4cc2",
+      "size": 1615,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_greattusk.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/825a4f13057c8420-leyp_greattusk.json",
+      "sha1": "825a4f13057c8420fc9598bb09164b7457097f75",
+      "size": 1629,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/567b2b2c5250946a-leyp_guia.json",
+      "sha1": "567b2b2c5250946a19921889c7f0ee4ce09bf084",
+      "size": 1432,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironboulder.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/87a709ba58748d77-leyp_ironboulder.json",
+      "sha1": "87a709ba58748d7773596359b0fdbcff9684c4e8",
+      "size": 1600,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironbundle.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/22ace86d3cacd649-leyp_ironbundle.json",
+      "sha1": "22ace86d3cacd649b149a025f9bdea26d770130b",
+      "size": 1571,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironcrown.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/25985a3835c02a97-leyp_ironcrown.json",
+      "sha1": "25985a3835c02a977a4abcf7b79f93261e294583",
+      "size": 1632,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironhands.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/250962be0562496e-leyp_ironhands.json",
+      "sha1": "250962be0562496e057f88029da7f8df1c7b6997",
+      "size": 1575,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironjugulis.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b515722175e6323a-leyp_ironjugulis.json",
+      "sha1": "b515722175e6323a59dbdbfa9b713fa0b2a8d11f",
+      "size": 1618,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironleaves.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5caec5f361fec41d-leyp_ironleaves.json",
+      "sha1": "5caec5f361fec41d2b144190a68b2cfa70443b20",
+      "size": 1519,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironmoth.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3f33304e65ca15ab-leyp_ironmoth.json",
+      "sha1": "3f33304e65ca15ab98bc1e18b2e963f206e941f9",
+      "size": 1581,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironthorns.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b5947e9fdd166c6f-leyp_ironthorns.json",
+      "sha1": "b5947e9fdd166c6f97f147c22b8fede4e29925c4",
+      "size": 1585,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_irontreads.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3b8b2ab7645b46fd-leyp_irontreads.json",
+      "sha1": "3b8b2ab7645b46fd0cf20c8717e2832cd3821505",
+      "size": 1593,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ironvaliant.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c30c2eeb2337ef1c-leyp_ironvaliant.json",
+      "sha1": "c30c2eeb2337ef1c0cd2b416afff5dd0e1397e67",
+      "size": 1636,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_ragingbolt.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2923f2809df081a8-leyp_ragingbolt.json",
+      "sha1": "2923f2809df081a8b60c34eb996c9e7349ff556c",
+      "size": 1596,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_roaringmoon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/19cf7924c607c7f7-leyp_roaringmoon.json",
+      "sha1": "19cf7924c607c7f743c1a4e75794641f37994b7e",
+      "size": 1656,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_sandyshocks.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ce1c2d4c022232cf-leyp_sandyshocks.json",
+      "sha1": "ce1c2d4c022232cf22d8edeb13fab4c13f3cb54e",
+      "size": 1637,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_screamtail.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fa2e4f8cc77b8e39-leyp_screamtail.json",
+      "sha1": "fa2e4f8cc77b8e393df712d0a3ebf4bc4c1a4847",
+      "size": 1676,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_slitherwing.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6aef8136254cb2df-leyp_slitherwing.json",
+      "sha1": "6aef8136254cb2df6e0e653c1b95b99c49dfd9e9",
+      "size": 1647,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_todos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3f5e00ee9a47b3b4-leyp_todos.json",
+      "sha1": "3f5e00ee9a47b3b44c0c53eba4f625cd548c11b9",
+      "size": 1639,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/38_leyp/leyp_walkingwake.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/888beebba0561f40-leyp_walkingwake.json",
+      "sha1": "888beebba0561f40144a4ef89f6d4401fe6dbb1f",
+      "size": 1530,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_aeriblock.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a43405cc8ecde2ff-leyf_aeriblock.json",
+      "sha1": "a43405cc8ecde2ffe555e7d06b745e18dd683e79",
+      "size": 1548,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_anvipersial.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2addeefcccd37ce8-leyf_anvipersial.json",
+      "sha1": "2addeefcccd37ce83205743250ebea21732fe59c",
+      "size": 1506,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_griferis.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/53de6f5ccccb3e28-leyf_griferis.json",
+      "sha1": "53de6f5ccccb3e287bf49db68bff8b2442c85cba",
+      "size": 1645,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c41399076e0dacb2-leyf_guia.json",
+      "sha1": "c41399076e0dacb2b824d27f1298ae0fd8f3ec70",
+      "size": 1372,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_imperagon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/685080e876905501-leyf_imperagon.json",
+      "sha1": "685080e876905501b184c7c9c244723bbb495601",
+      "size": 1505,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_koranubis.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3a6da5a55445ddff-leyf_koranubis.json",
+      "sha1": "3a6da5a55445ddff49d3a04e4546d45636088e3e",
+      "size": 1519,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_laceon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5c0dd730fec8dd8e-leyf_laceon.json",
+      "sha1": "5c0dd730fec8dd8e5072f57661928be04f6094b1",
+      "size": 1531,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_larvragon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/81dc726227e4bea0-leyf_larvragon.json",
+      "sha1": "81dc726227e4bea0fd71079e3a8de0101380719a",
+      "size": 1518,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_putrestar.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cd4869e40ed61ddc-leyf_putrestar.json",
+      "sha1": "cd4869e40ed61ddcbb08dc05d007b49953d4baae",
+      "size": 1576,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_pyrong.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/36fdbc87c3a65a33-leyf_pyrong.json",
+      "sha1": "36fdbc87c3a65a331eec7798646cc60129df625f",
+      "size": 1507,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_regisculk.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1888d95dd4fe8684-leyf_regisculk.json",
+      "sha1": "1888d95dd4fe8684833cdfdbc762ca7c6e515bf4",
+      "size": 1557,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_regitenebris.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/efa34be690cbcb36-leyf_regitenebris.json",
+      "sha1": "efa34be690cbcb36d53238ec3786976509334714",
+      "size": 1592,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_todos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ac700c66a1eabeb0-leyf_todos.json",
+      "sha1": "ac700c66a1eabeb06836870f8e58514f956080b7",
+      "size": 1496,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_torraoka.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/51d20cfaf339ccfd-leyf_torraoka.json",
+      "sha1": "51d20cfaf339ccfdf05974168329075400fceb64",
+      "size": 1519,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_tridion.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/70cd5088feb9ab31-leyf_tridion.json",
+      "sha1": "70cd5088feb9ab31cffa2ff5ca43825f771f713e",
+      "size": 1592,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/39_leyf/leyf_withrose.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/630fa0e4084e08f8-leyf_withrose.json",
+      "sha1": "630fa0e4084e08f8d4bf46acf2aaaaa6fcc480ce",
+      "size": 1560,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_alola_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9a6a12ccf5d2a53c-historia_alola_1.json",
+      "sha1": "9a6a12ccf5d2a53c024d8c2863f77cd3d8d47c71",
+      "size": 1590,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_alola_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4c4484ebc8eba219-historia_alola_2.json",
+      "sha1": "4c4484ebc8eba21905a56cf2e232093f390bf78f",
+      "size": 1587,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_alola_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13368e88e946a45d-historia_alola_3.json",
+      "sha1": "13368e88e946a45d5d651a7c1b837d66425592ba",
+      "size": 1603,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_galar_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a06c55463a743e38-historia_galar_1.json",
+      "sha1": "a06c55463a743e3843cd36fd4873daaea7060cdc",
+      "size": 1590,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_galar_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/153bbb069721bc39-historia_galar_2.json",
+      "sha1": "153bbb069721bc397fca7a8494b71f2ac0da019e",
+      "size": 1585,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_galar_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/efc0aab9b3537ef2-historia_galar_3.json",
+      "sha1": "efc0aab9b3537ef2e956abeeae1eb4821c353e7a",
+      "size": 1600,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_hoenn_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2dcd218e9a01d123-historia_hoenn_1.json",
+      "sha1": "2dcd218e9a01d1230209ac8e8593f2f00dc8862b",
+      "size": 1598,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_hoenn_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8b5f30a1a14355d7-historia_hoenn_2.json",
+      "sha1": "8b5f30a1a14355d71404f3c64f428bbc2fa2540e",
+      "size": 1597,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_hoenn_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/395f59d955e9d3d9-historia_hoenn_3.json",
+      "sha1": "395f59d955e9d3d9c37a257c25481609de042928",
+      "size": 1612,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_inicio.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3481bf58b3aa9370-historia_inicio.json",
+      "sha1": "3481bf58b3aa93703a6bb66371dd5e978bc229af",
+      "size": 1485,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_johto_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/de65e25a6e9ea300-historia_johto_1.json",
+      "sha1": "de65e25a6e9ea300de630cdc46e9aa7dadb2757a",
+      "size": 1581,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_johto_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3d58622c59708a8b-historia_johto_2.json",
+      "sha1": "3d58622c59708a8b078163dbbd99dd0b23d03dfc",
+      "size": 1564,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_johto_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f0be761c00e1b7b9-historia_johto_3.json",
+      "sha1": "f0be761c00e1b7b940b89982640d0efd028b8b0c",
+      "size": 1589,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_kalos_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/17254e98c8b425ce-historia_kalos_1.json",
+      "sha1": "17254e98c8b425ceecc9bbba31ab4d39770a3d1e",
+      "size": 1593,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_kalos_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e646ec0d1db0fc90-historia_kalos_2.json",
+      "sha1": "e646ec0d1db0fc90dec0cd756e438cb88e7a0484",
+      "size": 1591,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_kalos_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/80535c01d5083e98-historia_kalos_3.json",
+      "sha1": "80535c01d5083e98a2eb6a639c2f3cbe37831269",
+      "size": 1608,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_kanto_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d84a0ae67b741014-historia_kanto_1.json",
+      "sha1": "d84a0ae67b74101446617629c723cc191cff96f0",
+      "size": 1578,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_kanto_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bdb2eb45580a0df5-historia_kanto_2.json",
+      "sha1": "bdb2eb45580a0df5f36a6028dcd83dc24bc9c1bc",
+      "size": 1567,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_kanto_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/760f186af9fd5641-historia_kanto_3.json",
+      "sha1": "760f186af9fd56413a102f12b42f67ce9265b80f",
+      "size": 1586,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_paldea_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7cb943f3272a8e5a-historia_paldea_1.json",
+      "sha1": "7cb943f3272a8e5a53777fc0e0802bdd3b7f74bb",
+      "size": 1607,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_paldea_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/31987c3c2c0d24c5-historia_paldea_2.json",
+      "sha1": "31987c3c2c0d24c5017e5cfdb6bb61ace219f536",
+      "size": 1588,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_paldea_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9ebf6b51f10a2825-historia_paldea_3.json",
+      "sha1": "9ebf6b51f10a282510248a7c37a489e156d4213d",
+      "size": 1606,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_sinnoh_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b39a2203bf70837f-historia_sinnoh_1.json",
+      "sha1": "b39a2203bf70837f9633494e09db317f0c957356",
+      "size": 1582,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_sinnoh_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ee42b31330d27417-historia_sinnoh_2.json",
+      "sha1": "ee42b31330d274171ec028535fd2ffcefe5f8e93",
+      "size": 1585,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_sinnoh_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bb1477f3472883ac-historia_sinnoh_3.json",
+      "sha1": "bb1477f3472883acde4b7768a76edc9628073821",
+      "size": 1587,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_teselia_1.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/527767f341e6d549-historia_teselia_1.json",
+      "sha1": "527767f341e6d549194928ad0da914d90dc3ef4f",
+      "size": 1616,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_teselia_2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/08609048f934df55-historia_teselia_2.json",
+      "sha1": "08609048f934df551fdbc44d1dcc3ffe71d17439",
+      "size": 1587,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/40_historia/historia_teselia_3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dc1c3edaf2d7cbde-historia_teselia_3.json",
+      "sha1": "dc1c3edaf2d7cbde472b50ae41be03ac49161bdb",
+      "size": 1608,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_abril.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0f5061a48be5d680-retador_abril.json",
+      "sha1": "0f5061a48be5d6803cd985623b47dbee5d89101c",
+      "size": 1460,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_bastian.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/375e4c2e9cedb15c-retador_bastian.json",
+      "sha1": "375e4c2e9cedb15c71dda402891e03ae682952d4",
+      "size": 1421,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_edgar.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4da7a286014f339b-retador_edgar.json",
+      "sha1": "4da7a286014f339b1654d94b2099fcc0d28cd03d",
+      "size": 1429,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_ines.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5cf39a40638b2cee-retador_ines.json",
+      "sha1": "5cf39a40638b2cee7182894a752ff9db7caf2c7e",
+      "size": 1408,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_koa.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e9e634c974c672d-retador_koa.json",
+      "sha1": "9e9e634c974c672dc187a622fa4fd077992c8873",
+      "size": 1465,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_lia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a30cdd07b3322fcd-retador_lia.json",
+      "sha1": "a30cdd07b3322fcd719c2d0d61d15c11eba553dd",
+      "size": 1424,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_nerea.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/253cc94de050ce7e-retador_nerea.json",
+      "sha1": "253cc94de050ce7e3a4914d067427226e9c9bfeb",
+      "size": 1444,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_rowena.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c3c17f88c6d8292c-retador_rowena.json",
+      "sha1": "c3c17f88c6d8292c5543a378ba6f7ff48b36d997",
+      "size": 1400,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/41_retadores/retador_tadeo.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9f78d467d886ce68-retador_tadeo.json",
+      "sha1": "9f78d467d886ce686f990896b05a706cc1559cd0",
+      "size": 1467,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_copas.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/61336109c6eb2d36-av_copas.json",
+      "sha1": "61336109c6eb2d36c99062bb34a649bed8777aa7",
+      "size": 1258,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_copas20.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/09c8f7e1c6594f6b-av_copas20.json",
+      "sha1": "09c8f7e1c6594f6b22030da3b69380c47d7edf54",
+      "size": 1011,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_copas5.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/600ee03bf280d2dc-av_copas5.json",
+      "sha1": "600ee03bf280d2dcbcce4614b12e907bb9624a65",
+      "size": 1019,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_dificultad.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/acfc792bbaaf0e92-av_dificultad.json",
+      "sha1": "acfc792bbaaf0e926284a9daebadc68ce7a29954",
+      "size": 1148,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_guia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/eef848391c8cfa9a-av_guia.json",
+      "sha1": "eef848391c8cfa9a0df175c299d5b8034d07b778",
+      "size": 1119,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_jefes.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/77fb9efe9fabbeeb-av_jefes.json",
+      "sha1": "77fb9efe9fabbeeb4899feb0b28a8e45151dbc5e",
+      "size": 1167,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_jefes2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7d89063ccd15b901-av_jefes2.json",
+      "sha1": "7d89063ccd15b901d5731206a663a25c7d5f49e6",
+      "size": 1010,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_mapa.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0495b7fc46dec6d3-av_mapa.json",
+      "sha1": "0495b7fc46dec6d38a7f1825a062813417fd7280",
+      "size": 1053,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_noa.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d5e14f5a532264b3-av_noa.json",
+      "sha1": "d5e14f5a532264b30649f4f5533a0831ec831fbb",
+      "size": 1144,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_noa2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7bb68d83287959ec-av_noa2.json",
+      "sha1": "7bb68d83287959ecb5e21887cb8289a2882c9848",
+      "size": 1150,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_noa3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e3466dffde2e6272-av_noa3.json",
+      "sha1": "e3466dffde2e62723cbee559b59f840e2d63e05f",
+      "size": 1019,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_salon.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b3e4e18f8fb1f8b-av_salon.json",
+      "sha1": "0b3e4e18f8fb1f8be8d48db94d18533bce0ed976",
+      "size": 1239,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_salon2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a6d3147ebaab8cd9-av_salon2.json",
+      "sha1": "a6d3147ebaab8cd9a659f86c28e11750564b0357",
+      "size": 1017,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_torneo.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2be54d3c05c1314f-av_torneo.json",
+      "sha1": "2be54d3c05c1314ff6b7b2b24448be0ea778c483",
+      "size": 1355,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_vecinos.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6764125df9f895b3-av_vecinos.json",
+      "sha1": "6764125df9f895b344a2c0230a11543dec036058",
+      "size": 1329,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_vecinos2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4f2269b9fbed0d06-av_vecinos2.json",
+      "sha1": "4f2269b9fbed0d06e93fc1adc9c3d1e070bd32bf",
+      "size": 980,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_vecinos3.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13ba5b697404d99d-av_vecinos3.json",
+      "sha1": "13ba5b697404d99d1f5dae2b177938d3d9e4285a",
+      "size": 994,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/42_aventura/av_vecinos4.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/729d4cd6774991d8-av_vecinos4.json",
+      "sha1": "729d4cd6774991d8d8e63e605ac566cf891da705",
+      "size": 1029,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/heracles/tutorial.html",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2124aa22633b3c4c-tutorial.html",
-      "sha1": "2124aa22633b3c4c32d767a487fc89e8e9c802b5",
-      "size": 502,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bbd41ca50f4c767d-tutorial.html",
+      "sha1": "bbd41ca50f4c767dee4eec298ad3b8dac5b1dd32",
+      "size": 748,
       "source": {
         "type": "url"
       },
@@ -4374,6 +6974,16 @@
       "side": "both"
     },
     {
+      "path": "config/inventoryprofilesnext/Marico hay que atraparlos/villager-trading-config-v2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e2593acfcb9d84fa-villager-trading-config-v2.json",
+      "sha1": "e2593acfcb9d84fa2c050b145242d28cc28fb25f",
+      "size": 1177,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/inventoryprofilesnext/ZZ_prueba/villager-trading-config-v2.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e2593acfcb9d84fa-villager-trading-config-v2.json",
       "sha1": "e2593acfcb9d84fa2c050b145242d28cc28fb25f",
@@ -4404,10 +7014,20 @@
       "side": "both"
     },
     {
+      "path": "config/inventoryprofilesnext/integrationHints/pantallas-de-mods.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/29d3c11dd84fb817-pantallas-de-mods.json",
+      "sha1": "29d3c11dd84fb817372e78c6e60564aa14688a75",
+      "size": 10562,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/inventoryprofilesnext/inventoryprofiles.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/20d26d184a1bf055-inventoryprofiles.json",
-      "sha1": "20d26d184a1bf055ceb4446cb86da9f487b85c62",
-      "size": 347,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0ab0bdfb487b9752-inventoryprofiles.json",
+      "sha1": "0ab0bdfb487b97527684b447158ae86fad8838c2",
+      "size": 417,
       "source": {
         "type": "url"
       },
@@ -4425,8 +7045,8 @@
     },
     {
       "path": "config/iris.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c5db4625dee25f5c-iris.properties",
-      "sha1": "c5db4625dee25f5c89e909219277f6e61ca855cf",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dd0938e82aab81d3-iris.properties",
+      "sha1": "dd0938e82aab81d3bcdd8d997ad20b84d13051bb",
       "size": 298,
       "source": {
         "type": "url"
@@ -4655,8 +7275,8 @@
     },
     {
       "path": "config/packetfixer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5ff901f30b0505c2-packetfixer.properties",
-      "sha1": "5ff901f30b0505c2fcfc49b8c3bcbabda52dd0a7",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2b0c4d0a3afcdc13-packetfixer.properties",
+      "sha1": "2b0c4d0a3afcdc13e58556353e598447ad6dacef",
       "size": 488,
       "source": {
         "type": "url"
@@ -4895,8 +7515,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3ba2e7a2100083ad-pinyin.properties",
-      "sha1": "3ba2e7a2100083ad60e29177b95a3179cd69ad7a",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/acd62f300fa9b317-pinyin.properties",
+      "sha1": "acd62f300fa9b31746416f2c5e703a595200582c",
       "size": 48,
       "source": {
         "type": "url"
@@ -4905,8 +7525,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1eedf54978fc9d82-pinyin_double.properties",
-      "sha1": "1eedf54978fc9d82a5a7fd6d0b62b57e49babe0f",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5e702a3aa267ca6f-pinyin_double.properties",
+      "sha1": "5e702a3aa267ca6fd494ec682ec2139bab9b144f",
       "size": 73,
       "source": {
         "type": "url"
@@ -5165,9 +7785,9 @@
     },
     {
       "path": "config/tim_core.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0f7aeceb4c57d789-tim_core.json",
-      "sha1": "0f7aeceb4c57d789d82b507c6a65d4d20ff70b78",
-      "size": 1162,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/726aa9fac15569bb-tim_core.json",
+      "sha1": "726aa9fac15569bb1b31b51852c85d7aabf555bf",
+      "size": 1161,
       "source": {
         "type": "url"
       },
@@ -6034,9 +8654,9 @@
     },
     {
       "path": "datapacks/zz Cobblemon Definitive - Ajustes.zip",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/70fa31524d64d6ec-zz_Cobblemon_Definitive_-_Ajustes.zip",
-      "sha1": "70fa31524d64d6ecec5c4d2ca77d44c61dfc02d8",
-      "size": 12721,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d9e6f7263bbb7d71-zz_Cobblemon_Definitive_-_Ajustes.zip",
+      "sha1": "d9e6f7263bbb7d71107699ba01c3f842c2775e9b",
+      "size": 20302,
       "source": {
         "type": "url"
       },
@@ -6221,6 +8841,19 @@
         "type": "modrinth",
         "project_id": "bMdS1gMo",
         "version_id": "cJf7Izms"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/CobblemonTrialsEdition-fabric-3.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/oH4pigcS/versions/o7YyYSqI/CobblemonTrialsEdition-fabric-3.0.1.jar",
+      "sha512": "acc480676076d980c41179233bf61b62d0a9051f27943966442d5b31df0313b8f1810598c67e544a813a42b223f0e94cb5d96da6b2e0c12b5e44fc2924e8bcf9",
+      "sha1": "24190c08d766935ddbd843e321a1f4c609e1d81b",
+      "size": 528867,
+      "source": {
+        "type": "modrinth",
+        "project_id": "oH4pigcS",
+        "version_id": "o7YyYSqI"
       },
       "side": "both"
     },
@@ -7152,16 +9785,6 @@
       "side": "both"
     },
     {
-      "path": "mods/cobblemon-definitive-espanol-1.0.0.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/72da90ada32402b8-cobblemon-definitive-espanol-1.0.0.jar",
-      "sha1": "72da90ada32402b810e23bc20569366ec6663501",
-      "size": 1041384,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
       "path": "mods/cobblemon-definitive-fakemon-dimensiones-1.0.0.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/49901a9101f85602-cobblemon-definitive-fakemon-dimensiones-1.0.0.jar",
       "sha1": "49901a9101f85602130bb38a7060a06d34e5671d",
@@ -7177,26 +9800,6 @@
       "sha512": "9cae67f57f1751d5583ce5457fe9717deb358ab8f7d8ab7f25a896580fda22d64c05959be0779b703a5d9b31b3fc7576e6bad91e31344bba1b813487d09f383a",
       "sha1": "9037ff0485f90df4569d86528c317f599fadf9f9",
       "size": 36046,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/cobblemon-definitive-laboratorio-1.0.0.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f1c2cd972b3cabc6-cobblemon-definitive-laboratorio-1.0.0.jar",
-      "sha1": "f1c2cd972b3cabc6a68b357d2585010e5c688b82",
-      "size": 51736,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/cobblemon-definitive-misiones-1.0.0.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/907f08b25d70a4e2-cobblemon-definitive-misiones-1.0.0.jar",
-      "sha1": "907f08b25d70a4e2605be08ccbdd58de66c113f1",
-      "size": 105967,
       "source": {
         "type": "url"
       },
@@ -9200,9 +11803,9 @@
     },
     {
       "path": "resourcepacks/zz Cobblemon Definitive.zip",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/17b1eff705e89c58-zz_Cobblemon_Definitive.zip",
-      "sha1": "17b1eff705e89c58f27dbd60121df664d5775855",
-      "size": 844048,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d2b311d7b91dfa80-zz_Cobblemon_Definitive.zip",
+      "sha1": "d2b311d7b91dfa8034cb0e3e70c1de35c695f331",
+      "size": 861489,
       "source": {
         "type": "url"
       },

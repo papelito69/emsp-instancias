@@ -1,0 +1,8 @@
+name = "retador_tadeo.json"
+filename = "retador_tadeo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9f78d467d886ce68-retador_tadeo.json"
+hash-format = "sha1"
+hash = "9f78d467d886ce686f990896b05a706cc1559cd0"

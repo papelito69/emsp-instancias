@@ -1,0 +1,8 @@
+name = "leyp_ironcrown.json"
+filename = "leyp_ironcrown.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/25985a3835c02a97-leyp_ironcrown.json"
+hash-format = "sha1"
+hash = "25985a3835c02a977a4abcf7b79f93261e294583"

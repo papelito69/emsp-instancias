@@ -1,0 +1,8 @@
+name = "pokedex_hisui_100.json"
+filename = "pokedex_hisui_100.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bfdd4a4ec6870e76-pokedex_hisui_100.json"
+hash-format = "sha1"
+hash = "bfdd4a4ec6870e768e82df74e96d5362110f255b"

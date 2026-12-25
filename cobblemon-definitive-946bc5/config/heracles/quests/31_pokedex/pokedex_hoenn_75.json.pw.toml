@@ -1,0 +1,8 @@
+name = "pokedex_hoenn_75.json"
+filename = "pokedex_hoenn_75.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6af68ba1b3bcd408-pokedex_hoenn_75.json"
+hash-format = "sha1"
+hash = "6af68ba1b3bcd4084c0c00e5934bf87c5e601dd8"

@@ -1,0 +1,8 @@
+name = "leya_zeraora.json"
+filename = "leya_zeraora.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/826ddf406901a1ee-leya_zeraora.json"
+hash-format = "sha1"
+hash = "826ddf406901a1ee96b9ebccc2ed404b33c9ae6d"

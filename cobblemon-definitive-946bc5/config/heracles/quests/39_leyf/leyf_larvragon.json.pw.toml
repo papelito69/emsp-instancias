@@ -1,0 +1,8 @@
+name = "leyf_larvragon.json"
+filename = "leyf_larvragon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/81dc726227e4bea0-leyf_larvragon.json"
+hash-format = "sha1"
+hash = "81dc726227e4bea0fd71079e3a8de0101380719a"

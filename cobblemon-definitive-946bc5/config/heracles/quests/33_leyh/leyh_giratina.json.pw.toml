@@ -1,0 +1,8 @@
+name = "leyh_giratina.json"
+filename = "leyh_giratina.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d6a68efefdddbc9f-leyh_giratina.json"
+hash-format = "sha1"
+hash = "d6a68efefdddbc9f8cd50169618d463797cdc2b3"

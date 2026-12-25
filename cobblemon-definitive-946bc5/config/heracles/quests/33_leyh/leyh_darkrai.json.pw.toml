@@ -1,0 +1,8 @@
+name = "leyh_darkrai.json"
+filename = "leyh_darkrai.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/232639b063250b5f-leyh_darkrai.json"
+hash-format = "sha1"
+hash = "232639b063250b5fdf59fc034fd8ed9e83bf1699"

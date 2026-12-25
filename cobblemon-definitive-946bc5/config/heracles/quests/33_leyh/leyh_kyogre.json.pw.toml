@@ -1,0 +1,8 @@
+name = "leyh_kyogre.json"
+filename = "leyh_kyogre.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/291cba39ac49f175-leyh_kyogre.json"
+hash-format = "sha1"
+hash = "291cba39ac49f175e9df1c1da77624b3a262a152"

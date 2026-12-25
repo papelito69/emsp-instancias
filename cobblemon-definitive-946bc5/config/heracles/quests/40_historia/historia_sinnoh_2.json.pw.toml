@@ -1,0 +1,8 @@
+name = "historia_sinnoh_2.json"
+filename = "historia_sinnoh_2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ee42b31330d27417-historia_sinnoh_2.json"
+hash-format = "sha1"
+hash = "ee42b31330d274171ec028535fd2ffcefe5f8e93"

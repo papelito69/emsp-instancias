@@ -1,0 +1,8 @@
+name = "leyf_koranubis.json"
+filename = "leyf_koranubis.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3a6da5a55445ddff-leyf_koranubis.json"
+hash-format = "sha1"
+hash = "3a6da5a55445ddff49d3a04e4546d45636088e3e"
