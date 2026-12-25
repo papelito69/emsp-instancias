@@ -697,7 +697,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "14145011c9d349307dd10b36df53a14afe5e4dc83a24a9c0de24a00e6858a5b4"
+hash = "01178deda8eabd594a112819647b955aa3bb3906a11690e480e8b97eb8c567f5"
 metafile = true
 
 [[files]]
@@ -3476,6 +3476,11 @@ hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
 metafile = true
 
 [[files]]
+file = "config/inventoryprofilesnext/Chamo me salio un pedido/villager-trading-config-v2.json.pw.toml"
+hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
+metafile = true
+
+[[files]]
 file = "config/inventoryprofilesnext/Fps/villager-trading-config-v2.json.pw.toml"
 hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
 metafile = true
@@ -3517,7 +3522,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "afefd2893d1e1e6a7fbbc0a6f2800e13640b166ff1a968691dbe9198f3df8188"
+hash = "6b6389f173e1dcf85978a9dabb783e37a6c01c0592b166d9336ba24fd584b4b7"
 metafile = true
 
 [[files]]
@@ -3752,12 +3757,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "6e24faffb83a0ae3907e1ed93636e2b1255263589d07a001dcbcd23d7486650b"
+hash = "224a040a4df32e87042671f907a085d43a99d4f8ff5d7240c2d70ee31632bd52"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "5bcca6a4f9463ca3eb430e5f070efe422ba350cb34212a3024bdc920aa78f3c3"
+hash = "c680770b83d45cbdc72c6367f4847cb29d66fce54bff3225bc05ca8d98c1a45d"
 metafile = true
 
 [[files]]
