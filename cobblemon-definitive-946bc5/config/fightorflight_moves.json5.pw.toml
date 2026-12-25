@@ -1,0 +1,8 @@
+name = "fightorflight_moves.json5"
+filename = "fightorflight_moves.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/aea31671944b2599-fightorflight_moves.json5"
+hash-format = "sha1"
+hash = "aea31671944b25999c596ace4ff3b112bdfe61ae"

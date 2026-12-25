@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.42",
+  "version": "1.0.43",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -1405,8 +1405,8 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4266f74b0960cf34-indigo-renderer.properties",
-      "sha1": "4266f74b0960cf34e4f3c6514d23d37b66d88228",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/df943678c675478e-indigo-renderer.properties",
+      "sha1": "df943678c675478e37bce69eb7426581fe076627",
       "size": 290,
       "source": {
         "type": "url"
@@ -1438,6 +1438,26 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/46a23c6d058fb953-fightorflight.json5",
       "sha1": "46a23c6d058fb95337e1227b67d0a2b8ae3b08c6",
       "size": 19720,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/fightorflight_moves.json5",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/aea31671944b2599-fightorflight_moves.json5",
+      "sha1": "aea31671944b25999c596ace4ff3b112bdfe61ae",
+      "size": 13129,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/fightorflight_visual_effect.json5",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/69dd9e98e185ecc9-fightorflight_visual_effect.json5",
+      "sha1": "69dd9e98e185ecc94c0587c4743735b934c5e052",
+      "size": 3661,
       "source": {
         "type": "url"
       },
@@ -7065,8 +7085,8 @@
     },
     {
       "path": "config/iris.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ff9e30b7884f4936-iris.properties",
-      "sha1": "ff9e30b7884f4936290deac83c36f3fa5780f421",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d3998768969ad29e-iris.properties",
+      "sha1": "d3998768969ad29ecba42acc704457778cbaa63e",
       "size": 298,
       "source": {
         "type": "url"
@@ -7305,8 +7325,8 @@
     },
     {
       "path": "config/packetfixer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2b0c4d0a3afcdc13-packetfixer.properties",
-      "sha1": "2b0c4d0a3afcdc13e58556353e598447ad6dacef",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f0692d73ade05b55-packetfixer.properties",
+      "sha1": "f0692d73ade05b55f46bb56fc65b76d54ecb248a",
       "size": 488,
       "source": {
         "type": "url"
@@ -7545,8 +7565,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b1a0cbf5dbd9a0d-pinyin.properties",
-      "sha1": "0b1a0cbf5dbd9a0d7e4dab202a48f45b184b82a1",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d94a3a214070a47f-pinyin.properties",
+      "sha1": "d94a3a214070a47f6a017264b0b8d1346131446c",
       "size": 48,
       "source": {
         "type": "url"
@@ -7555,8 +7575,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ff4ebdd5447ce92e-pinyin_double.properties",
-      "sha1": "ff4ebdd5447ce92e2a6d3541712dcc1625a2adb1",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1b850c821d28ab0a-pinyin_double.properties",
+      "sha1": "1b850c821d28ab0aeedd5b15c2b61482896146f8",
       "size": 73,
       "source": {
         "type": "url"

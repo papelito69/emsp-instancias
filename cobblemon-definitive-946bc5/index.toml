@@ -697,7 +697,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "01178deda8eabd594a112819647b955aa3bb3906a11690e480e8b97eb8c567f5"
+hash = "92f9610e3129f71b84391c32d40ea0b082611552b80606dcde2d1606b2d74a08"
 metafile = true
 
 [[files]]
@@ -713,6 +713,16 @@ metafile = true
 [[files]]
 file = "config/fightorflight.json5.pw.toml"
 hash = "2b9663253a0c2faa46811de7fd4a03993b0cf55aab8670498776f5a35934e16e"
+metafile = true
+
+[[files]]
+file = "config/fightorflight_moves.json5.pw.toml"
+hash = "b06e692a63364d297dcc99a0265833bfe9a73b77ccd1c68c2a58d38f6af69e5d"
+metafile = true
+
+[[files]]
+file = "config/fightorflight_visual_effect.json5.pw.toml"
+hash = "26db937680697597188c92919f8fc1089d840aa98fb2181aa5eb9eea755a2f4f"
 metafile = true
 
 [[files]]
@@ -3527,7 +3537,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "6b6389f173e1dcf85978a9dabb783e37a6c01c0592b166d9336ba24fd584b4b7"
+hash = "361a339d942d2d99d0aadf8704bd342f2c5d06a1e8b2c4a9f81a72d759e5ad0c"
 metafile = true
 
 [[files]]
@@ -3647,7 +3657,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "74f6d88698499532fcf8c592d42b7979a9cb02c2d2cf07b20061c19fb15a0c70"
+hash = "7c6ca867e8537b9db941b1519fdd8858800b23e2b180a4daf18c840d7e2f1e6c"
 metafile = true
 
 [[files]]
@@ -3767,12 +3777,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "224a040a4df32e87042671f907a085d43a99d4f8ff5d7240c2d70ee31632bd52"
+hash = "801a0764d5de65b7731c96231a928fe9e22503444018de41c8e8e1e95aeb364f"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "c680770b83d45cbdc72c6367f4847cb29d66fce54bff3225bc05ca8d98c1a45d"
+hash = "5c7c59b48362b728a3c6c8a2f5d564cdbfd78db5c7ecd1f6534cf224d9de5136"
 metafile = true
 
 [[files]]

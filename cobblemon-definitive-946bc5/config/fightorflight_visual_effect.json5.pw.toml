@@ -1,0 +1,8 @@
+name = "fightorflight_visual_effect.json5"
+filename = "fightorflight_visual_effect.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/69dd9e98e185ecc9-fightorflight_visual_effect.json5"
+hash-format = "sha1"
+hash = "69dd9e98e185ecc94c0587c4743735b934c5e052"
