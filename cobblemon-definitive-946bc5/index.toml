@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "d56a3734a2e15354ffb5996408ecfd18186bb9e3a51fba359b649ee859a96c25"
+hash = "b7b6ebda54f263fa4d9cb3ca2a17bf756cf3f125f0098d763b5ca9d5c9da3cd4"
 metafile = true
 
 [[files]]
@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "config/cobblemon-battle-extras.json.pw.toml"
-hash = "f8488b5e83103ec3cf509303f10b6053a1ebfc420f75826e5e5960dae3c2b84e"
+hash = "845788617952d87b331fc5d0900cb66db1d49d7aeee1f6cc40cb69476f83371e"
 metafile = true
 
 [[files]]

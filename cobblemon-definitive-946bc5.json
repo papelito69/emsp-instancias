@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.29",
+  "version": "1.0.30",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -45,9 +45,9 @@
     },
     {
       "path": "config/ReactiveMusic.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/76bb0e33fb5a3efc-ReactiveMusic.json5",
-      "sha1": "76bb0e33fb5a3efc56d60fc4c63e5d6926522879",
-      "size": 468,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/aa65fbe7a6814b68-ReactiveMusic.json5",
+      "sha1": "aa65fbe7a6814b685459daa35802a08ebb212645",
+      "size": 453,
       "source": {
         "type": "url"
       },
@@ -595,8 +595,8 @@
     },
     {
       "path": "config/cobblemon-battle-extras.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5a5b61f669b48af6-cobblemon-battle-extras.json",
-      "sha1": "5a5b61f669b48af6bc4c629787ca3cace77c5995",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5730e62c318c89c6-cobblemon-battle-extras.json",
+      "sha1": "5730e62c318c89c678dfc61068ec0e0eb9133560",
       "size": 4030,
       "source": {
         "type": "url"
