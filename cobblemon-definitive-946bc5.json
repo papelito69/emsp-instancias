@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -9815,10 +9815,40 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-arreglos-1.3.8.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9af2ba08c64b8281-cobblemon-definitive-arreglos-1.3.8.jar",
+      "sha1": "9af2ba08c64b8281f59e3f844e82c275c6547717",
+      "size": 28792,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-espanol-1.0.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/042cdc652787e7be-cobblemon-definitive-espanol-1.0.1.jar",
+      "sha1": "042cdc652787e7be7baddc671a5ed37d46962dc6",
+      "size": 1041259,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-fakemon-dimensiones-1.0.0.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/49901a9101f85602-cobblemon-definitive-fakemon-dimensiones-1.0.0.jar",
       "sha1": "49901a9101f85602130bb38a7060a06d34e5671d",
       "size": 18985,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-gimnasios-3.2.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ca50988ca8c3230c-cobblemon-definitive-gimnasios-3.2.0.jar",
+      "sha1": "ca50988ca8c3230cf6945cc5287233ea914e093d",
+      "size": 13207941,
       "source": {
         "type": "url"
       },
@@ -9836,10 +9866,50 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-misiones-1.1.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a12d9dd3312b2688-cobblemon-definitive-misiones-1.1.0.jar",
+      "sha1": "a12d9dd3312b2688a8b141138cabff094d9598cd",
+      "size": 128673,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-progreso-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d37e78b4a9f72e7c-cobblemon-definitive-progreso-1.0.0.jar",
+      "sha1": "d37e78b4a9f72e7c23b3cc503dff6fc4d9b96a3a",
+      "size": 9780,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-respaldo-1.0.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/cacac915accc7f34-cobblemon-definitive-respaldo-1.0.1.jar",
+      "sha1": "cacac915accc7f34ec6c43ff2fd7bad6e297f056",
+      "size": 13472,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-skins-1.0.0.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/73933b7d40b4ee5d-cobblemon-definitive-skins-1.0.0.jar",
       "sha1": "73933b7d40b4ee5d94a648be47e4c0e7f830d0d9",
       "size": 62102,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-templos-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/38059314c0f83182-cobblemon-definitive-templos-1.0.0.jar",
+      "sha1": "38059314c0f83182133f8d41edc79286037c8306",
+      "size": 201457,
       "source": {
         "type": "url"
       },
@@ -10206,6 +10276,16 @@
         "type": "modrinth",
         "project_id": "LQ3K71Q1",
         "version_id": "GBH14HiF"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/easy-utility-mc-1.6.0-fabric-1.21.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e0ce9f35535c91c4-easy-utility-mc-1.6.0-fabric-1.21.1.jar",
+      "sha1": "e0ce9f35535c91c445500d448ddeda4a51400230",
+      "size": 83832,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     },

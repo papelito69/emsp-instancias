@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-templos-1.0.0.jar"
+filename = "cobblemon-definitive-templos-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/38059314c0f83182-cobblemon-definitive-templos-1.0.0.jar"
+hash-format = "sha1"
+hash = "38059314c0f83182133f8d41edc79286037c8306"

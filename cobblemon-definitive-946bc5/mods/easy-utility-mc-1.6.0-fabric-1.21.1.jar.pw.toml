@@ -1,0 +1,8 @@
+name = "easy-utility-mc-1.6.0-fabric-1.21.1.jar"
+filename = "easy-utility-mc-1.6.0-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e0ce9f35535c91c4-easy-utility-mc-1.6.0-fabric-1.21.1.jar"
+hash-format = "sha1"
+hash = "e0ce9f35535c91c445500d448ddeda4a51400230"

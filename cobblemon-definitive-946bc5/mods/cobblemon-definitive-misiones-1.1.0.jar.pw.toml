@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-misiones-1.1.0.jar"
+filename = "cobblemon-definitive-misiones-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a12d9dd3312b2688-cobblemon-definitive-misiones-1.1.0.jar"
+hash-format = "sha1"
+hash = "a12d9dd3312b2688a8b141138cabff094d9598cd"
