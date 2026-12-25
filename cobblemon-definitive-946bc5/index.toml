@@ -711,6 +711,11 @@ hash = "754e76c8ee4f3bc2c5e6b19cbc574515402e146134065da6d911db14c7dda5e2"
 metafile = true
 
 [[files]]
+file = "config/fightorflight.json5.pw.toml"
+hash = "05a81b1b3d9a2a4e4f3d522511a2ead73f63a3fe3769618cfdaec4078da1f49a"
+metafile = true
+
+[[files]]
 file = "config/forgeconfigapiport.toml.pw.toml"
 hash = "8b2d65e05af4d3d646f8cd54db997c40e9aa42e7a6180ead17bed6c292c890be"
 metafile = true
@@ -4943,6 +4948,11 @@ metafile = true
 [[files]]
 file = "mods/ferritecore-7.0.3-fabric.jar.pw.toml"
 hash = "5dc47cbb477aa4049b008c83f666c052004b57ed685ff8b5eb1475d7c1784efc"
+metafile = true
+
+[[files]]
+file = "mods/fightorflight-fabric-0.12.0.jar.pw.toml"
+hash = "b4fc40afb440b62e91319ea7a1659d84bc374a4d894a0dd0df7d3bb51d338bc9"
 metafile = true
 
 [[files]]

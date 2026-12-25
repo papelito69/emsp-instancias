@@ -1,0 +1,8 @@
+name = "fightorflight.json5"
+filename = "fightorflight.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/31d3e7dadfe97e44-fightorflight.json5"
+hash-format = "sha1"
+hash = "31d3e7dadfe97e4447817a520fadafdddada5d3e"

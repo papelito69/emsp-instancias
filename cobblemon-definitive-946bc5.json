@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -1428,6 +1428,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8cec200d99bbe466-ferritecore.mixin.properties",
       "sha1": "8cec200d99bbe46689cbae8df75d62f4d52f68c1",
       "size": 1615,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/fightorflight.json5",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/31d3e7dadfe97e44-fightorflight.json5",
+      "sha1": "31d3e7dadfe97e4447817a520fadafdddada5d3e",
+      "size": 19672,
       "source": {
         "type": "url"
       },
@@ -10303,6 +10313,19 @@
         "type": "modrinth",
         "project_id": "uXXizFIs",
         "version_id": "sOzRw3CG"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/fightorflight-fabric-0.12.0.jar",
+      "url": "https://cdn.modrinth.com/data/cTdIg5HZ/versions/US2tkBJw/fightorflight-fabric-0.12.0.jar",
+      "sha512": "2715d09da276ca039514cb5d3a93391411d2d9d68462a9bbce2c30d4a71f656fab3f44f324f1b9810de63bd304d6ef547c40ca61eeb49eb3c577eb8b4d1c2a6d",
+      "sha1": "a7c43605f9a9b2303b836224d17017035c842b3a",
+      "size": 1625099,
+      "source": {
+        "type": "modrinth",
+        "project_id": "cTdIg5HZ",
+        "version_id": "US2tkBJw"
       },
       "side": "both"
     },
