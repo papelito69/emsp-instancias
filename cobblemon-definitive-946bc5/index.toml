@@ -3496,6 +3496,11 @@ hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
 metafile = true
 
 [[files]]
+file = "config/inventoryprofilesnext/Chamo un pedido/villager-trading-config-v2.json.pw.toml"
+hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
+metafile = true
+
+[[files]]
 file = "config/inventoryprofilesnext/Fps/villager-trading-config-v2.json.pw.toml"
 hash = "77a10174bf148cd493c95323dcadc21976d816e4b70968fc08af8e9b92826663"
 metafile = true
@@ -3777,12 +3782,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "801a0764d5de65b7731c96231a928fe9e22503444018de41c8e8e1e95aeb364f"
+hash = "43e90e3d5f57384518a62f73a657fbc0947737279a55ad2b78c0b8ee29a2ee84"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "5c7c59b48362b728a3c6c8a2f5d564cdbfd78db5c7ecd1f6534cf224d9de5136"
+hash = "5ab2f7918796f3c28076f4118fb64dcf174eb0d65ff423a44a160f198658aed4"
 metafile = true
 
 [[files]]
@@ -3882,7 +3887,7 @@ metafile = true
 
 [[files]]
 file = "config/sophisticatedcore-common.toml.pw.toml"
-hash = "c725dd1374ab9f7d9fe375f3b6cc7f6cb06a5286036dc7b05ed5ed2e6db62809"
+hash = "5d82bd542eaaf849d28c16b5e8557541a0270657f14f1791d15e753d5a9c8239"
 metafile = true
 
 [[files]]

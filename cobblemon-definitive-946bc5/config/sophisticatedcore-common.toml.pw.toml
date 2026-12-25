@@ -3,6 +3,6 @@ filename = "sophisticatedcore-common.toml"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e422d35c5898a42c-sophisticatedcore-common.toml"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c227a5add0832b79-sophisticatedcore-common.toml"
 hash-format = "sha1"
-hash = "e422d35c5898a42c010ba2b046617ce09c5418e5"
+hash = "c227a5add0832b79ba7628acbe3576315d6844b5"
