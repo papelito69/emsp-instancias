@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-vida-1.0.0.jar"
+filename = "cobblemon-definitive-vida-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/83eed0839869968e-cobblemon-definitive-vida-1.0.0.jar"
+hash-format = "sha1"
+hash = "83eed0839869968e8bf8c9f3ecd160373e1bb8f5"

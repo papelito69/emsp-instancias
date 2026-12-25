@@ -4761,6 +4761,11 @@ hash = "b79372ae733ca24e60f65a0750e3937426e616cce78b856c54d886901751fa4e"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-aventura-1.2.2.jar.pw.toml"
+hash = "2b404cd9048c5738fd323d1b1b879c35d2577a5cc1382340778caa610221adf6"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-espanol-1.0.1.jar.pw.toml"
 hash = "b5ae0ab12adc53e0ded81aeb7cdc8167ee8deef10d8bbfd005082b2caffba9a0"
 metafile = true
@@ -4776,8 +4781,18 @@ hash = "5888716e35d2388cad7875fbed9f47600116361a78687bbeb7c3e9dc72896cbc"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-historia-1.0.1.jar.pw.toml"
+hash = "4c41970f8dc020e46444412ae4dd844b49c9507476598c836b48d041c67a7d70"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-investigaciones-1.0.0.jar.pw.toml"
 hash = "04805c866c5dd3aa3935187ca2eba06ad1777619544fe757b1b94e8107a5efa9"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-laboratorio-1.1.1.jar.pw.toml"
+hash = "6483ab7d91dff685ae3c09b6381cd119957235d4e552b57531d962ac452ce158"
 metafile = true
 
 [[files]]
@@ -4803,6 +4818,16 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-templos-1.0.0.jar.pw.toml"
 hash = "191188477bc65780bd1a2ada3902d798a3e5d45bf5fe44181a1e28d54757f038"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-vecinos-1.0.0.jar.pw.toml"
+hash = "5f29930d81e32c3c07589cc38ec7ff8f80d30e32b1efd09e6b761446956ef63c"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-vida-1.0.0.jar.pw.toml"
+hash = "e531e72630fcb473e90ba181de26a1869c434d8256982b3867b6faf76e67621c"
 metafile = true
 
 [[files]]

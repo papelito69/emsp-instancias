@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-vecinos-1.0.0.jar"
+filename = "cobblemon-definitive-vecinos-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c35822f838ec95d8-cobblemon-definitive-vecinos-1.0.0.jar"
+hash-format = "sha1"
+hash = "c35822f838ec95d81ede5d5cd8a98e555447301c"

@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -9825,6 +9825,16 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-aventura-1.2.2.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e8d5c005e410d819-cobblemon-definitive-aventura-1.2.2.jar",
+      "sha1": "e8d5c005e410d819ab9662bdcf673075efbd6018",
+      "size": 49590875,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-espanol-1.0.1.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/042cdc652787e7be-cobblemon-definitive-espanol-1.0.1.jar",
       "sha1": "042cdc652787e7be7baddc671a5ed37d46962dc6",
@@ -9855,11 +9865,31 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-historia-1.0.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ec02c1869a28d1dd-cobblemon-definitive-historia-1.0.1.jar",
+      "sha1": "ec02c1869a28d1ddc559bc6c8aebd6673bc59212",
+      "size": 1050525,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-investigaciones-1.0.0.jar",
       "url": "https://github.com/papelito69/emsp-mods/releases/download/cobblemon-definitive-investigaciones-1.0.0/cobblemon-definitive-investigaciones-1.0.0.jar",
       "sha512": "9cae67f57f1751d5583ce5457fe9717deb358ab8f7d8ab7f25a896580fda22d64c05959be0779b703a5d9b31b3fc7576e6bad91e31344bba1b813487d09f383a",
       "sha1": "9037ff0485f90df4569d86528c317f599fadf9f9",
       "size": 36046,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-laboratorio-1.1.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fc374fb1b9b8733d-cobblemon-definitive-laboratorio-1.1.1.jar",
+      "sha1": "fc374fb1b9b8733d33287068c62b572dec20ca73",
+      "size": 53075,
       "source": {
         "type": "url"
       },
@@ -9910,6 +9940,26 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/38059314c0f83182-cobblemon-definitive-templos-1.0.0.jar",
       "sha1": "38059314c0f83182133f8d41edc79286037c8306",
       "size": 201457,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-vecinos-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c35822f838ec95d8-cobblemon-definitive-vecinos-1.0.0.jar",
+      "sha1": "c35822f838ec95d81ede5d5cd8a98e555447301c",
+      "size": 10326,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-vida-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/83eed0839869968e-cobblemon-definitive-vida-1.0.0.jar",
+      "sha1": "83eed0839869968e8bf8c9f3ecd160373e1bb8f5",
+      "size": 15558,
       "source": {
         "type": "url"
       },

@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-laboratorio-1.1.1.jar"
+filename = "cobblemon-definitive-laboratorio-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/fc374fb1b9b8733d-cobblemon-definitive-laboratorio-1.1.1.jar"
+hash-format = "sha1"
+hash = "fc374fb1b9b8733d33287068c62b572dec20ca73"
