@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.39",
+  "version": "1.0.40",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -1435,9 +1435,9 @@
     },
     {
       "path": "config/fightorflight.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/31d3e7dadfe97e44-fightorflight.json5",
-      "sha1": "31d3e7dadfe97e4447817a520fadafdddada5d3e",
-      "size": 19672,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/46a23c6d058fb953-fightorflight.json5",
+      "sha1": "46a23c6d058fb95337e1227b67d0a2b8ae3b08c6",
+      "size": 19720,
       "source": {
         "type": "url"
       },
@@ -7184,6 +7184,16 @@
       "side": "both"
     },
     {
+      "path": "config/mca.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/785ef2c548b2d8d8-mca.json",
+      "sha1": "785ef2c548b2d8d86bc1f1e9b3093f758c15887c",
+      "size": 10514,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/mega_showdown/config.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1a9ea60967fa28bc-config.json",
       "sha1": "1a9ea60967fa28bc4f7fe12bf0250529bf8c2eab",
@@ -10609,6 +10619,19 @@
         "type": "modrinth",
         "project_id": "sqEZOmQo",
         "version_id": "G8RRzn9F"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/mca-fabric-7.8.5+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/1W98a849/versions/sC6hiwMa/mca-fabric-7.8.5%2B1.21.1.jar",
+      "sha512": "39334c32725c3564b1dacc3fe274fa3921dbb224e722657a609d63a615d46eb934ca028a1020f8e780e71229a9994bd4dc8658d1ea19b1332329ef8e60e05062",
+      "sha1": "3d6b480d5c6d404094bf43ef8da00d6b36dc8a70",
+      "size": 12504349,
+      "source": {
+        "type": "modrinth",
+        "project_id": "1W98a849",
+        "version_id": "sC6hiwMa"
       },
       "side": "both"
     },

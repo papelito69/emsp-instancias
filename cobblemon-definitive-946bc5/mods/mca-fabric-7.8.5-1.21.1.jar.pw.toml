@@ -1,0 +1,12 @@
+name = "mca-fabric-7.8.5+1.21.1.jar"
+filename = "mca-fabric-7.8.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1W98a849/versions/sC6hiwMa/mca-fabric-7.8.5%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "3d6b480d5c6d404094bf43ef8da00d6b36dc8a70"
+
+[update.modrinth]
+mod-id = "1W98a849"
+version = "sC6hiwMa"

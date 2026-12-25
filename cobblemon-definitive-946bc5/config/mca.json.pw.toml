@@ -1,0 +1,8 @@
+name = "mca.json"
+filename = "mca.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/785ef2c548b2d8d8-mca.json"
+hash-format = "sha1"
+hash = "785ef2c548b2d8d86bc1f1e9b3093f758c15887c"

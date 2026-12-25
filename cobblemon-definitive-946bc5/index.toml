@@ -712,7 +712,7 @@ metafile = true
 
 [[files]]
 file = "config/fightorflight.json5.pw.toml"
-hash = "05a81b1b3d9a2a4e4f3d522511a2ead73f63a3fe3769618cfdaec4078da1f49a"
+hash = "2b9663253a0c2faa46811de7fd4a03993b0cf55aab8670498776f5a35934e16e"
 metafile = true
 
 [[files]]
@@ -3586,6 +3586,11 @@ hash = "d2c05670020a326168f54c6b16e78a829717c079d1f94e695e67e81b8d76e663"
 metafile = true
 
 [[files]]
+file = "config/mca.json.pw.toml"
+hash = "72c22d477606a789346b5212efa4b7ba698e4e16589a57d689e8dbfa93984c9d"
+metafile = true
+
+[[files]]
 file = "config/mega_showdown/config.json.pw.toml"
 hash = "9a2f12de53a89023274e57db5625001f0d11c3345473bd86288f77b8f4f38160"
 metafile = true
@@ -5063,6 +5068,11 @@ metafile = true
 [[files]]
 file = "mods/matthiesen-core-fabric-2.0.2.jar.pw.toml"
 hash = "cd4bea080ec94124e7cb30969e08c39e9c829098cf3d166cc4fc02edecbf5eed"
+metafile = true
+
+[[files]]
+file = "mods/mca-fabric-7.8.5-1.21.1.jar.pw.toml"
+hash = "aeed6fe765aa9c3c455196ebcf2a9a2f789bd6b6a1ec8f0325ba48804ad51817"
 metafile = true
 
 [[files]]
