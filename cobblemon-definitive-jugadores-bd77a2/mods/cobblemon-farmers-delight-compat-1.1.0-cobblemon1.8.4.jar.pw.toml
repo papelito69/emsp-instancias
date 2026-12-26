@@ -1,0 +1,8 @@
+name = "cobblemon-farmers-delight-compat-1.1.0+cobblemon1.8.4.jar"
+filename = "cobblemon-farmers-delight-compat-1.1.0+cobblemon1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/754e462cbd3c3aba-cobblemon-farmers-delight-compat-1.1.0_cobblemon1.8.4.jar"
+hash-format = "sha1"
+hash = "754e462cbd3c3aba5307a84f9d0df86136924224"

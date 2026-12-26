@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-arreglos-1.3.12.jar"
+filename = "cobblemon-definitive-arreglos-1.3.12.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/b8ad883777b99fe4-cobblemon-definitive-arreglos-1.3.12.jar"
+hash-format = "sha1"
+hash = "b8ad883777b99fe478da47afb427c629bcb6bc38"
