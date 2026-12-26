@@ -1,0 +1,12 @@
+name = "gamblepokemon-3.2.0.jar"
+filename = "gamblepokemon-3.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u4fOOHc8/versions/rC2bzg5e/gamblepokemon-3.2.0.jar"
+hash-format = "sha1"
+hash = "4cbd7b61754fc4e00d0db0ea638ce4043ac0423e"
+
+[update.modrinth]
+mod-id = "u4fOOHc8"
+version = "rC2bzg5e"

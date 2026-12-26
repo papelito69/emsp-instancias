@@ -1,0 +1,8 @@
+name = "teselia_cilan.json"
+filename = "teselia_cilan.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c0180015296c32b6-teselia_cilan.json"
+hash-format = "sha1"
+hash = "c0180015296c32b6c967288afbcf7ae0a52d3ac3"

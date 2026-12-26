@@ -1,0 +1,8 @@
+name = "kalos_viola.json"
+filename = "kalos_viola.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/29c12851e265372b-kalos_viola.json"
+hash-format = "sha1"
+hash = "29c12851e265372bc8ebbc2117191e50f1c9c147"

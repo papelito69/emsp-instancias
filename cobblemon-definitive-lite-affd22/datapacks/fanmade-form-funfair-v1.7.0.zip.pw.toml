@@ -1,0 +1,12 @@
+name = "fanmade form funfair v1.7.0.zip"
+filename = "fanmade form funfair v1.7.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yZpvb7wd/versions/r894u0dJ/fanmade%20form%20funfair%20v1.7.0.zip"
+hash-format = "sha1"
+hash = "53d2d8e52a0d0f90995e8a16d0e034099b5142c9"
+
+[update.modrinth]
+mod-id = "yZpvb7wd"
+version = "r894u0dJ"

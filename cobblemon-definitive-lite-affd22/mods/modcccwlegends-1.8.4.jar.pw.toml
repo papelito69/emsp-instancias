@@ -1,0 +1,12 @@
+name = "modcccwlegends-1.8.4.jar"
+filename = "modcccwlegends-1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/578VPQc9/versions/ImoA1PH7/modcccwlegends-1.8.4.jar"
+hash-format = "sha1"
+hash = "ad4ff3b95cb8a048d39c60adc1a4fc2a3f45f65a"
+
+[update.modrinth]
+mod-id = "578VPQc9"
+version = "ImoA1PH7"

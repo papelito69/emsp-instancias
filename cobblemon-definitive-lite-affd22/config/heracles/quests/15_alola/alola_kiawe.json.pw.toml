@@ -1,0 +1,8 @@
+name = "alola_kiawe.json"
+filename = "alola_kiawe.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/3cd121cafd7c9394-alola_kiawe.json"
+hash-format = "sha1"
+hash = "3cd121cafd7c939493e86b19737716666fabdf9c"

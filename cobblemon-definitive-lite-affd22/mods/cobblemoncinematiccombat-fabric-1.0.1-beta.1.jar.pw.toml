@@ -1,0 +1,12 @@
+name = "cobblemoncinematiccombat-fabric-1.0.1-beta.1.jar"
+filename = "cobblemoncinematiccombat-fabric-1.0.1-beta.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7yUiclGw/versions/v7b51pBp/cobblemoncinematiccombat-fabric-1.0.1-beta.1.jar"
+hash-format = "sha1"
+hash = "bf0b4d46403043ae7e01f6840e1ecffa7636d797"
+
+[update.modrinth]
+mod-id = "7yUiclGw"
+version = "v7b51pBp"

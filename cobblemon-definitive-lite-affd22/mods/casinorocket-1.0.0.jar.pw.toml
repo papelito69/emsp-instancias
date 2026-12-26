@@ -1,0 +1,12 @@
+name = "casinorocket-1.0.0.jar"
+filename = "casinorocket-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Lk3EWIOE/versions/cNABNHK1/casinorocket-1.0.0.jar"
+hash-format = "sha1"
+hash = "d3fb8c07096f7ecdda3f7d0090041fbe7e7316e5"
+
+[update.modrinth]
+mod-id = "Lk3EWIOE"
+version = "cNABNHK1"

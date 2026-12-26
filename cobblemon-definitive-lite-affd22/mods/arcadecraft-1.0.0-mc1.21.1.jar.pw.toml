@@ -1,0 +1,12 @@
+name = "arcadecraft-1.0.0+mc1.21.1.jar"
+filename = "arcadecraft-1.0.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2V3tomWo/versions/Yn9VdTAW/arcadecraft-1.0.0%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "cf10eb3bdb8589d807e1317d66690f91c35a1988"
+
+[update.modrinth]
+mod-id = "2V3tomWo"
+version = "Yn9VdTAW"

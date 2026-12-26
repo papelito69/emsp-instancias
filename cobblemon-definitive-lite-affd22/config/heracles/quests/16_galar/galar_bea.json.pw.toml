@@ -1,0 +1,8 @@
+name = "galar_bea.json"
+filename = "galar_bea.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ea3944c77d2197c2-galar_bea.json"
+hash-format = "sha1"
+hash = "ea3944c77d2197c22f4a049167c6495e541cf88f"

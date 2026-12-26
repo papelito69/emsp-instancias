@@ -1,0 +1,12 @@
+name = "Cobblemon-Halloween-Costumes-1.0-Texture-Pack.zip"
+filename = "Cobblemon-Halloween-Costumes-1.0-Texture-Pack.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kxduK1pT/versions/SMeomfRd/Cobblemon-Halloween-Costumes-1.0-Texture-Pack.zip"
+hash-format = "sha1"
+hash = "1e79a9e6e9004f063ba369f5528f10ab8990f775"
+
+[update.modrinth]
+mod-id = "kxduK1pT"
+version = "SMeomfRd"

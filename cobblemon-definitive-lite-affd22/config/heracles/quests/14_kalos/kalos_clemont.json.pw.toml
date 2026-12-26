@@ -1,0 +1,8 @@
+name = "kalos_clemont.json"
+filename = "kalos_clemont.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/6a3923636406eeb0-kalos_clemont.json"
+hash-format = "sha1"
+hash = "6a3923636406eeb0b0ae5a3e345e0394043110f1"

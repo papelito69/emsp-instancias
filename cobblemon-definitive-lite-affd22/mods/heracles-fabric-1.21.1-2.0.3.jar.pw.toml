@@ -1,0 +1,12 @@
+name = "heracles-fabric-1.21.1-2.0.3.jar"
+filename = "heracles-fabric-1.21.1-2.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lo90fZoB/versions/tyyVTUG3/heracles-fabric-1.21.1-2.0.3.jar"
+hash-format = "sha1"
+hash = "bae8cb5255826fee324081691b46ffa57da9eb1a"
+
+[update.modrinth]
+mod-id = "lo90fZoB"
+version = "tyyVTUG3"

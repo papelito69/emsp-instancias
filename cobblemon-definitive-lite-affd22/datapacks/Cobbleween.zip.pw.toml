@@ -1,0 +1,12 @@
+name = "Cobbleween.zip"
+filename = "Cobbleween.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jtffTkli/versions/LXICjFmF/Cobbleween.zip"
+hash-format = "sha1"
+hash = "51d59941dee3500515db93f919f5cc77791b8e17"
+
+[update.modrinth]
+mod-id = "jtffTkli"
+version = "LXICjFmF"

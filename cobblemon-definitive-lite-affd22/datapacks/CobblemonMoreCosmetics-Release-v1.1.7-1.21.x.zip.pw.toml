@@ -1,0 +1,12 @@
+name = "CobblemonMoreCosmetics Release v1.1.7-1.21.x.zip"
+filename = "CobblemonMoreCosmetics Release v1.1.7-1.21.x.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/M4vjzYDD/versions/jN3II9NG/CobblemonMoreCosmetics%20Release%20v1.1.7-1.21.x.zip"
+hash-format = "sha1"
+hash = "82745faed6e9c77c562ec2ac09e7ac9a12ec8960"
+
+[update.modrinth]
+mod-id = "M4vjzYDD"
+version = "jN3II9NG"

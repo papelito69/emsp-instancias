@@ -1,0 +1,8 @@
+name = "kanto_giovanni.json"
+filename = "kanto_giovanni.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/44efc287b3b672d3-kanto_giovanni.json"
+hash-format = "sha1"
+hash = "44efc287b3b672d3306f5b46e49337dc958d5f11"

@@ -1,0 +1,12 @@
+name = "cobbleworkers-fabric-2.0.7+1.8.3.jar"
+filename = "cobbleworkers-fabric-2.0.7+1.8.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/i3XVG2gn/versions/QKvjId4J/cobbleworkers-fabric-2.0.7%2B1.8.3.jar"
+hash-format = "sha1"
+hash = "474c57499cfb95100907e7be86cda2a539b79b41"
+
+[update.modrinth]
+mod-id = "i3XVG2gn"
+version = "QKvjId4J"

@@ -1,0 +1,8 @@
+name = "inicio_hola.json"
+filename = "inicio_hola.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/577bfd4f233716cb-inicio_hola.json"
+hash-format = "sha1"
+hash = "577bfd4f233716cbc19d01515f06e8bc24b5d1b1"

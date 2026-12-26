@@ -1,0 +1,12 @@
+name = "paradise_lost-fabric-1.21.1-2.5.0.jar"
+filename = "paradise_lost-fabric-1.21.1-2.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IKpsG0nF/versions/t6aoyd0i/paradise_lost-fabric-1.21.1-2.5.0.jar"
+hash-format = "sha1"
+hash = "c67855d6042f48b2ade41540a2ac80ad6df169c4"
+
+[update.modrinth]
+mod-id = "IKpsG0nF"
+version = "t6aoyd0i"

@@ -1,0 +1,12 @@
+name = "lively-mons-1.11.3.jar"
+filename = "lively-mons-1.11.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KLxbNxCP/versions/LPkZNr5m/lively-mons-1.11.3.jar"
+hash-format = "sha1"
+hash = "f8f2cc18657b1d8f6ef762af470ef9bf757607f6"
+
+[update.modrinth]
+mod-id = "KLxbNxCP"
+version = "LPkZNr5m"

@@ -1,0 +1,8 @@
+name = "farmersdelight-common.json"
+filename = "farmersdelight-common.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/382a411678d1d8ed-farmersdelight-common.json"
+hash-format = "sha1"
+hash = "382a411678d1d8ed56e93c8dccb828784947b56e"

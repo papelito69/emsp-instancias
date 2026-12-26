@@ -1,0 +1,8 @@
+name = "item_gachapon.json"
+filename = "item_gachapon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/0381f7e0516c10e3-item_gachapon.json"
+hash-format = "sha1"
+hash = "0381f7e0516c10e36598f8afb3754bbcdad86d53"

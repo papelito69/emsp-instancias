@@ -1,0 +1,12 @@
+name = "Cobblemon-Trainer-Pass-Universal-1.3.5+universal.jar"
+filename = "Cobblemon-Trainer-Pass-Universal-1.3.5+universal.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Zly5Pzt2/versions/plwu7Uky/Cobblemon-Trainer-Pass-Universal-1.3.5%2Buniversal.jar"
+hash-format = "sha1"
+hash = "174eb8a13a584e8e9180b3e8fe99de09692addb1"
+
+[update.modrinth]
+mod-id = "Zly5Pzt2"
+version = "plwu7Uky"

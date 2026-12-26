@@ -1,0 +1,8 @@
+name = "galar_nessa.json"
+filename = "galar_nessa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/44c9fc7651042a7a-galar_nessa.json"
+hash-format = "sha1"
+hash = "44c9fc7651042a7a020c31ae5eb03419f87ff3b6"

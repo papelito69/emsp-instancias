@@ -1,0 +1,12 @@
+name = "catchrate-display-fabric-2.12.11.jar"
+filename = "catchrate-display-fabric-2.12.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vADO40xp/versions/kwuGXtUq/catchrate-display-fabric-2.12.11.jar"
+hash-format = "sha1"
+hash = "677948cab28561c85f6968813d5c09b2c9b1c88b"
+
+[update.modrinth]
+mod-id = "vADO40xp"
+version = "kwuGXtUq"

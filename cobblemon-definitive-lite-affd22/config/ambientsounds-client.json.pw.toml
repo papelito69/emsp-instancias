@@ -1,0 +1,8 @@
+name = "ambientsounds-client.json"
+filename = "ambientsounds-client.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e1f8f8d96c07c5a5-ambientsounds-client.json"
+hash-format = "sha1"
+hash = "e1f8f8d96c07c5a50d598cbf1852540123688a0f"

@@ -1,0 +1,12 @@
+name = "casino-rocket-additions-1.0.2.jar"
+filename = "casino-rocket-additions-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VeGdD0Yy/versions/GSTtKL68/casino-rocket-additions-1.0.2.jar"
+hash-format = "sha1"
+hash = "a98c5d45cadf43e002e5641651092296886809b5"
+
+[update.modrinth]
+mod-id = "VeGdD0Yy"
+version = "GSTtKL68"

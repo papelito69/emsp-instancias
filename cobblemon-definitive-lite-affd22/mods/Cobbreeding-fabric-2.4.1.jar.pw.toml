@@ -1,0 +1,12 @@
+name = "Cobbreeding-fabric-2.4.1.jar"
+filename = "Cobbreeding-fabric-2.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ItmVb4zY/versions/QEX1BKMf/Cobbreeding-fabric-2.4.1.jar"
+hash-format = "sha1"
+hash = "4de6e86541ab2d94b1327ce68a26771e8f33f030"
+
+[update.modrinth]
+mod-id = "ItmVb4zY"
+version = "QEX1BKMf"

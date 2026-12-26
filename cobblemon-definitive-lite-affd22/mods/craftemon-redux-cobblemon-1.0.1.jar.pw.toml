@@ -1,0 +1,12 @@
+name = "craftemon-redux-cobblemon-1.0.1.jar"
+filename = "craftemon-redux-cobblemon-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Sug0f6kT/versions/u3MclGBh/craftemon-redux-cobblemon-1.0.1.jar"
+hash-format = "sha1"
+hash = "41e0f9a0339881639b7dc24a483d522b902c5381"
+
+[update.modrinth]
+mod-id = "Sug0f6kT"
+version = "u3MclGBh"

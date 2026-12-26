@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-investigaciones-1.0.0.jar"
+filename = "cobblemon-definitive-investigaciones-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-mods/releases/download/cobblemon-definitive-investigaciones-1.0.0/cobblemon-definitive-investigaciones-1.0.0.jar"
+hash-format = "sha1"
+hash = "9037ff0485f90df4569d86528c317f599fadf9f9"

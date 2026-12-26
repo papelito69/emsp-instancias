@@ -1,0 +1,12 @@
+name = "cobblemon-armors-1.6.0+1.8.4.jar"
+filename = "cobblemon-armors-1.6.0+1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WwDbGW1s/versions/3l0odtYe/cobblemon-armors-1.6.0%2B1.8.4.jar"
+hash-format = "sha1"
+hash = "3efe41a9c89f6c935fe6d9b78bdf3bb9c297c97c"
+
+[update.modrinth]
+mod-id = "WwDbGW1s"
+version = "3l0odtYe"

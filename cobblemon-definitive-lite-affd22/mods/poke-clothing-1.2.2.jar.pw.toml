@@ -1,0 +1,12 @@
+name = "poke-clothing-1.2.2.jar"
+filename = "poke-clothing-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/enyi2m8u/versions/bmLnQ5iN/poke-clothing-1.2.2.jar"
+hash-format = "sha1"
+hash = "195201a8ddb31f21b7224cb68cb3ca9893e8e34a"
+
+[update.modrinth]
+mod-id = "enyi2m8u"
+version = "bmLnQ5iN"

@@ -1,0 +1,8 @@
+name = "slot_machine.json"
+filename = "slot_machine.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/904d5ef45b616629-slot_machine.json"
+hash-format = "sha1"
+hash = "904d5ef45b616629ff5fe95097da2573ace8a97f"

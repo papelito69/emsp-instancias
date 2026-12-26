@@ -1,0 +1,8 @@
+name = "hoenn_wallace.json"
+filename = "hoenn_wallace.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ad979dbc75e1cbf6-hoenn_wallace.json"
+hash-format = "sha1"
+hash = "ad979dbc75e1cbf6e37cbb96bde035b09d393501"

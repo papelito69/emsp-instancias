@@ -1,0 +1,8 @@
+name = "default_shop.json"
+filename = "default_shop.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/206ccf734361fb3d-default_shop.json"
+hash-format = "sha1"
+hash = "206ccf734361fb3de53ba5e04040f18630b653ed"

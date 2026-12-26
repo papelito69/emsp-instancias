@@ -1,0 +1,8 @@
+name = "keybindings.txt"
+filename = "keybindings.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/3e0c1a003c03015e-keybindings.txt"
+hash-format = "sha1"
+hash = "3e0c1a003c03015e1980fa7c13d4260f56c8fd78"

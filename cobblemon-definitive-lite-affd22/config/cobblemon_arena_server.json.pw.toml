@@ -1,0 +1,8 @@
+name = "cobblemon_arena_server.json"
+filename = "cobblemon_arena_server.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/bb4d5a92e9fd57a8-cobblemon_arena_server.json"
+hash-format = "sha1"
+hash = "bb4d5a92e9fd57a814be53ef387073a1746964be"

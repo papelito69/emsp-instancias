@@ -1,0 +1,12 @@
+name = "cobblemonraiddens-fabric-0.14.10+1.21.1.jar"
+filename = "cobblemonraiddens-fabric-0.14.10+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GebWh45l/versions/kuEb2i3g/cobblemonraiddens-fabric-0.14.10%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "7898b3b2f401fa5b1440df1ef1013a7a8ab71b6a"
+
+[update.modrinth]
+mod-id = "GebWh45l"
+version = "kuEb2i3g"

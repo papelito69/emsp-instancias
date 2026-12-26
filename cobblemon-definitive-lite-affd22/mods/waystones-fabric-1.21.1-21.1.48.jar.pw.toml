@@ -1,0 +1,12 @@
+name = "waystones-fabric-1.21.1-21.1.48.jar"
+filename = "waystones-fabric-1.21.1-21.1.48.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar"
+hash-format = "sha1"
+hash = "4ea6689788d6db2a543fe69a3d68781af2af4e8c"
+
+[update.modrinth]
+mod-id = "LOpKHB2A"
+version = "uapItfsF"

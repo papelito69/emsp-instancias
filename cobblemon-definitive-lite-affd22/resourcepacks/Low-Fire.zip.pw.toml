@@ -1,0 +1,12 @@
+name = "Low Fire.zip"
+filename = "Low Fire.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1jZGHJ05/versions/RP4ozzMC/Low%20Fire.zip"
+hash-format = "sha1"
+hash = "0f8e2e5f6eb9f1e2fe35da7a7a0a355760998021"
+
+[update.modrinth]
+mod-id = "1jZGHJ05"
+version = "RP4ozzMC"

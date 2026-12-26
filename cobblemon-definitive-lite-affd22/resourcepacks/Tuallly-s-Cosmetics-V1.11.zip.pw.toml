@@ -1,0 +1,12 @@
+name = "Tuallly's Cosmetics V1.11.zip"
+filename = "Tuallly's Cosmetics V1.11.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6pJFCFJX/versions/N7FJF1yi/Tuallly%27s%20Cosmetics%20V1.11.zip"
+hash-format = "sha1"
+hash = "55c7966af1c088d76fe09273a9c03589411874c6"
+
+[update.modrinth]
+mod-id = "6pJFCFJX"
+version = "N7FJF1yi"

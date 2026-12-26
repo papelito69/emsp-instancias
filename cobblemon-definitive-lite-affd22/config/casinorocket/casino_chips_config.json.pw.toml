@@ -1,0 +1,8 @@
+name = "casino_chips_config.json"
+filename = "casino_chips_config.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/b098a2927b557bbe-casino_chips_config.json"
+hash-format = "sha1"
+hash = "b098a2927b557bbefc452b6ed7835165d2e5a01e"

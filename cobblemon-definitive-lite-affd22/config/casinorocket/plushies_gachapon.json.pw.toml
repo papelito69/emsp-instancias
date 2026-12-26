@@ -1,0 +1,8 @@
+name = "plushies_gachapon.json"
+filename = "plushies_gachapon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/684a73f1dd89286f-plushies_gachapon.json"
+hash-format = "sha1"
+hash = "684a73f1dd89286fe94af5a8598967f6334ff57f"

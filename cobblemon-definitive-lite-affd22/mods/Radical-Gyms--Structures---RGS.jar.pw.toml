@@ -1,0 +1,12 @@
+name = "Radical Gyms  Structures - RGS.jar"
+filename = "Radical Gyms  Structures - RGS.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3sLJoaQH/versions/m0wKdhx4/Radical%20Gyms%20%20Structures%20-%20RGS.jar"
+hash-format = "sha1"
+hash = "caa70eef86f84b1c9658d8c438a8b724e8d16a45"
+
+[update.modrinth]
+mod-id = "3sLJoaQH"
+version = "m0wKdhx4"

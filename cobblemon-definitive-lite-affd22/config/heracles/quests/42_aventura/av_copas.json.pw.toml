@@ -1,0 +1,8 @@
+name = "av_copas.json"
+filename = "av_copas.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/8474ffad0ba90070-av_copas.json"
+hash-format = "sha1"
+hash = "8474ffad0ba900709547bb62de045fb10ad2b5c2"

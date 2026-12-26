@@ -1,0 +1,8 @@
+name = "paldea_tulip.json"
+filename = "paldea_tulip.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9e998fa28e758810-paldea_tulip.json"
+hash-format = "sha1"
+hash = "9e998fa28e758810ac0fc7f139fb1dc9a468cd6f"

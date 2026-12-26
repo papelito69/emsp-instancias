@@ -1,0 +1,8 @@
+name = "paldea_kofu.json"
+filename = "paldea_kofu.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f09c277d314e5f50-paldea_kofu.json"
+hash-format = "sha1"
+hash = "f09c277d314e5f50b9c0f14b9240248985ff928e"

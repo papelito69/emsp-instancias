@@ -1,0 +1,8 @@
+name = "client_prefs.json"
+filename = "client_prefs.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/27263bfa7002bdad-client_prefs.json"
+hash-format = "sha1"
+hash = "27263bfa7002bdad28774c8f8e59cb933f32d660"

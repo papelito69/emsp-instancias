@@ -1,0 +1,12 @@
+name = "Northala datapack.zip"
+filename = "Northala datapack.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vW1R4cLg/versions/AYwtge45/Northala%20datapack.zip"
+hash-format = "sha1"
+hash = "59fda9da8b90b9a1eaa10609a9c050bb86454eb6"
+
+[update.modrinth]
+mod-id = "vW1R4cLg"
+version = "AYwtge45"
