@@ -4261,6 +4261,16 @@ hash = "c9fd44d18f2c459b520555676fc33c7d08c4f80b3c389efc39f57cd4e1f7e488"
 metafile = true
 
 [[files]]
+file = "datapacks/Cobblemon-Biome-Expanded-Spawns-6.4.3.zip.pw.toml"
+hash = "0d9170d29a694108784b00ed6df6220714e1e5824d38b00cae16f69424047027"
+metafile = true
+
+[[files]]
+file = "datapacks/Cobblemon-Halloween-Costumes-1.0-Datapack.zip.pw.toml"
+hash = "ab9cb300549b3ab525ab2dc14892d9350b3b9ca6860773005f5091754d069be5"
+metafile = true
+
+[[files]]
 file = "datapacks/CobblemonCosplay.zip.pw.toml"
 hash = "3622848bbdb13f811b24c07067f6499d20974e35d75a89eec96b531546f6ba81"
 metafile = true
@@ -4286,6 +4296,11 @@ hash = "8cad90bfb2e5bea2564b3e0c3759a559f3b0bae97e76e83b9b2d4e2bbb022b01"
 metafile = true
 
 [[files]]
+file = "datapacks/EternalStarlightSpawns1.0.zip.pw.toml"
+hash = "b9725e3f929e8e74cb4d5e5c4c36a4ce07566c577a042c1a0d544e676053878f"
+metafile = true
+
+[[files]]
 file = "datapacks/Failskins-20.3.zip.pw.toml"
 hash = "a79cbefb3e619de7199c874526632e99803589222f0ecee4671c51776e945058"
 metafile = true
@@ -4303,6 +4318,11 @@ metafile = true
 [[files]]
 file = "datapacks/Northala-datapack.zip.pw.toml"
 hash = "427545eac3ae69d77cc3af5c6ac446bd5bd4da33f2a40cb1c40697da1fcaab87"
+metafile = true
+
+[[files]]
+file = "datapacks/OthersideCobblemonSpawns-v2.1.zip.pw.toml"
+hash = "13e5329d1bf0390d1af3f40686bb16f179aaa3735dfacd535ba0f1450fba7380"
 metafile = true
 
 [[files]]

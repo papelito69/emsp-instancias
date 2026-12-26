@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon Definitive - Lite",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -8534,6 +8534,26 @@
       "side": "both"
     },
     {
+      "path": "datapacks/Cobblemon Biome Expanded Spawns 6.4.3.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/04b3b2379c72fd5f-Cobblemon_Biome_Expanded_Spawns_6.4.3.zip",
+      "sha1": "04b3b2379c72fd5f16b434ff6aed15d52d3ad308",
+      "size": 777011,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "datapacks/Cobblemon-Halloween-Costumes-1.0-Datapack.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/508951e45f3dba7a-Cobblemon-Halloween-Costumes-1.0-Datapack.zip",
+      "sha1": "508951e45f3dba7a0b0f7cc794191635697d9c28",
+      "size": 670774,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "datapacks/CobblemonCosplay.zip",
       "url": "https://cdn.modrinth.com/data/5cow1bP4/versions/hpBzUlro/CobblemonCosplay.zip",
       "sha512": "d2378738deb615e0117b726de312b550df43f872eef09909e7e809aa3f380937f82acc3a5302d244340e0432a5023ed74e4038be915d8047fb14a74200725f02",
@@ -8596,6 +8616,16 @@
       "side": "both"
     },
     {
+      "path": "datapacks/EternalStarlightSpawns1.0.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/3312f5239baef44e-EternalStarlightSpawns1.0.zip",
+      "sha1": "3312f5239baef44e5c9ec4936f061b04bb862ad4",
+      "size": 18564,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "datapacks/Failskins 20.3.zip",
       "url": "https://cdn.modrinth.com/data/GFTKLMrj/versions/xf5MM2Tz/Failskins%2020.3.zip",
       "sha512": "a7fb1ae0b5808f6df7f2e238b352896fe13c2731a41f525694147367ef767bfe823139d7225be0228db97114d9cb3a38dccf0293a72ea0cdb0ffbea77fa483fd",
@@ -8644,6 +8674,16 @@
         "type": "modrinth",
         "project_id": "vW1R4cLg",
         "version_id": "AYwtge45"
+      },
+      "side": "both"
+    },
+    {
+      "path": "datapacks/OthersideCobblemonSpawns-v2.1.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/04d0e200a824e3d6-OthersideCobblemonSpawns-v2.1.zip",
+      "sha1": "04d0e200a824e3d6e43751b3e716748b463f8c98",
+      "size": 991642,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     },
