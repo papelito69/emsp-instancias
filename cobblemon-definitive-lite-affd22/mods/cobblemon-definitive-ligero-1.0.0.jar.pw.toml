@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-ligero-1.0.0.jar"
+filename = "cobblemon-definitive-ligero-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/5b571bca805f091b-cobblemon-definitive-ligero-1.0.0.jar"
+hash-format = "sha1"
+hash = "5b571bca805f091bb0be380dbb47cea0bef50dd4"

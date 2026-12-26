@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon Definitive - Lite",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -8524,6 +8524,16 @@
       "side": "both"
     },
     {
+      "path": "datapacks/Aether Expansion v1.0.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f8cc330c32c116b4-Aether_Expansion_v1.0.zip",
+      "sha1": "f8cc330c32c116b46c5735d33aeb960eb3466a7f",
+      "size": 97849,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "datapacks/CobblemonCosplay.zip",
       "url": "https://cdn.modrinth.com/data/5cow1bP4/versions/hpBzUlro/CobblemonCosplay.zip",
       "sha512": "d2378738deb615e0117b726de312b550df43f872eef09909e7e809aa3f380937f82acc3a5302d244340e0432a5023ed74e4038be915d8047fb14a74200725f02",
@@ -8533,6 +8543,16 @@
         "type": "modrinth",
         "project_id": "5cow1bP4",
         "version_id": "hpBzUlro"
+      },
+      "side": "both"
+    },
+    {
+      "path": "datapacks/CobblemonMoreCosmetics Recipes v1.1.5-1.21.x.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c9dcfad24d595ffe-CobblemonMoreCosmetics_Recipes_v1.1.5-1.21.x.zip",
+      "sha1": "c9dcfad24d595ffedd9492a8bc36856a46bcf3d9",
+      "size": 7607,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     },
@@ -8628,6 +8648,16 @@
       "side": "both"
     },
     {
+      "path": "datapacks/PokeCenter PCs v1.2.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4edc7cb697905b2c-PokeCenter_PCs_v1.2.zip",
+      "sha1": "4edc7cb697905b2cbba253f16a09dacbe9a62301",
+      "size": 386277,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "datapacks/Tuallly's Cosmetics V1.11.zip",
       "url": "https://cdn.modrinth.com/data/6pJFCFJX/versions/N7FJF1yi/Tuallly%27s%20Cosmetics%20V1.11.zip",
       "sha512": "4784ee1f5a6504e04ef3a675ba6f22916330d29b5a2b13d4fcd8be26a53008fc45891671bf9b0a24f3513c643dfc02e14db859b5dd03f6dff647713f3abd0e50",
@@ -8650,6 +8680,16 @@
         "type": "modrinth",
         "project_id": "frGHdTp1",
         "version_id": "fQfBKYHe"
+      },
+      "side": "both"
+    },
+    {
+      "path": "datapacks/cobblemonoutbreaks++.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4b398930274905ef-cobblemonoutbreaks__.zip",
+      "sha1": "4b398930274905ef41f957b07bec910515906401",
+      "size": 225769,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     },
@@ -8689,6 +8729,16 @@
         "type": "modrinth",
         "project_id": "ADiTmgKC",
         "version_id": "1Qwsicxb"
+      },
+      "side": "both"
+    },
+    {
+      "path": "datapacks/zz Cobblemon Definitive - Ajustes.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/cc34bda38d306e5a-zz_Cobblemon_Definitive_-_Ajustes.zip",
+      "sha1": "cc34bda38d306e5aa67744346abcd171447ab4d7",
+      "size": 56732,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     },
@@ -9239,6 +9289,16 @@
       "side": "both"
     },
     {
+      "path": "mods/VirtualLoot-fabric-0.3+cobblemon1.8.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/580096c5d0033486-VirtualLoot-fabric-0.3_cobblemon1.8.4.jar",
+      "sha1": "580096c5d00334860543b1f4629c8c074c0a96bf",
+      "size": 96501,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
       "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/9rzwORd6/YungsApi-1.21.1-Fabric-5.1.9.jar",
       "sha512": "5043333d42236c477f7269d4735ec1e0b782ccabf8152adfd2ed2767ebec9d22c5d05b7cb90464934241fc223b3d12ed4d786ac68b4b0dd46dfe5aa69149b4c3",
@@ -9512,6 +9572,16 @@
       "side": "both"
     },
     {
+      "path": "mods/better-pokedex-scanner-1.0.0+cobblemon1.8.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/b0b25b7764c66532-better-pokedex-scanner-1.0.0_cobblemon1.8.4.jar",
+      "sha1": "b0b25b7764c66532dcfe88844e35e81cf480ddbc",
+      "size": 348408,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/betterbeds-fabric-1.4.0.jar",
       "url": "https://cdn.modrinth.com/data/kKwy3HU9/versions/ZPmX9Uy3/betterbeds-fabric-1.4.0.jar",
       "sha512": "7aacef2c10e66c91a66fc79b5d7edb933ed3654faea9b7d3bae369979c7d29589bacf258d9620cef95e4dc142b2f9b6adf9031640fe842e149d305a1602ac34d",
@@ -9642,6 +9712,16 @@
       "side": "both"
     },
     {
+      "path": "mods/cobble_contests-fabric-1.1.0b1+cobblemon1.8.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/810fc4af48cacfe5-cobble_contests-fabric-1.1.0b1_cobblemon1.8.4.jar",
+      "sha1": "810fc4af48cacfe537050824dd9d03f89f07c6af",
+      "size": 1301817,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblecuisine-2.2.0-1.8.4-alpha1.jar",
       "url": "https://cdn.modrinth.com/data/dlx62Wp3/versions/TrpdaPfQ/cobblecuisine-2.2.0-1.8.4-alpha1.jar",
       "sha512": "8cbaae484209b7c4eaed3859bd7cb50c51ca4fe964c46f9c133fa6a78267006c965f741a97cd13d4bb25c28a4aaac52a06695dc8b0612ac0622d30d38fbe53e7",
@@ -9746,11 +9826,181 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-armaduras-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/04e5cae2a83ea2d8-cobblemon-definitive-armaduras-1.0.0.jar",
+      "sha1": "04e5cae2a83ea2d83a12399bc4c7c99bdb9e7098",
+      "size": 3161,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-arreglos-1.3.12.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/b8ad883777b99fe4-cobblemon-definitive-arreglos-1.3.12.jar",
+      "sha1": "b8ad883777b99fe478da47afb427c629bcb6bc38",
+      "size": 36733,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-aventura-1.3.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/51c0dbe6ea8f24bb-cobblemon-definitive-aventura-1.3.0.jar",
+      "sha1": "51c0dbe6ea8f24bb9ba475f879bd0548706ec782",
+      "size": 49551959,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-casino-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/bedd9bc95b872eb3-cobblemon-definitive-casino-1.0.0.jar",
+      "sha1": "bedd9bc95b872eb34e9aa1842b450f392ae96af8",
+      "size": 285402,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-espanol-1.0.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/b2b4c909a964aaa6-cobblemon-definitive-espanol-1.0.4.jar",
+      "sha1": "b2b4c909a964aaa66cc62a141db0421b7909c186",
+      "size": 1061531,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-fakemon-dimensiones-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/49901a9101f85602-cobblemon-definitive-fakemon-dimensiones-1.0.0.jar",
+      "sha1": "49901a9101f85602130bb38a7060a06d34e5671d",
+      "size": 18985,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-gimnasios-3.3.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/326f61c642bdc842-cobblemon-definitive-gimnasios-3.3.0.jar",
+      "sha1": "326f61c642bdc842a4af0c2d0ade9d6e40a9381b",
+      "size": 15262285,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-historia-1.0.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ec02c1869a28d1dd-cobblemon-definitive-historia-1.0.1.jar",
+      "sha1": "ec02c1869a28d1ddc559bc6c8aebd6673bc59212",
+      "size": 1050525,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-investigaciones-1.0.0.jar",
       "url": "https://github.com/papelito69/emsp-mods/releases/download/cobblemon-definitive-investigaciones-1.0.0/cobblemon-definitive-investigaciones-1.0.0.jar",
       "sha512": "9cae67f57f1751d5583ce5457fe9717deb358ab8f7d8ab7f25a896580fda22d64c05959be0779b703a5d9b31b3fc7576e6bad91e31344bba1b813487d09f383a",
       "sha1": "9037ff0485f90df4569d86528c317f599fadf9f9",
       "size": 36046,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-laboratorio-1.1.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/fc374fb1b9b8733d-cobblemon-definitive-laboratorio-1.1.1.jar",
+      "sha1": "fc374fb1b9b8733d33287068c62b572dec20ca73",
+      "size": 53075,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-ligero-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/5b571bca805f091b-cobblemon-definitive-ligero-1.0.0.jar",
+      "sha1": "5b571bca805f091bb0be380dbb47cea0bef50dd4",
+      "size": 3217,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-misiones-1.1.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a12d9dd3312b2688-cobblemon-definitive-misiones-1.1.0.jar",
+      "sha1": "a12d9dd3312b2688a8b141138cabff094d9598cd",
+      "size": 128673,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-opciones-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a5e404645af4f48d-cobblemon-definitive-opciones-1.0.0.jar",
+      "sha1": "a5e404645af4f48d9935bf2265ecb9c1054384a7",
+      "size": 2956,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-progreso-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d37e78b4a9f72e7c-cobblemon-definitive-progreso-1.0.0.jar",
+      "sha1": "d37e78b4a9f72e7c23b3cc503dff6fc4d9b96a3a",
+      "size": 9780,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-skins-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/73933b7d40b4ee5d-cobblemon-definitive-skins-1.0.0.jar",
+      "sha1": "73933b7d40b4ee5d94a648be47e4c0e7f830d0d9",
+      "size": 62102,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-templos-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/38059314c0f83182-cobblemon-definitive-templos-1.0.0.jar",
+      "sha1": "38059314c0f83182133f8d41edc79286037c8306",
+      "size": 201457,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-vecinos-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c35822f838ec95d8-cobblemon-definitive-vecinos-1.0.0.jar",
+      "sha1": "c35822f838ec95d81ede5d5cd8a98e555447301c",
+      "size": 10326,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-vida-1.0.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/24ac2bab19af8924-cobblemon-definitive-vida-1.0.1.jar",
+      "sha1": "24ac2bab19af8924d1a5669fd65e7d58ee889c75",
+      "size": 15976,
       "source": {
         "type": "url"
       },
@@ -9766,6 +10016,16 @@
         "type": "modrinth",
         "project_id": "HtRy1shF",
         "version_id": "OPSmK7uE"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-farmers-delight-compat-1.1.0+cobblemon1.8.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/754e462cbd3c3aba-cobblemon-farmers-delight-compat-1.1.0_cobblemon1.8.4.jar",
+      "sha1": "754e462cbd3c3aba5307a84f9d0df86136924224",
+      "size": 185350,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     },
@@ -10199,6 +10459,16 @@
       "side": "both"
     },
     {
+      "path": "mods/easy-utility-mc-1.6.0-fabric-1.21.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e0ce9f35535c91c4-easy-utility-mc-1.6.0-fabric-1.21.1.jar",
+      "sha1": "e0ce9f35535c91c445500d448ddeda4a51400230",
+      "size": 83832,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
       "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/daqt5qcK/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
       "sha512": "c5b7211468e657c321e574f5179547407ad6a4d82c290dc747fde500e2c3b4e8b49bff1ea95da4ff2111e228c86edf72d6ceb084fbb9c2ec01f3d6d7c7424ae0",
@@ -10455,6 +10725,16 @@
         "type": "modrinth",
         "project_id": "BxQzS0ON",
         "version_id": "qfIDokhb"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/journey-mounts-1.7.2+cobblemon1.8.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/b233ecadf3d21a71-journey-mounts-1.7.2_cobblemon1.8.4.jar",
+      "sha1": "b233ecadf3d21a7104799194528943be1ec26dd4",
+      "size": 119750,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     },
@@ -11755,6 +12035,16 @@
         "type": "modrinth",
         "project_id": "ADiTmgKC",
         "version_id": "1Qwsicxb"
+      },
+      "side": "both"
+    },
+    {
+      "path": "resourcepacks/zz Cobblemon Definitive.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/22740d2739a29e06-zz_Cobblemon_Definitive.zip",
+      "sha1": "22740d2739a29e06f3378d455b6daa26d9fd3c78",
+      "size": 869281,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     }

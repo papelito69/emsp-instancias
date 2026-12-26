@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-armaduras-1.0.0.jar"
+filename = "cobblemon-definitive-armaduras-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/04e5cae2a83ea2d8-cobblemon-definitive-armaduras-1.0.0.jar"
+hash-format = "sha1"
+hash = "04e5cae2a83ea2d83a12399bc4c7c99bdb9e7098"
