@@ -4941,6 +4941,11 @@ hash = "5615f3f857aa0822551d9f77d56658508d4e3dab1ff3ffcac0ec8ab10bcfeaa9"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-minimap-renders-fabric-1.0.0.jar.pw.toml"
+hash = "14b2d87e30fa8cf7d6142721e6bffc3e1d32c66d2118491d0d318d477d43b0c2"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-move-tutor-fabric-1.7.0.jar.pw.toml"
 hash = "45bb2e5fe4b174c4dba9a882fc0187a8e075be3d361e2833aed6fcdb503373a9"
 metafile = true

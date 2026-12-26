@@ -1,0 +1,12 @@
+name = "cobblemon-minimap-renders-fabric-1.0.0.jar"
+filename = "cobblemon-minimap-renders-fabric-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SjdriCWu/versions/IYNJ54dY/cobblemon-minimap-renders-fabric-1.0.0.jar"
+hash-format = "sha1"
+hash = "96c8f32d7c0717c1d3b7cdcdefd7b296f3aa5bb5"
+
+[update.modrinth]
+mod-id = "SjdriCWu"
+version = "IYNJ54dY"
