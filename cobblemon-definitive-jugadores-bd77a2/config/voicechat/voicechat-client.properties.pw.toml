@@ -3,6 +3,6 @@ filename = "voicechat-client.properties"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/59b5eaec3d7c5027-voicechat-client.properties"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/1913fbc6006e439c-voicechat-client.properties"
 hash-format = "sha1"
-hash = "59b5eaec3d7c50277c53791f77a3e85019803cad"
+hash = "1913fbc6006e439cbbf4393069c338afd551aefe"

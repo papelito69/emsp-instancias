@@ -537,7 +537,7 @@ metafile = true
 
 [[files]]
 file = "config/cobblemonminimaprenders.json.pw.toml"
-hash = "3fbc9d8346d184e4e5076502bc7290f373be55f42923f79ad3eb2d79f9689fa2"
+hash = "189c7a341c97b14f66d1267abf6ae1387bf0fa58a87ad5b8e70df2ba0e8fe025"
 metafile = true
 
 [[files]]
@@ -822,7 +822,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "f1ee08fe1aef16088ef6e30852c5ed06c819830ec0357965da8874b5a36f35ec"
+hash = "019a310c4116fb93c11b300ef24793603541ef183f9f6684a7d9724f74268fbb"
 metafile = true
 
 [[files]]
@@ -3616,6 +3616,11 @@ hash = "b129b4e8f78f4e4297e71b635cec5097537a9ede0fcb3032c4ed5a47e40a3fba"
 metafile = true
 
 [[files]]
+file = "config/inventoryprofilesnext/209.102.251.77&9080/villager-trading-config-v2.json.pw.toml"
+hash = "0abe1482c27b79ee207ea00bd7b280d69d0653d6204ebdd844207ddb55428546"
+metafile = true
+
+[[files]]
 file = "config/inventoryprofilesnext/Ah por todos/villager-trading-config-v2.json.pw.toml"
 hash = "0abe1482c27b79ee207ea00bd7b280d69d0653d6204ebdd844207ddb55428546"
 metafile = true
@@ -3677,7 +3682,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "da1ae8f6a176e061b1e335c2be88563808da85dda23592fbfd27dfd264573ebf"
+hash = "822a33ac71c205f8e5ac5d28cb57570d8443bc80b1cf665f90e997cad5874753"
 metafile = true
 
 [[files]]
@@ -3707,7 +3712,7 @@ metafile = true
 
 [[files]]
 file = "config/jade/usernamecache.json.pw.toml"
-hash = "07d9ea60d3da1f8513737094dcb9a9f822b070048dc89e67346cd886777b2030"
+hash = "fedb6aa5c925ff19888da6619cbac6987d2226414fd6cab0a85824e3584068a6"
 metafile = true
 
 [[files]]
@@ -3807,7 +3812,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "36e118425ed3cedf838884138e3ce875c4ce2148e9516e3d3ef1f3c101260da6"
+hash = "1b7b9997482c795c78bde5a8658ce208718353d859c291ac12a306ce2e7fa4e3"
 metafile = true
 
 [[files]]
@@ -3917,7 +3922,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/config.json5.pw.toml"
-hash = "57fd4128695eca871d7aee51149bfdcdfd0e8e94eeffb8f79a11f6b042ef4a67"
+hash = "1955d52b626b0da4f84a309043a6d9f1d14a7aec5ddee20be3caf3d2c3f89b11"
 metafile = true
 
 [[files]]
@@ -3932,12 +3937,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "92dee1c88897d41c729275899ea6802fdeeacf5843f58bd316b78f6a084f50cc"
+hash = "d8d86bfac47d4993901a7687199c08eaef54c5cb6bf6d20efbaf0593431aff39"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "a1f959ad2fef78f1e26a15bfba52be575d833bcc8e29145bb06d5eef5d3caa0e"
+hash = "0f8626f33f6819cbb83bd5e4ee234bf1fd720f85435c94a572bac2bbd04f963a"
 metafile = true
 
 [[files]]
@@ -4256,8 +4261,13 @@ hash = "305a73e96a5164a48306f36e6c5cd3a515dfee29ecb88015f9ccb844d8a813ac"
 metafile = true
 
 [[files]]
+file = "config/voicechat/username-cache.json.pw.toml"
+hash = "e8f94570e9daf30a9eb1b02422dfb0fb3e40ae279c095f289a19c48e83ae0b3f"
+metafile = true
+
+[[files]]
 file = "config/voicechat/voicechat-client.properties.pw.toml"
-hash = "dee7db20e4d924293e598eb2ee42f99219732219711aab80fc91f3e07c81df06"
+hash = "edb09d50e8b81d68efc42c24e8c5eeff89b06cb6f50366cad530e8d830eec204"
 metafile = true
 
 [[files]]
