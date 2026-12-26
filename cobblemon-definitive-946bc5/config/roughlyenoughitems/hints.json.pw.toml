@@ -3,6 +3,6 @@ filename = "hints.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/65364d18e2d0a49a-hints.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5bf0d0decd5bec4e-hints.json"
 hash-format = "sha1"
-hash = "65364d18e2d0a49a49ac08eb8945b8ae06b1fbc5"
+hash = "5bf0d0decd5bec4ed4c317583ab4a956c0964a94"

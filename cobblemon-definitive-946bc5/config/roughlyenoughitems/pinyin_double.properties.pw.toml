@@ -3,6 +3,6 @@ filename = "pinyin_double.properties"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bdc7f6418982bd3a-pinyin_double.properties"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1e7f0b1800ab596b-pinyin_double.properties"
 hash-format = "sha1"
-hash = "bdc7f6418982bd3a885cc373295578690f6797c4"
+hash = "1e7f0b1800ab596b24c8e8ce5bbd97eccaf4c4c8"

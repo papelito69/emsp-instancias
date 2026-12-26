@@ -3,6 +3,6 @@ filename = "packetfixer.properties"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e963ed747e9d3599-packetfixer.properties"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4034ba867f44ce62-packetfixer.properties"
 hash-format = "sha1"
-hash = "e963ed747e9d3599c56900183964bfc6d7c468ce"
+hash = "4034ba867f44ce62e0d3fd4f18c32fe449c99a66"
