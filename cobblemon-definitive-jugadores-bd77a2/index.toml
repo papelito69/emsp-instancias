@@ -786,6 +786,11 @@ hash = "8d7a46a43dbc2db365a048836fa7a694f09661fb2dbcc492d3b254873ddf2b99"
 metafile = true
 
 [[files]]
+file = "config/entrar-al-servidor.txt.pw.toml"
+hash = "dd8242a94ef78d263615fc76a55b399f95b7643d8b41bc68b9d1b3110673d45a"
+metafile = true
+
+[[files]]
 file = "config/eternal_starlight.json.pw.toml"
 hash = "e096ed98a2d2204e99dcc2c141c96a79c786e2906009aaa2bc61eb8bc5d0ab51"
 metafile = true
@@ -5018,11 +5023,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-misiones-1.1.0.jar.pw.toml"
 hash = "db24e544669eb7212102ed7cc40372aaba4da55a4ba5c391b19cf73be1952121"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-opciones-1.0.0.jar.pw.toml"
-hash = "da9be4112d7edb0ad1b1ea05d27b86b270fa4579cd4732003268d82bf980838c"
 metafile = true
 
 [[files]]
