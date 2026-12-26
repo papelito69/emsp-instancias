@@ -4856,6 +4856,11 @@ hash = "741a07221c2a358a6b0a1fa7f8e5e45fb9359273945b938644b68687e2dcaec4"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-armaduras-1.0.0.jar.pw.toml"
+hash = "30ef3b977e78db554fcbd4d8286ecbc62ae122f80ec70ea6611f4642a95cb968"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-arreglos-1.3.12.jar.pw.toml"
 hash = "8b7c8b1e1be9a1550a894301ac38ae06b25a49aaf41931e54e76a1db1b5ae4b1"
 metafile = true
@@ -4903,6 +4908,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-misiones-1.1.0.jar.pw.toml"
 hash = "db24e544669eb7212102ed7cc40372aaba4da55a4ba5c391b19cf73be1952121"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-opciones-1.0.0.jar.pw.toml"
+hash = "da9be4112d7edb0ad1b1ea05d27b86b270fa4579cd4732003268d82bf980838c"
 metafile = true
 
 [[files]]
