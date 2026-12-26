@@ -1,8 +1,0 @@
-name = "cobblemon-definitive-aventura-1.2.2.jar"
-filename = "cobblemon-definitive-aventura-1.2.2.jar"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e8d5c005e410d819-cobblemon-definitive-aventura-1.2.2.jar"
-hash-format = "sha1"
-hash = "e8d5c005e410d819ab9662bdcf673075efbd6018"

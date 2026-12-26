@@ -747,12 +747,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/group_settings.json.pw.toml"
-hash = "21786c4c956bf6ac3f17212a4ad4be3f150afab39967f4a7756488fb91fe00b9"
+hash = "b42f4016e24a45afae733ddd9144873929f7a239b4e921ad4b07842cbbe18469"
 metafile = true
 
 [[files]]
 file = "config/heracles/groups.txt.pw.toml"
-hash = "624a6f32a7e8d5047cf8d2dc43416fd510244a4ac9cf4242acd386b9ed5ba6cf"
+hash = "5984a0dc5fb70276374f411d0693015ebc923213887450c75a93b0b870006abf"
 metafile = true
 
 [[files]]
@@ -3382,92 +3382,77 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_copas.json.pw.toml"
-hash = "d40a6d8c5c104269dc5943917cf7f5c375ea335e3b37abbf18b0af4da250d95c"
+hash = "e96331d2949a954b00397370549b50a9a604fd9da058e57d5eade0e4a187b8a1"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_copas20.json.pw.toml"
-hash = "d1a8434476d25beb78f2478190eecad41779ff774e24bcfecd91b88110bf36a8"
+hash = "64b3d4cdf1ede46edb90f67346d9e481da5e515007214e23e247b948d3c10e80"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_copas5.json.pw.toml"
-hash = "bfc65fa30d7c1b9ade69eb0ee7b97452a4f4fdb12a3e8526c77ac355e83d62e4"
+hash = "78063338388a20c5d3c81bb77812c000691fd990e80600efa4e2b5cf082a9d1e"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_dificultad.json.pw.toml"
-hash = "260a11c04ec4f10c1421dd8f0a2a4bd17896a7e4f47901cea7766bf3df74bb1f"
+hash = "0c52d862631a4f756340002a66b374509d82b1b4f03b750dd75f55a6067e58e5"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_guia.json.pw.toml"
-hash = "723786cb9734545f268c4bcc70ac53899b062c13b3028c8207c01381266e85ea"
+hash = "9a86943586bc87f2ab9ca4e8ef50839a9d7c3522dee52789279e15a84d95a10e"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_jefes.json.pw.toml"
-hash = "84afc473f2323b36c39875e5eecd385c3d77f0a04cd72f7fd8797be6d138a232"
+hash = "e6380113d47a1e2f0b9e0de47df596872ca2bd64264d8d7ccbc0f492571734f9"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_jefes2.json.pw.toml"
-hash = "9fe68eaa92a8474029a9cf7605e85a4da0a0057ec1426d8ed4c670ede1d9dc86"
+hash = "c1e50c6ae8ab1958680d8e918a496940399b6b978fbbb278b0944099d19af1e4"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_mapa.json.pw.toml"
-hash = "2e48418e9d880dad6a3b0afa8c6d3593ae6c48a7000e6d7ada6ecf6c06381726"
-metafile = true
-
-[[files]]
-file = "config/heracles/quests/42_aventura/av_noa.json.pw.toml"
-hash = "aed2dbf4502f45ba69dad0f853d52894a060a06fee5e6dc8c789b67b7d7fc415"
-metafile = true
-
-[[files]]
-file = "config/heracles/quests/42_aventura/av_noa2.json.pw.toml"
-hash = "d218b4df21e7c7dcb5de6692d145260d49079e0db3818d9f587bcd437fd80b4b"
-metafile = true
-
-[[files]]
-file = "config/heracles/quests/42_aventura/av_noa3.json.pw.toml"
-hash = "eac9970a59665d2edef30ee58ee69d1634800553fa3b6258c530554895360484"
+hash = "709814ea5f6f00a1dc6aaa8b147f323248047f6f998d2d538206f8cec2d451ac"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_salon.json.pw.toml"
-hash = "910bb3ba25d38a2cd5dac0e5c366f8ca116dfa94e13fd1e38594025c41ee52bf"
+hash = "4b8eee9f6463ef2aaad72d0531cc58b46f7ae5f242de168f1d82e73f6c76c8fa"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_salon2.json.pw.toml"
-hash = "19c3d2d335b1e30e34625f44e789d9aca4b5561e88d958f3f4ed1e5702f8fb60"
+hash = "2a1be8ce682cd938b0b2300d90d0389fa965c8ab02f3809369dd294385eb34a1"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_torneo.json.pw.toml"
-hash = "400ecc19cb8574f0e12ea81f940cecebe9acac3cd172653b0d5a8b0210037ed8"
+hash = "b9242fc0a085cf7041441e44a5697df9fd06b7e7c668769376c1fc8e3c7c5fd6"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_vecinos.json.pw.toml"
-hash = "89f6b5d7240e4179129bd6e3417454c2c4aa33abb427b316c9b374b051753374"
+hash = "6e24c79820bfbd03bf27620adc1ec7585c90568ec8baed43be4f98996187ed33"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_vecinos2.json.pw.toml"
-hash = "2481f6c3e7461ac64fc791609c08e85f3c2a6b193a534fae5c1460f5c0a4741c"
+hash = "c04cef7263a4f7330588bae2ada548d7114937f757859458f74ff87d04b4eb3d"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_vecinos3.json.pw.toml"
-hash = "500b16c9b40fff4154af50ec98ec861cb638f8e7ad79b4b5972caaa77317ea44"
+hash = "151d4e6ea1f433fa9bb230cbfacf4572c861dd0ff56e6aaf5abc939ce51f79a5"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/42_aventura/av_vecinos4.json.pw.toml"
-hash = "315cdc06aaddee9a3d85fba058d0b7c3c8b9e5e94376493de6c8962c201a0057"
+hash = "c4b3b99b1f7470e0dbfcc04fe62f15a1e9c09cf9530e3108841fc23d078a9285"
 metafile = true
 
 [[files]]
@@ -4332,7 +4317,7 @@ metafile = true
 
 [[files]]
 file = "datapacks/zz-Cobblemon-Definitive---Ajustes.zip.pw.toml"
-hash = "68ae813af68fa3701a60a3d401287b917f45190d4b15f4498a71159444790412"
+hash = "ae2cc2e66b1e82678d35333b42a8132de3193d77ac31035627ca6e8b7b6f000c"
 metafile = true
 
 [[files]]
@@ -4771,16 +4756,6 @@ hash = "78c199f9b6967caddbea3392073826977bf9f3c7f1e10916504415eade981bfa"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-arreglos-1.3.8.jar.pw.toml"
-hash = "b79372ae733ca24e60f65a0750e3937426e616cce78b856c54d886901751fa4e"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-aventura-1.2.2.jar.pw.toml"
-hash = "2b404cd9048c5738fd323d1b1b879c35d2577a5cc1382340778caa610221adf6"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-definitive-espanol-1.0.1.jar.pw.toml"
 hash = "b5ae0ab12adc53e0ded81aeb7cdc8167ee8deef10d8bbfd005082b2caffba9a0"
 metafile = true
@@ -4788,11 +4763,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-fakemon-dimensiones-1.0.0.jar.pw.toml"
 hash = "a410701b8c45b8b6e1b07ba3fa98a196367c87bfab4426305113f54bd628a406"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-gimnasios-3.2.0.jar.pw.toml"
-hash = "5888716e35d2388cad7875fbed9f47600116361a78687bbeb7c3e9dc72896cbc"
 metafile = true
 
 [[files]]
@@ -4838,11 +4808,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-vecinos-1.0.0.jar.pw.toml"
 hash = "5f29930d81e32c3c07589cc38ec7ff8f80d30e32b1efd09e6b761446956ef63c"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-vida-1.0.0.jar.pw.toml"
-hash = "e531e72630fcb473e90ba181de26a1869c434d8256982b3867b6faf76e67621c"
 metafile = true
 
 [[files]]
@@ -5627,7 +5592,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/zz-Cobblemon-Definitive.zip.pw.toml"
-hash = "8928187feaac30a98c61fda2beda198fda698c6c1eb3e8d2b6de53ed09171a65"
+hash = "d3525cfc86e121bb9360f2a99e1f30e079e428861919e3b8cd52ed29455066d8"
 metafile = true
 
 [[files]]

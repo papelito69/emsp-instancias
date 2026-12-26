@@ -3,6 +3,6 @@ filename = "av_torneo.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2be54d3c05c1314f-av_torneo.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/91fd0741e8c5007e-av_torneo.json"
 hash-format = "sha1"
-hash = "2be54d3c05c1314ff6b7b2b24448be0ea778c483"
+hash = "91fd0741e8c5007eab15c4bbe0bda7fd45556806"

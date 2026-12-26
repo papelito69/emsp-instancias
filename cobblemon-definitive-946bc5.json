@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-946bc5",
   "name": "Cobblemon Definitive",
-  "version": "1.0.50",
+  "version": "1.0.51",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -1505,9 +1505,9 @@
     },
     {
       "path": "config/heracles/group_settings.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b70ba21ea8eb826a-group_settings.json",
-      "sha1": "b70ba21ea8eb826aa197070ac807cddd72d11902",
-      "size": 6207,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ab3a3aa2b129201d-group_settings.json",
+      "sha1": "ab3a3aa2b129201dce5e8270889f4bb9d653a08a",
+      "size": 6210,
       "source": {
         "type": "url"
       },
@@ -1515,9 +1515,9 @@
     },
     {
       "path": "config/heracles/groups.txt",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/83223ea0c0f94f82-groups.txt",
-      "sha1": "83223ea0c0f94f82ed62034f72821779090838a8",
-      "size": 757,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/24b8e256b56119b3-groups.txt",
+      "sha1": "24b8e256b56119b341c5f90aaf65ca8569cfe3ee",
+      "size": 760,
       "source": {
         "type": "url"
       },
@@ -6775,9 +6775,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_copas.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/61336109c6eb2d36-av_copas.json",
-      "sha1": "61336109c6eb2d36c99062bb34a649bed8777aa7",
-      "size": 1258,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8474ffad0ba90070-av_copas.json",
+      "sha1": "8474ffad0ba900709547bb62de045fb10ad2b5c2",
+      "size": 1261,
       "source": {
         "type": "url"
       },
@@ -6785,9 +6785,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_copas20.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/09c8f7e1c6594f6b-av_copas20.json",
-      "sha1": "09c8f7e1c6594f6b22030da3b69380c47d7edf54",
-      "size": 1011,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/51597670f3fe3ec1-av_copas20.json",
+      "sha1": "51597670f3fe3ec15b4c1cfab11188fa66a34217",
+      "size": 1014,
       "source": {
         "type": "url"
       },
@@ -6795,9 +6795,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_copas5.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/600ee03bf280d2dc-av_copas5.json",
-      "sha1": "600ee03bf280d2dcbcce4614b12e907bb9624a65",
-      "size": 1019,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/58cd4e057af62fd3-av_copas5.json",
+      "sha1": "58cd4e057af62fd3f561963e39bae9c88ec1f30d",
+      "size": 1022,
       "source": {
         "type": "url"
       },
@@ -6805,9 +6805,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_dificultad.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/acfc792bbaaf0e92-av_dificultad.json",
-      "sha1": "acfc792bbaaf0e926284a9daebadc68ce7a29954",
-      "size": 1148,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3a9db0651e89df50-av_dificultad.json",
+      "sha1": "3a9db0651e89df50fa3f01d7152043b9002a5048",
+      "size": 1151,
       "source": {
         "type": "url"
       },
@@ -6815,9 +6815,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_guia.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/eef848391c8cfa9a-av_guia.json",
-      "sha1": "eef848391c8cfa9a0df175c299d5b8034d07b778",
-      "size": 1119,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/bf0ed97cc677cf6b-av_guia.json",
+      "sha1": "bf0ed97cc677cf6b334c6a51ca5d961db6b06ab4",
+      "size": 1122,
       "source": {
         "type": "url"
       },
@@ -6825,9 +6825,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_jefes.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/77fb9efe9fabbeeb-av_jefes.json",
-      "sha1": "77fb9efe9fabbeeb4899feb0b28a8e45151dbc5e",
-      "size": 1167,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/32a5326a554786c2-av_jefes.json",
+      "sha1": "32a5326a554786c2f7e8ae1cc1545575fa450c01",
+      "size": 1170,
       "source": {
         "type": "url"
       },
@@ -6835,9 +6835,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_jefes2.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7d89063ccd15b901-av_jefes2.json",
-      "sha1": "7d89063ccd15b901d5731206a663a25c7d5f49e6",
-      "size": 1010,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ecc3f0a0752a72cb-av_jefes2.json",
+      "sha1": "ecc3f0a0752a72cbeaa0e0d2a85251007796b26c",
+      "size": 1013,
       "source": {
         "type": "url"
       },
@@ -6845,39 +6845,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_mapa.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0495b7fc46dec6d3-av_mapa.json",
-      "sha1": "0495b7fc46dec6d38a7f1825a062813417fd7280",
-      "size": 1053,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "config/heracles/quests/42_aventura/av_noa.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d5e14f5a532264b3-av_noa.json",
-      "sha1": "d5e14f5a532264b30649f4f5533a0831ec831fbb",
-      "size": 1144,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "config/heracles/quests/42_aventura/av_noa2.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/7bb68d83287959ec-av_noa2.json",
-      "sha1": "7bb68d83287959ecb5e21887cb8289a2882c9848",
-      "size": 1150,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "config/heracles/quests/42_aventura/av_noa3.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e3466dffde2e6272-av_noa3.json",
-      "sha1": "e3466dffde2e62723cbee559b59f840e2d63e05f",
-      "size": 1019,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/25d690d8361f17ec-av_mapa.json",
+      "sha1": "25d690d8361f17ec97cfc6e1237ad9d6b41a5020",
+      "size": 1056,
       "source": {
         "type": "url"
       },
@@ -6885,9 +6855,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_salon.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0b3e4e18f8fb1f8b-av_salon.json",
-      "sha1": "0b3e4e18f8fb1f8be8d48db94d18533bce0ed976",
-      "size": 1239,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/580001d88392df00-av_salon.json",
+      "sha1": "580001d88392df00f854620b3a7ff39db48c266d",
+      "size": 1242,
       "source": {
         "type": "url"
       },
@@ -6895,9 +6865,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_salon2.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a6d3147ebaab8cd9-av_salon2.json",
-      "sha1": "a6d3147ebaab8cd9a659f86c28e11750564b0357",
-      "size": 1017,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/43c39ad399c4ce37-av_salon2.json",
+      "sha1": "43c39ad399c4ce376aa55faa7b656950047f91e5",
+      "size": 1020,
       "source": {
         "type": "url"
       },
@@ -6905,9 +6875,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_torneo.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/2be54d3c05c1314f-av_torneo.json",
-      "sha1": "2be54d3c05c1314ff6b7b2b24448be0ea778c483",
-      "size": 1355,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/91fd0741e8c5007e-av_torneo.json",
+      "sha1": "91fd0741e8c5007eab15c4bbe0bda7fd45556806",
+      "size": 1358,
       "source": {
         "type": "url"
       },
@@ -6915,9 +6885,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_vecinos.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6764125df9f895b3-av_vecinos.json",
-      "sha1": "6764125df9f895b344a2c0230a11543dec036058",
-      "size": 1329,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/90c9bad8fcc56bb4-av_vecinos.json",
+      "sha1": "90c9bad8fcc56bb496b11a0ee1df7619a775430c",
+      "size": 1332,
       "source": {
         "type": "url"
       },
@@ -6925,9 +6895,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_vecinos2.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/4f2269b9fbed0d06-av_vecinos2.json",
-      "sha1": "4f2269b9fbed0d06e93fc1adc9c3d1e070bd32bf",
-      "size": 980,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8100cfa6c866f47c-av_vecinos2.json",
+      "sha1": "8100cfa6c866f47cd130f1b61480a00160c0faab",
+      "size": 983,
       "source": {
         "type": "url"
       },
@@ -6935,9 +6905,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_vecinos3.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13ba5b697404d99d-av_vecinos3.json",
-      "sha1": "13ba5b697404d99d1f5dae2b177938d3d9e4285a",
-      "size": 994,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5281ff0ce3ddee70-av_vecinos3.json",
+      "sha1": "5281ff0ce3ddee7038d4bcfcce7a0bf91b538838",
+      "size": 997,
       "source": {
         "type": "url"
       },
@@ -6945,9 +6915,9 @@
     },
     {
       "path": "config/heracles/quests/42_aventura/av_vecinos4.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/729d4cd6774991d8-av_vecinos4.json",
-      "sha1": "729d4cd6774991d8d8e63e605ac566cf891da705",
-      "size": 1029,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/6178c3cf54d53537-av_vecinos4.json",
+      "sha1": "6178c3cf54d535378ed628bfc3eb5267339ff7fc",
+      "size": 1032,
       "source": {
         "type": "url"
       },
@@ -8714,9 +8684,9 @@
     },
     {
       "path": "datapacks/zz Cobblemon Definitive - Ajustes.zip",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d9e6f7263bbb7d71-zz_Cobblemon_Definitive_-_Ajustes.zip",
-      "sha1": "d9e6f7263bbb7d71107699ba01c3f842c2775e9b",
-      "size": 20302,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/1e48a82803650155-zz_Cobblemon_Definitive_-_Ajustes.zip",
+      "sha1": "1e48a828036501552de9b1d9a3a9b199d8fb52ec",
+      "size": 20862,
       "source": {
         "type": "url"
       },
@@ -9845,26 +9815,6 @@
       "side": "both"
     },
     {
-      "path": "mods/cobblemon-definitive-arreglos-1.3.8.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9af2ba08c64b8281-cobblemon-definitive-arreglos-1.3.8.jar",
-      "sha1": "9af2ba08c64b8281f59e3f844e82c275c6547717",
-      "size": 28792,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/cobblemon-definitive-aventura-1.2.2.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/e8d5c005e410d819-cobblemon-definitive-aventura-1.2.2.jar",
-      "sha1": "e8d5c005e410d819ab9662bdcf673075efbd6018",
-      "size": 49590875,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
       "path": "mods/cobblemon-definitive-espanol-1.0.1.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/042cdc652787e7be-cobblemon-definitive-espanol-1.0.1.jar",
       "sha1": "042cdc652787e7be7baddc671a5ed37d46962dc6",
@@ -9879,16 +9829,6 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/49901a9101f85602-cobblemon-definitive-fakemon-dimensiones-1.0.0.jar",
       "sha1": "49901a9101f85602130bb38a7060a06d34e5671d",
       "size": 18985,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/cobblemon-definitive-gimnasios-3.2.0.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/ca50988ca8c3230c-cobblemon-definitive-gimnasios-3.2.0.jar",
-      "sha1": "ca50988ca8c3230cf6945cc5287233ea914e093d",
-      "size": 13207941,
       "source": {
         "type": "url"
       },
@@ -9980,16 +9920,6 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/c35822f838ec95d8-cobblemon-definitive-vecinos-1.0.0.jar",
       "sha1": "c35822f838ec95d81ede5d5cd8a98e555447301c",
       "size": 10326,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/cobblemon-definitive-vida-1.0.0.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/83eed0839869968e-cobblemon-definitive-vida-1.0.0.jar",
-      "sha1": "83eed0839869968e8bf8c9f3ecd160373e1bb8f5",
-      "size": 15558,
       "source": {
         "type": "url"
       },
@@ -12019,9 +11949,9 @@
     },
     {
       "path": "resourcepacks/zz Cobblemon Definitive.zip",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d2b311d7b91dfa80-zz_Cobblemon_Definitive.zip",
-      "sha1": "d2b311d7b91dfa8034cb0e3e70c1de35c695f331",
-      "size": 861489,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/a4f70a8b25474be0-zz_Cobblemon_Definitive.zip",
+      "sha1": "a4f70a8b25474be04635f20fd5ddf4ed74697e3b",
+      "size": 862173,
       "source": {
         "type": "url"
       },

@@ -3,6 +3,6 @@ filename = "av_dificultad.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/acfc792bbaaf0e92-av_dificultad.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/3a9db0651e89df50-av_dificultad.json"
 hash-format = "sha1"
-hash = "acfc792bbaaf0e926284a9daebadc68ce7a29954"
+hash = "3a9db0651e89df50fa3f01d7152043b9002a5048"
