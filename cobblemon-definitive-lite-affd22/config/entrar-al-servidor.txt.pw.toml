@@ -1,0 +1,8 @@
+name = "entrar-al-servidor.txt"
+filename = "entrar-al-servidor.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/50081629ab114d11-entrar-al-servidor.txt"
+hash-format = "sha1"
+hash = "50081629ab114d116c6698737e5ef3a2342f2eb4"
