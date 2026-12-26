@@ -1,0 +1,8 @@
+name = "pokemon_gachapon.json"
+filename = "pokemon_gachapon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/364aaa2a507c3366-pokemon_gachapon.json"
+hash-format = "sha1"
+hash = "364aaa2a507c33660d2961a30482278c15dbceba"

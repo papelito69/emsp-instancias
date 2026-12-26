@@ -1,0 +1,8 @@
+name = "av_vecinos2.json"
+filename = "av_vecinos2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8100cfa6c866f47c-av_vecinos2.json"
+hash-format = "sha1"
+hash = "8100cfa6c866f47cd130f1b61480a00160c0faab"

@@ -1,0 +1,8 @@
+name = "johto_chuck.json"
+filename = "johto_chuck.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/74562fb32994dee6-johto_chuck.json"
+hash-format = "sha1"
+hash = "74562fb32994dee6429a0dcefa0a16db5d3d2c6f"

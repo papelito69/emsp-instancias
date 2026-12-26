@@ -1,0 +1,8 @@
+name = "av_mapa.json"
+filename = "av_mapa.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/25d690d8361f17ec-av_mapa.json"
+hash-format = "sha1"
+hash = "25d690d8361f17ec97cfc6e1237ad9d6b41a5020"

@@ -1,0 +1,12 @@
+name = "cobblemon_smartphone-fabric-2.6.0.jar"
+filename = "cobblemon_smartphone-fabric-2.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n2f1HbK8/versions/UjGwRn46/cobblemon_smartphone-fabric-2.6.0.jar"
+hash-format = "sha1"
+hash = "7849618e881b08beae9d2e7eaffe9ab80663ebdc"
+
+[update.modrinth]
+mod-id = "n2f1HbK8"
+version = "UjGwRn46"

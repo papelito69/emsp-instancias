@@ -1,0 +1,8 @@
+name = "gamblepokemon.json"
+filename = "gamblepokemon.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/901695921fa81079-gamblepokemon.json"
+hash-format = "sha1"
+hash = "901695921fa810799a1c081d38f46ab532fc5251"

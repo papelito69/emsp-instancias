@@ -1,0 +1,12 @@
+name = "cobblemon-team-preview-fabric-1.1.0+1.21.1.jar"
+filename = "cobblemon-team-preview-fabric-1.1.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jjp3jo0b/versions/5N6uEmt4/cobblemon-team-preview-fabric-1.1.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "6305b0048a32d4715a77abd739468905d16af4a0"
+
+[update.modrinth]
+mod-id = "jjp3jo0b"
+version = "5N6uEmt4"

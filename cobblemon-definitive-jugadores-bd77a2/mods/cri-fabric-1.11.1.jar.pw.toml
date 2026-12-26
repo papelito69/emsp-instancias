@@ -1,0 +1,12 @@
+name = "cri-fabric-1.11.1.jar"
+filename = "cri-fabric-1.11.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ou0WNFNa/versions/JJYy8I2P/cri-fabric-1.11.1.jar"
+hash-format = "sha1"
+hash = "c4790fc67f1a84281901cb7651adb6e835a82762"
+
+[update.modrinth]
+mod-id = "Ou0WNFNa"
+version = "JJYy8I2P"

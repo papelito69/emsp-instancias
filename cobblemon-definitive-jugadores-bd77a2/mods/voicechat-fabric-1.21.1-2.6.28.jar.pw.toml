@@ -1,0 +1,12 @@
+name = "voicechat-fabric-1.21.1-2.6.28.jar"
+filename = "voicechat-fabric-1.21.1-2.6.28.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/qhaeuCW2/voicechat-fabric-1.21.1-2.6.28.jar"
+hash-format = "sha1"
+hash = "1913a296f307f554f8956391f442f7f6f1cdb68d"
+
+[update.modrinth]
+mod-id = "9eGKb6K1"
+version = "qhaeuCW2"

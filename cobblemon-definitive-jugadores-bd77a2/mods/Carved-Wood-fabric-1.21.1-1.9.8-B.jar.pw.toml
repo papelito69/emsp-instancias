@@ -1,0 +1,12 @@
+name = "Carved Wood-fabric-1.21.1-1.9.8-B.jar"
+filename = "Carved Wood-fabric-1.21.1-1.9.8-B.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WuwijfrW/versions/LdlaVUmN/Carved%20Wood-fabric-1.21.1-1.9.8-B.jar"
+hash-format = "sha1"
+hash = "075cba0f21a12bf62b13ef6c58170dbfc4228244"
+
+[update.modrinth]
+mod-id = "WuwijfrW"
+version = "LdlaVUmN"

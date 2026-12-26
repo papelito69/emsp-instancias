@@ -1,0 +1,12 @@
+name = "crazyphone-1.8.4.jar"
+filename = "crazyphone-1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nxPxidrO/versions/RRxZlBUj/crazyphone-1.8.4.jar"
+hash-format = "sha1"
+hash = "6bfaec404f6e1f6fa94be75ae36e2b77e81a9db7"
+
+[update.modrinth]
+mod-id = "nxPxidrO"
+version = "RRxZlBUj"

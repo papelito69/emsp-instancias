@@ -1,0 +1,8 @@
+name = "kanto_brock.json"
+filename = "kanto_brock.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/7a74c2f64d70eb1e-kanto_brock.json"
+hash-format = "sha1"
+hash = "7a74c2f64d70eb1e9d67e0933fef99d5aee0b37a"

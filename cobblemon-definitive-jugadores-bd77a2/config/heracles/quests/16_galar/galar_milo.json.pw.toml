@@ -1,0 +1,8 @@
+name = "galar_milo.json"
+filename = "galar_milo.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/816edd27d920a485-galar_milo.json"
+hash-format = "sha1"
+hash = "816edd27d920a4851689204ba3fa96a9e88972c5"

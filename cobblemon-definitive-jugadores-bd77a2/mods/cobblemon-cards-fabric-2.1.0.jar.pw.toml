@@ -1,0 +1,12 @@
+name = "cobblemon-cards-fabric-2.1.0.jar"
+filename = "cobblemon-cards-fabric-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9asBGJMf/versions/EJD6wwJM/cobblemon-cards-fabric-2.1.0.jar"
+hash-format = "sha1"
+hash = "65beb0ee5ca0d738360d942963945d68463c42c5"
+
+[update.modrinth]
+mod-id = "9asBGJMf"
+version = "EJD6wwJM"

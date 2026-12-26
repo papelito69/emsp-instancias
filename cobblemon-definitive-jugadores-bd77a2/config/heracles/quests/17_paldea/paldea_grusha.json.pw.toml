@@ -1,0 +1,8 @@
+name = "paldea_grusha.json"
+filename = "paldea_grusha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/312dcd411731c76d-paldea_grusha.json"
+hash-format = "sha1"
+hash = "312dcd411731c76d810d3ee61d0027b53bbb1ebd"

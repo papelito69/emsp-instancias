@@ -1,0 +1,8 @@
+name = "kalos_ramos.json"
+filename = "kalos_ramos.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/1d50e8122b7c3891-kalos_ramos.json"
+hash-format = "sha1"
+hash = "1d50e8122b7c38918db16b385887493de8882996"

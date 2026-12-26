@@ -1,0 +1,12 @@
+name = "entity_model_features-3.3.17-1.21-fabric.jar"
+filename = "entity_model_features-3.3.17-1.21-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4I1XuqiY/versions/VE3yM5zj/entity_model_features-3.3.17-1.21-fabric.jar"
+hash-format = "sha1"
+hash = "a4625827b49ab6c8f5058872cb97f69eb7620c83"
+
+[update.modrinth]
+mod-id = "4I1XuqiY"
+version = "VE3yM5zj"

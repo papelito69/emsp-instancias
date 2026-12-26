@@ -1,0 +1,12 @@
+name = "common-storage-lib-fabric-1.21.1-0.0.10.jar"
+filename = "common-storage-lib-fabric-1.21.1-0.0.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RgLrNK7l/versions/ovOlr0a1/common-storage-lib-fabric-1.21.1-0.0.10.jar"
+hash-format = "sha1"
+hash = "e04f6271136d36c75f5cb2bb58f6fd9efd52cf68"
+
+[update.modrinth]
+mod-id = "RgLrNK7l"
+version = "ovOlr0a1"

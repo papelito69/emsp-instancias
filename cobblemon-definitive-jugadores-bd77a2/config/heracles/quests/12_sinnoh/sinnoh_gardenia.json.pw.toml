@@ -1,0 +1,8 @@
+name = "sinnoh_gardenia.json"
+filename = "sinnoh_gardenia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/5377a86a81aa9973-sinnoh_gardenia.json"
+hash-format = "sha1"
+hash = "5377a86a81aa9973fe9c6dca0b46dd2da0912bf7"

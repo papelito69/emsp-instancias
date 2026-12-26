@@ -1,0 +1,12 @@
+name = "minopp-1.5.0+1.21.1-fabric.jar"
+filename = "minopp-1.5.0+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4QitwNm0/versions/J4KCjL3v/minopp-1.5.0%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "4f7ccaca89c997461afeb50a7605f08225ff1460"
+
+[update.modrinth]
+mod-id = "4QitwNm0"
+version = "J4KCjL3v"

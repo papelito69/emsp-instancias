@@ -1,0 +1,8 @@
+name = "combate_experiencia.json"
+filename = "combate_experiencia.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/51576baca11b7e08-combate_experiencia.json"
+hash-format = "sha1"
+hash = "51576baca11b7e0820f2feaf0bbafef2120f56b3"

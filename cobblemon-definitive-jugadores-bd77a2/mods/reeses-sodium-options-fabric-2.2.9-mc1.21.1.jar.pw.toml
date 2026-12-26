@@ -1,0 +1,12 @@
+name = "reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar"
+filename = "reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Bh37bMuy/versions/LY0HYKHO/reeses-sodium-options-fabric-2.2.9%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "a2f0fe5fbede0a89df5b35a40832ffc45b4609e9"
+
+[update.modrinth]
+mod-id = "Bh37bMuy"
+version = "LY0HYKHO"

@@ -1,0 +1,12 @@
+name = "cobblemon_arena-fabric-1.0.1.jar"
+filename = "cobblemon_arena-fabric-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yGilkOeo/versions/IrIq7m9d/cobblemon_arena-fabric-1.0.1.jar"
+hash-format = "sha1"
+hash = "99b33e30c00e44c832164045eda51fa5a3bfc60f"
+
+[update.modrinth]
+mod-id = "yGilkOeo"
+version = "IrIq7m9d"

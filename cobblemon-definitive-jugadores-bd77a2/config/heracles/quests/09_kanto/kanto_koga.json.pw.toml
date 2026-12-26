@@ -1,0 +1,8 @@
+name = "kanto_koga.json"
+filename = "kanto_koga.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/6f3ff6ec71d3e5b7-kanto_koga.json"
+hash-format = "sha1"
+hash = "6f3ff6ec71d3e5b7b92e4b614e890df430d1c817"

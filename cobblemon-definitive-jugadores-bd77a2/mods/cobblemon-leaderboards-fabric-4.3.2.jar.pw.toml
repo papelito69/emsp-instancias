@@ -1,0 +1,12 @@
+name = "cobblemon-leaderboards-fabric-4.3.2.jar"
+filename = "cobblemon-leaderboards-fabric-4.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vb1pXlt5/versions/Pu1xUFGM/cobblemon-leaderboards-fabric-4.3.2.jar"
+hash-format = "sha1"
+hash = "6ab002ae7d1f4970478e41413dd331a8dadc32f1"
+
+[update.modrinth]
+mod-id = "Vb1pXlt5"
+version = "Pu1xUFGM"

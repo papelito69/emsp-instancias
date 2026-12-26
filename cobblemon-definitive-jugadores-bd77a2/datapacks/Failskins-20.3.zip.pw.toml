@@ -1,0 +1,12 @@
+name = "Failskins 20.3.zip"
+filename = "Failskins 20.3.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GFTKLMrj/versions/xf5MM2Tz/Failskins%2020.3.zip"
+hash-format = "sha1"
+hash = "45eab4400c320bb2b36b3ec0bda7611117b86f54"
+
+[update.modrinth]
+mod-id = "GFTKLMrj"
+version = "xf5MM2Tz"

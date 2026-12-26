@@ -1,0 +1,8 @@
+name = "openpartiesandclaims-server.toml"
+filename = "openpartiesandclaims-server.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c430c1d7d4e09e81-openpartiesandclaims-server.toml"
+hash-format = "sha1"
+hash = "c430c1d7d4e09e81a755c92e62dcb9ce7d6b35e9"

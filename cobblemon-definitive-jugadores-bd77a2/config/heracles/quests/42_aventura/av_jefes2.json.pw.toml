@@ -1,0 +1,8 @@
+name = "av_jefes2.json"
+filename = "av_jefes2.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/ecc3f0a0752a72cb-av_jefes2.json"
+hash-format = "sha1"
+hash = "ecc3f0a0752a72cbeaa0e0d2a85251007796b26c"

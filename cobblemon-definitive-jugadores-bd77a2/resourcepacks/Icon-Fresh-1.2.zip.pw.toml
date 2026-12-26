@@ -1,0 +1,12 @@
+name = "Icon Fresh 1.2.zip"
+filename = "Icon Fresh 1.2.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u4iPx1Dr/versions/qs58YoNc/Icon%20Fresh%201.2.zip"
+hash-format = "sha1"
+hash = "dd52c0ed277ff52a9834ba28e8682159ff662a65"
+
+[update.modrinth]
+mod-id = "u4iPx1Dr"
+version = "qs58YoNc"

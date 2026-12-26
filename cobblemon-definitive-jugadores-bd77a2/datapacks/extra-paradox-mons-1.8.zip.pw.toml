@@ -1,0 +1,12 @@
+name = "extra paradox mons 1.8.zip"
+filename = "extra paradox mons 1.8.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/D95WJWgg/versions/Xik4fgrk/extra%20paradox%20mons%201.8.zip"
+hash-format = "sha1"
+hash = "488fafc0bfe4938d36deabd243f4bb8cd800a7b8"
+
+[update.modrinth]
+mod-id = "D95WJWgg"
+version = "Xik4fgrk"

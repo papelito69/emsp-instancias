@@ -1,0 +1,12 @@
+name = "more-radical-trainers-1.8.1.jar"
+filename = "more-radical-trainers-1.8.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kXl4B00S/versions/IkRVN81d/more-radical-trainers-1.8.1.jar"
+hash-format = "sha1"
+hash = "dbfa8d3bfa16af7510ed951bdfd3c4714108d499"
+
+[update.modrinth]
+mod-id = "kXl4B00S"
+version = "IkRVN81d"

@@ -1,0 +1,12 @@
+name = "cobble-caf-forms-5.3.jar"
+filename = "cobble-caf-forms-5.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/469QXqgC/versions/5k04KDTV/cobble-caf-forms-5.3.jar"
+hash-format = "sha1"
+hash = "235c4d0c5a2d452a96908c27073f5f1dc6c8e6c9"
+
+[update.modrinth]
+mod-id = "469QXqgC"
+version = "5k04KDTV"

@@ -1,0 +1,8 @@
+name = "gacha_machines.json"
+filename = "gacha_machines.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/b409412b58d8c07a-gacha_machines.json"
+hash-format = "sha1"
+hash = "b409412b58d8c07ae19ccdfd820be5e05d48ad7f"

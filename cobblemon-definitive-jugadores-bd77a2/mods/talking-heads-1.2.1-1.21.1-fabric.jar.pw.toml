@@ -1,0 +1,12 @@
+name = "talking-heads-1.2.1+1.21.1+fabric.jar"
+filename = "talking-heads-1.2.1+1.21.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Os35nfkh/versions/2lCupHGr/talking-heads-1.2.1%2B1.21.1%2Bfabric.jar"
+hash-format = "sha1"
+hash = "41b526c50e776dbd1ec0864760c2c1e8ac19cb68"
+
+[update.modrinth]
+mod-id = "Os35nfkh"
+version = "2lCupHGr"

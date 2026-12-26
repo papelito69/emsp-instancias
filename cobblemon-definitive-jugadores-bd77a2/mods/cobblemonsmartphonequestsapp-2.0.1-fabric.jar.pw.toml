@@ -1,0 +1,12 @@
+name = "cobblemonsmartphonequestsapp-2.0.1+fabric.jar"
+filename = "cobblemonsmartphonequestsapp-2.0.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8q4HFegr/versions/I97TduOG/cobblemonsmartphonequestsapp-2.0.1%2Bfabric.jar"
+hash-format = "sha1"
+hash = "4d5da83638e3b67034227dff0c0d26209cafa2ae"
+
+[update.modrinth]
+mod-id = "8q4HFegr"
+version = "I97TduOG"

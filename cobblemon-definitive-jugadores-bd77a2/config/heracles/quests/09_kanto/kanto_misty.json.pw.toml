@@ -1,0 +1,8 @@
+name = "kanto_misty.json"
+filename = "kanto_misty.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/3c36206d52e43736-kanto_misty.json"
+hash-format = "sha1"
+hash = "3c36206d52e437364f9260de678226510b8eab3b"
