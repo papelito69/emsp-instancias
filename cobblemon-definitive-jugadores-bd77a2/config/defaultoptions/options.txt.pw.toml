@@ -1,0 +1,8 @@
+name = "options.txt"
+filename = "options.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/a2f7b12d32679356-options.txt"
+hash-format = "sha1"
+hash = "a2f7b12d32679356b699efd2069f092e668c1c03"

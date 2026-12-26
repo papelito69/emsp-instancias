@@ -691,6 +691,11 @@ hash = "e136fbeb87981aaa60784293f030a863d0ecb1ed9324aa51ed1524c021773316"
 metafile = true
 
 [[files]]
+file = "config/defaultoptions/options.txt.pw.toml"
+hash = "9d44970862f78637ee7620dd8ff51ae267ac369790bbf3bc5d9675a6d1769aae"
+metafile = true
+
+[[files]]
 file = "config/droploottables.json.pw.toml"
 hash = "d5294dc8ef2a56b45287fe7960c6179a2924dfa3061121f6e6a48a98f1d28192"
 metafile = true
