@@ -1,0 +1,12 @@
+name = "cobblemonarmory-1.5.4-fabric-1.21.1.jar"
+filename = "cobblemonarmory-1.5.4-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2GSJkNsi/versions/PtHN23gq/cobblemonarmory-1.5.4-fabric-1.21.1.jar"
+hash-format = "sha1"
+hash = "f2ee46e0d7eb54f524392f8ab75c5d4bf94f28dc"
+
+[update.modrinth]
+mod-id = "2GSJkNsi"
+version = "PtHN23gq"

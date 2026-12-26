@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon Definitive - Jugadores",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -585,9 +585,9 @@
     },
     {
       "path": "config/cobbledollars/bank.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/34f75e9b134a85ec-bank.json",
-      "sha1": "34f75e9b134a85ec0f874ff4c4a1531ea8a06855",
-      "size": 1590915,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/95f36e8eaeec8588-bank.json",
+      "sha1": "95f36e8eaeec8588ba0f414e0b49e2442410b17b",
+      "size": 1613191,
       "source": {
         "type": "url"
       },
@@ -615,9 +615,9 @@
     },
     {
       "path": "config/cobbledollars/default_shop.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d0c96e2eebe7e2a2-default_shop.json",
-      "sha1": "d0c96e2eebe7e2a25d0d40b45b9561dd70d2006a",
-      "size": 5261,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/206ccf734361fb3d-default_shop.json",
+      "sha1": "206ccf734361fb3de53ba5e04040f18630b653ed",
+      "size": 29161,
       "source": {
         "type": "url"
       },
@@ -8804,9 +8804,9 @@
     },
     {
       "path": "datapacks/zz Cobblemon Definitive - Ajustes.zip",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/1e48a82803650155-zz_Cobblemon_Definitive_-_Ajustes.zip",
-      "sha1": "1e48a828036501552de9b1d9a3a9b199d8fb52ec",
-      "size": 20862,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/cc34bda38d306e5a-zz_Cobblemon_Definitive_-_Ajustes.zip",
+      "sha1": "cc34bda38d306e5aa67744346abcd171447ab4d7",
+      "size": 56732,
       "source": {
         "type": "url"
       },
@@ -10000,6 +10000,19 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-armors-1.6.0+1.8.4.jar",
+      "url": "https://cdn.modrinth.com/data/WwDbGW1s/versions/3l0odtYe/cobblemon-armors-1.6.0%2B1.8.4.jar",
+      "sha512": "337a308091375afc529d9707ab1a74ae419a43c8249f59d910ff4475f4a28ebf5ce75c9d762c57a6a0136176282235ff39efd7c5cb02f81297d66c43264dcc0e",
+      "sha1": "3efe41a9c89f6c935fe6d9b78bdf3bb9c297c97c",
+      "size": 17526999,
+      "source": {
+        "type": "modrinth",
+        "project_id": "WwDbGW1s",
+        "version_id": "3l0odtYe"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-battle-extras-fabric-1.13.47.jar",
       "url": "https://cdn.modrinth.com/data/2iY8VFqL/versions/ZMERSNGG/cobblemon-battle-extras-fabric-1.13.47.jar",
       "sha512": "ee6a80d67f6604df7437dacb7454a06d1890ea5e995388b9ec435e2f8f32c96a468ed26706de9bed27cd10dd0e70531b00069adef14519e5f90c93d4627f6988",
@@ -10336,6 +10349,19 @@
         "type": "modrinth",
         "project_id": "bfndVmco",
         "version_id": "AnsIGsWP"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemonarmory-1.5.4-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/2GSJkNsi/versions/PtHN23gq/cobblemonarmory-1.5.4-fabric-1.21.1.jar",
+      "sha512": "e16ebcc098af63c6b75ec29c2e0485778d33acd714a53b9f1cd22409e26fd822ac3877486929186091df65b05c7662f73c08a40427849668c98d2b584afc9960",
+      "sha1": "f2ee46e0d7eb54f524392f8ab75c5d4bf94f28dc",
+      "size": 920690,
+      "source": {
+        "type": "modrinth",
+        "project_id": "2GSJkNsi",
+        "version_id": "PtHN23gq"
       },
       "side": "both"
     },
@@ -12428,9 +12454,9 @@
     },
     {
       "path": "resourcepacks/zz Cobblemon Definitive.zip",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/a4f70a8b25474be0-zz_Cobblemon_Definitive.zip",
-      "sha1": "a4f70a8b25474be04635f20fd5ddf4ed74697e3b",
-      "size": 862173,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/22740d2739a29e06-zz_Cobblemon_Definitive.zip",
+      "sha1": "22740d2739a29e06f3378d455b6daa26d9fd3c78",
+      "size": 869281,
       "source": {
         "type": "url"
       },
