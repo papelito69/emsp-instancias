@@ -3,6 +3,6 @@ filename = "config.json5"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/b56001f087f7cd2b-config.json5"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/f87a3ba66abc1ab8-config.json5"
 hash-format = "sha1"
-hash = "b56001f087f7cd2b6aa2c9640e4bd813b07e1a1a"
+hash = "f87a3ba66abc1ab8e4a062e4748ff08a23cd4146"
