@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "c3688e9d380874a004844e9c7a9fe96b292a9ee53d3eb854e6b80c3e0bd36a9a"
+hash = "2d2350b2f37dd416cbeb287b83aa79ad0f19f17355c84e367c6da12f27b44b41"
 metafile = true
 
 [[files]]
