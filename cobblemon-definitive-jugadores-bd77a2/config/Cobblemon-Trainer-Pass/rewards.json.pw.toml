@@ -1,0 +1,8 @@
+name = "rewards.json"
+filename = "rewards.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/92effb98ddeae9c8-rewards.json"
+hash-format = "sha1"
+hash = "92effb98ddeae9c8b5e8c4d3ed9d58965d2afa1d"

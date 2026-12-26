@@ -1,0 +1,8 @@
+name = "casino_roulette.json"
+filename = "casino_roulette.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f10a1a96e6328efd-casino_roulette.json"
+hash-format = "sha1"
+hash = "f10a1a96e6328efda6b58e315d0681c7500ad440"

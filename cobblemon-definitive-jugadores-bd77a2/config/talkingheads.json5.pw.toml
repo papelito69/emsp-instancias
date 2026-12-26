@@ -1,0 +1,8 @@
+name = "talkingheads.json5"
+filename = "talkingheads.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/678633031d446e31-talkingheads.json5"
+hash-format = "sha1"
+hash = "678633031d446e318cf382742f0454ef70630e3f"

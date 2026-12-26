@@ -1,0 +1,8 @@
+name = "farmersdelight-client.json"
+filename = "farmersdelight-client.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/81a433049ebea128-farmersdelight-client.json"
+hash-format = "sha1"
+hash = "81a433049ebea128d4362d25321621c7572ac6d5"

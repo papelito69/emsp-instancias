@@ -1,0 +1,8 @@
+name = "lootr.json"
+filename = "lootr.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c3e9f609eb4c0637-lootr.json"
+hash-format = "sha1"
+hash = "c3e9f609eb4c0637b5c56c81af568eb6cc5c59e9"

@@ -1,0 +1,8 @@
+name = "radiofm-client.toml"
+filename = "radiofm-client.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/b6753f1b905d3ef3-radiofm-client.toml"
+hash-format = "sha1"
+hash = "b6753f1b905d3ef3c72250282efe2893d6ba6559"
