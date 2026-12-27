@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon Definitive - Lite",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -10120,6 +10120,16 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-opciones-1.2.2.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/bb8e6604f21f1ad5-cobblemon-definitive-opciones-1.2.2.jar",
+      "sha1": "bb8e6604f21f1ad511597a4bf09c3a5966439400",
+      "size": 1438698,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-progreso-1.0.0.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d37e78b4a9f72e7c-cobblemon-definitive-progreso-1.0.0.jar",
       "sha1": "d37e78b4a9f72e7c23b3cc503dff6fc4d9b96a3a",
@@ -10134,6 +10144,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/73933b7d40b4ee5d-cobblemon-definitive-skins-1.0.0.jar",
       "sha1": "73933b7d40b4ee5d94a648be47e4c0e7f830d0d9",
       "size": 62102,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-tecnologia-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9c330543f82a9826-cobblemon-definitive-tecnologia-1.0.0.jar",
+      "sha1": "9c330543f82a982641cd9a7c7f541551e5e974b5",
+      "size": 141987,
       "source": {
         "type": "url"
       },
@@ -10187,6 +10207,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/754e462cbd3c3aba-cobblemon-farmers-delight-compat-1.1.0_cobblemon1.8.4.jar",
       "sha1": "754e462cbd3c3aba5307a84f9d0df86136924224",
       "size": 185350,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-hug-fabric-1.0.0+1.8.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/dcad24009fde8463-cobblemon-hug-fabric-1.0.0_1.8.4.jar",
+      "sha1": "dcad24009fde84631978305c1c9bb39f92246856",
+      "size": 243591,
       "source": {
         "type": "url"
       },
