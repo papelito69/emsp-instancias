@@ -3,6 +3,6 @@ filename = "usernamecache.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/19366e696138dd67-usernamecache.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/4415c7fe561eae73-usernamecache.json"
 hash-format = "sha1"
-hash = "19366e696138dd67700435198248b9f569305055"
+hash = "4415c7fe561eae7318d38898b0adfd1506ed454b"
