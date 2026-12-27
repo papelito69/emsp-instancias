@@ -1,0 +1,8 @@
+name = "tec_ensamblador.json"
+filename = "tec_ensamblador.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/90a6201ba1db9c3d-tec_ensamblador.json"
+hash-format = "sha1"
+hash = "90a6201ba1db9c3d14bf991ecb57bbd555378672"

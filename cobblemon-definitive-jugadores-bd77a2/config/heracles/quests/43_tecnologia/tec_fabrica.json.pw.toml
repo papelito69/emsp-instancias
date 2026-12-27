@@ -1,0 +1,8 @@
+name = "tec_fabrica.json"
+filename = "tec_fabrica.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/dce5d7deebd8265e-tec_fabrica.json"
+hash-format = "sha1"
+hash = "dce5d7deebd8265e8f03a073f845d73db8a6cca9"

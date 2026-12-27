@@ -1,0 +1,8 @@
+name = "tec_pulverizador.json"
+filename = "tec_pulverizador.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8a33b3cb8003c0a0-tec_pulverizador.json"
+hash-format = "sha1"
+hash = "8a33b3cb8003c0a0f22c1cef2805af53fbf2e663"

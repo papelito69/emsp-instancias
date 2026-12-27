@@ -1,0 +1,12 @@
+name = "oritech-fabric-1.21.1-1.2.15.jar"
+filename = "oritech-fabric-1.21.1-1.2.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4sYI62kA/versions/beSZ578B/oritech-fabric-1.21.1-1.2.15.jar"
+hash-format = "sha1"
+hash = "a1158807c3dded58e668ce8cbd9ceb82f015de72"
+
+[update.modrinth]
+mod-id = "4sYI62kA"
+version = "beSZ578B"

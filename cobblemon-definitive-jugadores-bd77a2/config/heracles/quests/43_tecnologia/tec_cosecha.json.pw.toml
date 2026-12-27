@@ -1,0 +1,8 @@
+name = "tec_cosecha.json"
+filename = "tec_cosecha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/bd3f23f57f565dcc-tec_cosecha.json"
+hash-format = "sha1"
+hash = "bd3f23f57f565dcc37299d57bc6692160f65edf9"

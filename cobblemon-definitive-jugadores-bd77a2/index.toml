@@ -317,7 +317,7 @@ metafile = true
 
 [[files]]
 file = "config/cobbledollars/bank.json.pw.toml"
-hash = "2c2a9c98ae6a9cd1cddc419dfdca41054e3ce39e21b3f125306e4cf244bb5d26"
+hash = "9207fae058fafbdc0494ae0e9e402d454968a06c9efab72aa0702530cc9b60dc"
 metafile = true
 
 [[files]]
@@ -892,12 +892,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/group_settings.json.pw.toml"
-hash = "ff49dbcdad76339d6cb2d72aaa29893244eebbc8eabdebffdabfe0c50c0a16f1"
+hash = "2442549235f1459ca1001183ef8aed3b29b9de1df1fb76eed22b28e145c4590c"
 metafile = true
 
 [[files]]
 file = "config/heracles/groups.txt.pw.toml"
-hash = "9df94eb0789dfc07721b9d0f7ff2ee8bab0d8b5d83bc633d47f899d62f4c3811"
+hash = "325375350beb1c44f189ad7e344f043d8b07b9aa10773f5c4375aeb790f9e3d4"
 metafile = true
 
 [[files]]
@@ -1063,11 +1063,6 @@ metafile = true
 [[files]]
 file = "config/heracles/quests/03_combate/combate_naturaleza.json.pw.toml"
 hash = "25874e082bd72afa161067d5f1d968ebd1a790bb9738121254bd52c8a1daf291"
-metafile = true
-
-[[files]]
-file = "config/heracles/quests/03_combate/combate_radgyms.json.pw.toml"
-hash = "32a745306496cdb95593b747b8288f3b98f4555d3cea554d33aabeaa33222a7c"
 metafile = true
 
 [[files]]
@@ -3601,6 +3596,71 @@ hash = "b5283726bf4d06845520adb82911bb9f2a5599f1f4fc034d46b890558bc1c573"
 metafile = true
 
 [[files]]
+file = "config/heracles/quests/43_tecnologia/tec_bomba.json.pw.toml"
+hash = "b1e3499df5d85e2581d9c2b1c95f07af9517890add85f5f6b079775e116faba0"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_cosecha.json.pw.toml"
+hash = "21a4cb39d009ad6d22c80305e281aef1b91d4163fadf010e5d3431b2aab60a9b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_cultivo.json.pw.toml"
+hash = "c226e9973b378f59d2162e3115ca9aab9254b9efd433176ffb5b6beb766b1792"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_drones.json.pw.toml"
+hash = "8689a3d7b5c201b578e312c4d5cd4dd8f49712a89ea86bf3e851d7175a6af88d"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_energia.json.pw.toml"
+hash = "5dcb9d0fdd573fe93b26c3b787d0a8aa7b8a8b308c5fb3d5b9786a5211568681"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_ensamblador.json.pw.toml"
+hash = "5a69fcc7490a20c6ae4f7d958379b981abd36cdb77972ba408c121f55661a3a6"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_fabrica.json.pw.toml"
+hash = "8c97a68f4c55058250588f59b14c48fb1193cdbe59882a62c62d191690b09540"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_fundicion.json.pw.toml"
+hash = "a3227fdc0daf322c8b53f0b375950d4a610c6d9b59487075ddaddae96c38d5cd"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_materiales.json.pw.toml"
+hash = "94bbf6bc007d60fa6292adc2eb455848c2b0d893111f707cae320563a067aab7"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_mejoras.json.pw.toml"
+hash = "342131140a2744ec42e17b5cb6e65090aa10a0c3b512e083588b33c8a83abe88"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_piezas.json.pw.toml"
+hash = "3dc26da3ffa624684c456e3f55699dae04f3b4940b4e03f552ebc340b7956603"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_pulverizador.json.pw.toml"
+hash = "8be653706b010d2f34841c0735c2445517cb1018bb03281367eb52db36cb6f62"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/43_tecnologia/tec_solar.json.pw.toml"
+hash = "d0180ec4281a46987e9905bcc0a33b9897f2360b743cf4725fd506f33e6fce62"
+metafile = true
+
+[[files]]
 file = "config/heracles/tutorial.html.pw.toml"
 hash = "282c1d8f9c12914624cfda184c343807ea684fc82468a2188f7924fbccdd8c1f"
 metafile = true
@@ -3883,11 +3943,6 @@ metafile = true
 [[files]]
 file = "config/pokemon_fly_transitions/pokemon_fly_transitions-server.json.pw.toml"
 hash = "fb1e102dc42ae1cb50a4d9b9a409b07e121e7e33455ff8657779551538368126"
-metafile = true
-
-[[files]]
-file = "config/rad_gyms_server.json.pw.toml"
-hash = "4d3c1ff739d0dc3a666087c393e7af9d094e7d95647d0682fea123d63dba9b10"
 metafile = true
 
 [[files]]
@@ -4726,6 +4781,11 @@ hash = "0cb77ac76afbb4304ac0f7ab3abe33b122d9711da1fd4ee7d4f535d1ce805db9"
 metafile = true
 
 [[files]]
+file = "mods/PlayerAnimationLibFabric-1.1.7-mc.1.21.1.jar.pw.toml"
+hash = "6f606e31d226b5f7abffb21b5c7fd4e9518b293d309b992d7c56ebab4d156ad2"
+metafile = true
+
+[[files]]
 file = "mods/Radical-Gyms--Structures---RGS.jar.pw.toml"
 hash = "f0a15257e67b6920b3625d6ae56ad85acde35da0ce6bc968607281baa2af45c1"
 metafile = true
@@ -5038,11 +5098,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-misiones-1.1.0.jar.pw.toml"
 hash = "db24e544669eb7212102ed7cc40372aaba4da55a4ba5c391b19cf73be1952121"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-opciones-1.2.1.jar.pw.toml"
-hash = "14e620fee87df50dd7bac734685a5b09f3b7b17348132b77deaf5bf0ac11fd52"
 metafile = true
 
 [[files]]
@@ -5531,6 +5586,11 @@ hash = "47ed56808271f4b4d59d893c1a73ed62800baf34a2697b38251e72cb1007c8d0"
 metafile = true
 
 [[files]]
+file = "mods/oritech-fabric-1.21.1-1.2.15.jar.pw.toml"
+hash = "45e259984a4403e226b4282a3f390960e94e2c0c43a4741edde057b1710518dc"
+metafile = true
+
+[[files]]
 file = "mods/os-cobblemon-library-fabric-1.7.1.jar.pw.toml"
 hash = "333cf2547c00baf972121532847862ce3b914ce99706ee7b69002760b5a37b4f"
 metafile = true
@@ -5576,6 +5636,11 @@ hash = "99aaf5d27be70ff132638925c2f78d9fbe975e6e8ab11fcbca90637365fd68a1"
 metafile = true
 
 [[files]]
+file = "mods/patapoke-1.0.1.jar.pw.toml"
+hash = "fec88acd30f02778e570456bc43320ac122cb3be0922aa32c44a1eaffb18a7c6"
+metafile = true
+
+[[files]]
 file = "mods/pickaxeminigame-2.1.5.jar.pw.toml"
 hash = "d84f719a0eaeeac61a2a9ce57067ec12778025ff097bfa573237804b410db683"
 metafile = true
@@ -5603,11 +5668,6 @@ metafile = true
 [[files]]
 file = "mods/pokemon-fly-transitions-fabric-2.2.1.jar.pw.toml"
 hash = "8374451ecde14ab5e19bfa9d42d013a2776d651625945b9e51224827b25b76aa"
-metafile = true
-
-[[files]]
-file = "mods/rad-gyms-fabric-0.5.2.jar.pw.toml"
-hash = "dac549e778e21c45183303df22dfe594b89d91ba36f938754ba748d27e04f4f0"
 metafile = true
 
 [[files]]

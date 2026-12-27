@@ -1,0 +1,8 @@
+name = "tec_materiales.json"
+filename = "tec_materiales.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/05a2b1c990d05747-tec_materiales.json"
+hash-format = "sha1"
+hash = "05a2b1c990d05747028d8b65e4d9e5383bc7de92"

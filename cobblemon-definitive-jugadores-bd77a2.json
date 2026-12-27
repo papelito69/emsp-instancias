@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon Definitive - Jugadores",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -645,9 +645,9 @@
     },
     {
       "path": "config/cobbledollars/bank.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/95f36e8eaeec8588-bank.json",
-      "sha1": "95f36e8eaeec8588ba0f414e0b49e2442410b17b",
-      "size": 1613191,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f1c9939863142742-bank.json",
+      "sha1": "f1c9939863142742957681564816576def7c0514",
+      "size": 1612032,
       "source": {
         "type": "url"
       },
@@ -1795,9 +1795,9 @@
     },
     {
       "path": "config/heracles/group_settings.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/ab3a3aa2b129201d-group_settings.json",
-      "sha1": "ab3a3aa2b129201dce5e8270889f4bb9d653a08a",
-      "size": 6210,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c41e3b727b50af25-group_settings.json",
+      "sha1": "c41e3b727b50af25ba0a8acf80f4162f3bf1fdab",
+      "size": 6358,
       "source": {
         "type": "url"
       },
@@ -1805,9 +1805,9 @@
     },
     {
       "path": "config/heracles/groups.txt",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/24b8e256b56119b3-groups.txt",
-      "sha1": "24b8e256b56119b341c5f90aaf65ca8569cfe3ee",
-      "size": 760,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/da91cb568ff83245-groups.txt",
+      "sha1": "da91cb568ff832459ca356092c5fdd58a00ead2b",
+      "size": 781,
       "source": {
         "type": "url"
       },
@@ -2138,16 +2138,6 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/90206ae7cfd17954-combate_naturaleza.json",
       "sha1": "90206ae7cfd179547357725b0d28b046ecf263ca",
       "size": 1335,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "config/heracles/quests/03_combate/combate_radgyms.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/97b988820e690c3a-combate_radgyms.json",
-      "sha1": "97b988820e690c3a401d6a81a7febf9d59c0c38c",
-      "size": 1718,
       "source": {
         "type": "url"
       },
@@ -7214,6 +7204,136 @@
       "side": "both"
     },
     {
+      "path": "config/heracles/quests/43_tecnologia/tec_bomba.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c9c0a86a589b94ef-tec_bomba.json",
+      "sha1": "c9c0a86a589b94efe89c3499c7639ddc0218b788",
+      "size": 1394,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_cosecha.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/bd3f23f57f565dcc-tec_cosecha.json",
+      "sha1": "bd3f23f57f565dcc37299d57bc6692160f65edf9",
+      "size": 1581,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_cultivo.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c0c7bc743a5e059d-tec_cultivo.json",
+      "sha1": "c0c7bc743a5e059d32b0c7272b04a3039094c15e",
+      "size": 1722,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_drones.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e7bf74b12a10a3c9-tec_drones.json",
+      "sha1": "e7bf74b12a10a3c9f85e40ae687abe4606c0ecd4",
+      "size": 1519,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_energia.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/76cd287aa8c54a5e-tec_energia.json",
+      "sha1": "76cd287aa8c54a5ec30fab8325bc0ec4a9cf2e9b",
+      "size": 1309,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_ensamblador.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/90a6201ba1db9c3d-tec_ensamblador.json",
+      "sha1": "90a6201ba1db9c3d14bf991ecb57bbd555378672",
+      "size": 1596,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_fabrica.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/dce5d7deebd8265e-tec_fabrica.json",
+      "sha1": "dce5d7deebd8265e8f03a073f845d73db8a6cca9",
+      "size": 1448,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_fundicion.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/94195e68bbd42175-tec_fundicion.json",
+      "sha1": "94195e68bbd42175c8abbb353b855dc27c938300",
+      "size": 1142,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_materiales.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/05a2b1c990d05747-tec_materiales.json",
+      "sha1": "05a2b1c990d05747028d8b65e4d9e5383bc7de92",
+      "size": 1474,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_mejoras.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/3fa8959cab07a764-tec_mejoras.json",
+      "sha1": "3fa8959cab07a764dddae02c5934a83d26c35d61",
+      "size": 1457,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_piezas.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/6ed79eeb6f0fb611-tec_piezas.json",
+      "sha1": "6ed79eeb6f0fb6115e813fb740b1dcded0cd52d0",
+      "size": 1673,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_pulverizador.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8a33b3cb8003c0a0-tec_pulverizador.json",
+      "sha1": "8a33b3cb8003c0a0f22c1cef2805af53fbf2e663",
+      "size": 1479,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/heracles/quests/43_tecnologia/tec_solar.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c4e3186100951514-tec_solar.json",
+      "sha1": "c4e3186100951514191d48a7a7963b81c6ecd7a0",
+      "size": 1140,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/heracles/tutorial.html",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/bbd41ca50f4c767d-tutorial.html",
       "sha1": "bbd41ca50f4c767dee4eec298ad3b8dac5b1dd32",
@@ -7778,16 +7898,6 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/653324833796d50a-pokemon_fly_transitions-server.json",
       "sha1": "653324833796d50a32f5c46c5597b42aa336494c",
       "size": 998,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "config/rad_gyms_server.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/070596f040745723-rad_gyms_server.json",
-      "sha1": "070596f04074572355a93127ea317cb7f570a15b",
-      "size": 411,
       "source": {
         "type": "url"
       },
@@ -9632,6 +9742,19 @@
       "side": "both"
     },
     {
+      "path": "mods/PlayerAnimationLibFabric-1.1.7+mc.1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/J4pRCc2n/PlayerAnimationLibFabric-1.1.7%2Bmc.1.21.1.jar",
+      "sha512": "e41e6ceba91165f2efa80908ab659e7f5db3d21b34296bc165bc9f7ce8de3f60fa73b3a8f8345cd5d959b34c3120ede47c6ef011be9d05568ac7760b1a5c0b9d",
+      "sha1": "144aa22e37ce4a405b4dba5b7dd2fa865a50cab2",
+      "size": 1155709,
+      "source": {
+        "type": "modrinth",
+        "project_id": "ha1mEyJS",
+        "version_id": "J4pRCc2n"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/Radical Gyms  Structures - RGS.jar",
       "url": "https://cdn.modrinth.com/data/3sLJoaQH/versions/m0wKdhx4/Radical%20Gyms%20%20Structures%20-%20RGS.jar",
       "sha512": "088645c08a85c92c046e7dceee9ff0ca2f8beecc4f5d5bcb5214b66c0cfd10eb614b0b6c883a6b4f4ef2beb90c086343a736464b7e33a0054802091536986f0d",
@@ -10404,16 +10527,6 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/a12d9dd3312b2688-cobblemon-definitive-misiones-1.1.0.jar",
       "sha1": "a12d9dd3312b2688a8b141138cabff094d9598cd",
       "size": 128673,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/cobblemon-definitive-opciones-1.2.1.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/bda872197c527d1d-cobblemon-definitive-opciones-1.2.1.jar",
-      "sha1": "bda872197c527d1d614c0c8960f28aaed4716806",
-      "size": 1442485,
       "source": {
         "type": "url"
       },
@@ -11654,6 +11767,19 @@
       "side": "both"
     },
     {
+      "path": "mods/oritech-fabric-1.21.1-1.2.15.jar",
+      "url": "https://cdn.modrinth.com/data/4sYI62kA/versions/beSZ578B/oritech-fabric-1.21.1-1.2.15.jar",
+      "sha512": "0c85a85761aab4137d33d7157a33cc2e2c75853c5b4952e1369f8c53820b11b0c89e368d570b9641ed0fec06b6380459e73904a093bbde6a2d39eed0fbdc3add",
+      "sha1": "a1158807c3dded58e668ce8cbd9ceb82f015de72",
+      "size": 10947663,
+      "source": {
+        "type": "modrinth",
+        "project_id": "4sYI62kA",
+        "version_id": "beSZ578B"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/os-cobblemon-library-fabric-1.7.1.jar",
       "url": "https://cdn.modrinth.com/data/8hdkMUPs/versions/sXVuSpGi/os-cobblemon-library-fabric-1.7.1.jar",
       "sha512": "24993698fc85e11ecfcbcad7b94015490fe50ae6e3ede117f2cf00a984dcc906ec835c1871aa81ecda0acd217fda41cbe600a3650c575ae856e138f57d58b45c",
@@ -11771,6 +11897,19 @@
       "side": "both"
     },
     {
+      "path": "mods/patapoke-1.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/kppEhbWI/versions/rJIYdOO5/patapoke.jar",
+      "sha512": "c15175ba3e7668a6580c20684a5fa7f7ae5ae5001970db8ddb394dd841c718836abab4246f2b9666e14a6a119427acbed381b8dbe0a8633b8f18e15b62ef6779",
+      "sha1": "b1dd6b8f35f4b4e4170261c077f91956c159c056",
+      "size": 21587,
+      "source": {
+        "type": "modrinth",
+        "project_id": "kppEhbWI",
+        "version_id": "rJIYdOO5"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/pickaxeminigame-2.1.5.jar",
       "url": "https://cdn.modrinth.com/data/dKugrhWI/versions/SJ0uYG3N/pickaxeminigame-2.1.5.jar",
       "sha512": "5a523aee416ee320b6f05434b737cfbb34d17b9a564e44ab136f53797c633afecc64273ba9521112f2158e6c0b2c0543c1a53ea5471a12d3c4ddd7b03c283ee5",
@@ -11845,19 +11984,6 @@
         "type": "modrinth",
         "project_id": "wAMnR5GO",
         "version_id": "1hv2CTAi"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/rad-gyms-fabric-0.5.2.jar",
-      "url": "https://cdn.modrinth.com/data/eF8kqlHd/versions/phkPsqy1/rad-gyms-fabric-0.5.2.jar",
-      "sha512": "b11c799397d740c2fce885a5a301da2fe03b788a82e72cff79b4529431b2e9e672d2c67e230f22054b86101324b8a276e86fd641754cce7eedf9c18bd2a4677f",
-      "sha1": "9bad8a8831e33b3130583e5cc234a5661e8d4dee",
-      "size": 1709782,
-      "source": {
-        "type": "modrinth",
-        "project_id": "eF8kqlHd",
-        "version_id": "phkPsqy1"
       },
       "side": "both"
     },

@@ -1,0 +1,8 @@
+name = "tec_mejoras.json"
+filename = "tec_mejoras.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/3fa8959cab07a764-tec_mejoras.json"
+hash-format = "sha1"
+hash = "3fa8959cab07a764dddae02c5934a83d26c35d61"
