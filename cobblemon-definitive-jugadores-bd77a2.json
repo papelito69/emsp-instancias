@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon Definitive - Jugadores",
-  "version": "1.0.35",
+  "version": "1.0.36",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -914,6 +914,26 @@
       "side": "both"
     },
     {
+      "path": "config/cobblemon_hug-client.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d6d6ffa48a697f9d-cobblemon_hug-client.json",
+      "sha1": "d6d6ffa48a697f9d5dbb40b514c9e0541755a13f",
+      "size": 217,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/cobblemon_hug.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/126cdc8ebf5de372-cobblemon_hug.json",
+      "sha1": "126cdc8ebf5de37264db1b779aaed6132947149a",
+      "size": 26141,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/cobblemon_incubator.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/fcb2a1e49cd384c2-cobblemon_incubator.json",
       "sha1": "fcb2a1e49cd384c266355af2a683c11883929c43",
@@ -1665,8 +1685,8 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/7b400e78ec029688-indigo-renderer.properties",
-      "sha1": "7b400e78ec02968813706f4fe990f575c6e02f41",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c1635e2f17bd391b-indigo-renderer.properties",
+      "sha1": "c1635e2f17bd391b141e0511005ffbea63451798",
       "size": 290,
       "source": {
         "type": "url"
@@ -7505,8 +7525,8 @@
     },
     {
       "path": "config/iris.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f3584e2e4d4f97c2-iris.properties",
-      "sha1": "f3584e2e4d4f97c2ecb7c46887b3a09e44bfd168",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/9cb55eb262bd7c60-iris.properties",
+      "sha1": "9cb55eb262bd7c6010b6a9c3916e08e941946491",
       "size": 298,
       "source": {
         "type": "url"
@@ -7545,9 +7565,9 @@
     },
     {
       "path": "config/jade/plugins.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/130b6fede463feef-plugins.json",
-      "sha1": "130b6fede463feefba165d31c2bd906f3047f121",
-      "size": 2496,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8f43160b78382df0-plugins.json",
+      "sha1": "8f43160b78382df0dce027f9bde9168408ebc4ef",
+      "size": 2552,
       "source": {
         "type": "url"
       },
@@ -7555,9 +7575,9 @@
     },
     {
       "path": "config/jade/sort-order.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/ccf2445290d13193-sort-order.json",
-      "sha1": "ccf2445290d13193768201ab1b1bd2f7abde3d2d",
-      "size": 2502,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8e5cd50f840669f1-sort-order.json",
+      "sha1": "8e5cd50f840669f16b0138f612b4354c492cb9ed",
+      "size": 2545,
       "source": {
         "type": "url"
       },
@@ -7764,9 +7784,39 @@
       "side": "both"
     },
     {
+      "path": "config/oritech-client.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e39cbae3e3db7222-oritech-client.toml",
+      "sha1": "e39cbae3e3db7222f4c385eeaa33aa1c84c96042",
+      "size": 461,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/oritech-common.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/031c7d587e8c391b-oritech-common.toml",
+      "sha1": "031c7d587e8c391bbc1af47c4aad16a019e6cb9f",
+      "size": 15654,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/oritech-startup.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d5b34d71fc13fa91-oritech-startup.toml",
+      "sha1": "d5b34d71fc13fa91a2f6ed74a1f0a69f95f52a3b",
+      "size": 4267,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/packetfixer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/ad690562f9a2a8e6-packetfixer.properties",
-      "sha1": "ad690562f9a2a8e691bd16fe32053e9019f69e2b",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f3573a3e2052fd58-packetfixer.properties",
+      "sha1": "f3573a3e2052fd589725c0416d35dbb77c55ba3d",
       "size": 488,
       "source": {
         "type": "url"
@@ -7838,6 +7888,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/6dda4885d15914bc-pastureloot.toml",
       "sha1": "6dda4885d15914bcd68313b3995ad5f5eb94f0d1",
       "size": 1317,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/patapoke.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e3dbb73b70d6f6ec-patapoke.json",
+      "sha1": "e3dbb73b70d6f6ec32b6679364c4cd3953c2d715",
+      "size": 86,
       "source": {
         "type": "url"
       },

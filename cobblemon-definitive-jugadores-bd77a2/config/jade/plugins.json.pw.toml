@@ -3,6 +3,6 @@ filename = "plugins.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/130b6fede463feef-plugins.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8f43160b78382df0-plugins.json"
 hash-format = "sha1"
-hash = "130b6fede463feefba165d31c2bd906f3047f121"
+hash = "8f43160b78382df0dce027f9bde9168408ebc4ef"

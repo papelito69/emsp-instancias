@@ -1,0 +1,8 @@
+name = "oritech-client.toml"
+filename = "oritech-client.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e39cbae3e3db7222-oritech-client.toml"
+hash-format = "sha1"
+hash = "e39cbae3e3db7222f4c385eeaa33aa1c84c96042"

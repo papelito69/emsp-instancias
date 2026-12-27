@@ -451,6 +451,16 @@ hash = "d74d2da61f5e96975238d0d0d3ddde05063faed71e98f415d0a8db362a9fe90d"
 metafile = true
 
 [[files]]
+file = "config/cobblemon_hug-client.json.pw.toml"
+hash = "1709ef18d15caf577f7309e207b8d223b0004e708aa6309dfb36c83287f3fdac"
+metafile = true
+
+[[files]]
+file = "config/cobblemon_hug.json.pw.toml"
+hash = "2fa8d24485114927e6258361ce4cd7f0eceac10a7eede9815da4268ae2cf449a"
+metafile = true
+
+[[files]]
 file = "config/cobblemon_incubator.json.pw.toml"
 hash = "0502e1a0c244f15d262b7b74c9346a27d4ef15aedbd4c265da04500ef5da8890"
 metafile = true
@@ -827,7 +837,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "c28c5bfa1866760d3c83b6574e29a4728e23fd3a3d87e303d849e896127b743e"
+hash = "7c0f424b1b2fdd188a047d5eb0ab6c4ce94d842018264bfb3d40fc79266303cb"
 metafile = true
 
 [[files]]
@@ -3747,7 +3757,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "2dd00385c30e2ad47da0386bf34c4602dd30b9f6f8fcf907fa60fba9f80cdfdd"
+hash = "67d9fa9fb2e97b2e166e0d7bd3a86253cf92b1aeb81c78b7060c8705284ebecc"
 metafile = true
 
 [[files]]
@@ -3767,12 +3777,12 @@ metafile = true
 
 [[files]]
 file = "config/jade/plugins.json.pw.toml"
-hash = "f9226c5fa8f1a10cc97d185ef37fe4debf34ea70098f6514f5979cc4e6e762d7"
+hash = "b80d45c23dc64f3561cd0ba0f5c261fa75f672c1e07e90398d773c4778f27b36"
 metafile = true
 
 [[files]]
 file = "config/jade/sort-order.json.pw.toml"
-hash = "af9e39a944a4275ece926861af540b2b2ac5f9d160b452b6abd37ab41424fe35"
+hash = "9ffa94797363dcf8df66b644a07edcaab009c2ed277310eb0d63e3ad28b50fc5"
 metafile = true
 
 [[files]]
@@ -3876,8 +3886,23 @@ hash = "76f85022ddc7eb5cba5464b8abead148400d1a9e78d33414ea8917f8f3aef94d"
 metafile = true
 
 [[files]]
+file = "config/oritech-client.toml.pw.toml"
+hash = "c2d032cdb50510680899b1619253972c8fa6b86f480a75e5a5c946640666ca68"
+metafile = true
+
+[[files]]
+file = "config/oritech-common.toml.pw.toml"
+hash = "6c5a1418e0e29f1a9020ac76dee9ff32f35c85a7b596093043b2b08057171ad7"
+metafile = true
+
+[[files]]
+file = "config/oritech-startup.toml.pw.toml"
+hash = "ec166420c6617233dd2eaf5cf284813c0e31d9f8070dd5254730abf395a1f9a7"
+metafile = true
+
+[[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "a0d37e6fafbd7d7353f403518978999d202ac2d492f7a09d7eecd7377520752b"
+hash = "a8737d0c9da2296e29c887eef7d1f906736714ef66a32141c5b678d448eb0819"
 metafile = true
 
 [[files]]
@@ -3913,6 +3938,11 @@ metafile = true
 [[files]]
 file = "config/pastureloot.toml.pw.toml"
 hash = "ff2bf319973da5015d6e5d6894a7ca334241fdcac838c147c68a22aa6fbdecb1"
+metafile = true
+
+[[files]]
+file = "config/patapoke.json.pw.toml"
+hash = "fba6e8d83b1bc420ad51d12314a2bff15c4419b3b694c247c89949cb53572225"
 metafile = true
 
 [[files]]

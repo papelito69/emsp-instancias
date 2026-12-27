@@ -1,0 +1,8 @@
+name = "patapoke.json"
+filename = "patapoke.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e3dbb73b70d6f6ec-patapoke.json"
+hash-format = "sha1"
+hash = "e3dbb73b70d6f6ec32b6679364c4cd3953c2d715"
