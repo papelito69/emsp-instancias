@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon Definitive - Jugadores",
-  "version": "1.0.26",
+  "version": "1.0.27",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -7895,8 +7895,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f1e8978e96215527-pinyin.properties",
-      "sha1": "f1e8978e962155270ee854da0dd4985d8d3eef23",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/83b8eda8d6eae78e-pinyin.properties",
+      "sha1": "83b8eda8d6eae78e6f0c7e7676283f1eb5ab2896",
       "size": 48,
       "source": {
         "type": "url"
@@ -7905,8 +7905,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/435f5324160751b7-pinyin_double.properties",
-      "sha1": "435f5324160751b7927e2186158e05f9e21186bc",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/87b0eb82c1f7da9f-pinyin_double.properties",
+      "sha1": "87b0eb82c1f7da9fcde9f7213a86603e77c3e1ba",
       "size": 73,
       "source": {
         "type": "url"
