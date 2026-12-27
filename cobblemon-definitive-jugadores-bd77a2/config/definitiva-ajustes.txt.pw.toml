@@ -1,0 +1,8 @@
+name = "definitiva-ajustes.txt"
+filename = "definitiva-ajustes.txt"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/a814ef7ece7e2801-definitiva-ajustes.txt"
+hash-format = "sha1"
+hash = "a814ef7ece7e2801af909b0496ec84b74692f2c1"
