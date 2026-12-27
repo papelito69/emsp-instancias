@@ -1,0 +1,8 @@
+name = "cobblemon-hug-fabric-1.0.0+1.8.4.jar"
+filename = "cobblemon-hug-fabric-1.0.0+1.8.4.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/dcad24009fde8463-cobblemon-hug-fabric-1.0.0_1.8.4.jar"
+hash-format = "sha1"
+hash = "dcad24009fde84631978305c1c9bb39f92246856"

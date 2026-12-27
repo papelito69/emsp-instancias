@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon Definitive - Jugadores",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -10533,6 +10533,16 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-opciones-1.2.2.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/950ff8d01ff9e8ef-cobblemon-definitive-opciones-1.2.2.jar",
+      "sha1": "950ff8d01ff9e8ef3cb5d7a7ac6e18653661c385",
+      "size": 1452055,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-progreso-1.0.0.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d37e78b4a9f72e7c-cobblemon-definitive-progreso-1.0.0.jar",
       "sha1": "d37e78b4a9f72e7c23b3cc503dff6fc4d9b96a3a",
@@ -10557,6 +10567,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/73933b7d40b4ee5d-cobblemon-definitive-skins-1.0.0.jar",
       "sha1": "73933b7d40b4ee5d94a648be47e4c0e7f830d0d9",
       "size": 62102,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-tecnologia-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/9c330543f82a9826-cobblemon-definitive-tecnologia-1.0.0.jar",
+      "sha1": "9c330543f82a982641cd9a7c7f541551e5e974b5",
+      "size": 141987,
       "source": {
         "type": "url"
       },
@@ -10610,6 +10630,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/754e462cbd3c3aba-cobblemon-farmers-delight-compat-1.1.0_cobblemon1.8.4.jar",
       "sha1": "754e462cbd3c3aba5307a84f9d0df86136924224",
       "size": 185350,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-hug-fabric-1.0.0+1.8.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/dcad24009fde8463-cobblemon-hug-fabric-1.0.0_1.8.4.jar",
+      "sha1": "dcad24009fde84631978305c1c9bb39f92246856",
+      "size": 243591,
       "source": {
         "type": "url"
       },

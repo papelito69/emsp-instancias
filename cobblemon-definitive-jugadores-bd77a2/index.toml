@@ -5101,6 +5101,11 @@ hash = "db24e544669eb7212102ed7cc40372aaba4da55a4ba5c391b19cf73be1952121"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-opciones-1.2.2.jar.pw.toml"
+hash = "85086fc48dca2054f606d211eef89b76d3c102926edae52be58e26c4e7deb9ac"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-progreso-1.0.0.jar.pw.toml"
 hash = "48161dac4cbd4e51858181da1920e9da15fdcce4eac6b8e7284db40dba08ed3a"
 metafile = true
@@ -5113,6 +5118,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-skins-1.0.0.jar.pw.toml"
 hash = "764a7f391ee8fbdb2bcca0dcf6d8f37c5f95c45f508aa4905a625601c4b966a7"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-tecnologia-1.0.0.jar.pw.toml"
+hash = "c6a0b25bbaf177add573ebef784d21041a88135d4e8e427b7af318e3ce06b663"
 metafile = true
 
 [[files]]
@@ -5138,6 +5148,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-farmers-delight-compat-1.1.0-cobblemon1.8.4.jar.pw.toml"
 hash = "fdd1030701029a5ee8a9e97b3a677ac8b6870874952d8f2baa357a7133019cb6"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-hug-fabric-1.0.0-1.8.4.jar.pw.toml"
+hash = "9d249346f7ce527ff97662f7adb43c9741a4daedbc623c360b3ffb158771f611"
 metafile = true
 
 [[files]]

@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-tecnologia-1.0.0.jar"
+filename = "cobblemon-definitive-tecnologia-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/9c330543f82a9826-cobblemon-definitive-tecnologia-1.0.0.jar"
+hash-format = "sha1"
+hash = "9c330543f82a982641cd9a7c7f541551e5e974b5"
