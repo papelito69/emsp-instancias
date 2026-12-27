@@ -3,6 +3,6 @@ filename = "iris.properties"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/25db0f480db72712-iris.properties"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/bee81172e762c69c-iris.properties"
 hash-format = "sha1"
-hash = "25db0f480db72712654c85fa75ecfee278e458e5"
+hash = "bee81172e762c69cd21f9fe247102efebf601cc8"
