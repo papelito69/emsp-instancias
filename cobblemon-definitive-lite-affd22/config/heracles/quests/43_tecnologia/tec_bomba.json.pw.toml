@@ -1,0 +1,8 @@
+name = "tec_bomba.json"
+filename = "tec_bomba.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c9c0a86a589b94ef-tec_bomba.json"
+hash-format = "sha1"
+hash = "c9c0a86a589b94efe89c3499c7639ddc0218b788"

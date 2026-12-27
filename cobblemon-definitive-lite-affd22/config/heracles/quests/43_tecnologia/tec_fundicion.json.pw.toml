@@ -1,0 +1,8 @@
+name = "tec_fundicion.json"
+filename = "tec_fundicion.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/94195e68bbd42175-tec_fundicion.json"
+hash-format = "sha1"
+hash = "94195e68bbd42175c8abbb353b855dc27c938300"

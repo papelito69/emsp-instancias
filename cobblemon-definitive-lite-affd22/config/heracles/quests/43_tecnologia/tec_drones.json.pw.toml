@@ -1,0 +1,8 @@
+name = "tec_drones.json"
+filename = "tec_drones.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e7bf74b12a10a3c9-tec_drones.json"
+hash-format = "sha1"
+hash = "e7bf74b12a10a3c9f85e40ae687abe4606c0ecd4"

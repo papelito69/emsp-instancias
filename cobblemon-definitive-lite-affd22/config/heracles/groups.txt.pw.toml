@@ -3,6 +3,6 @@ filename = "groups.txt"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/24b8e256b56119b3-groups.txt"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/da91cb568ff83245-groups.txt"
 hash-format = "sha1"
-hash = "24b8e256b56119b341c5f90aaf65ca8569cfe3ee"
+hash = "da91cb568ff832459ca356092c5fdd58a00ead2b"

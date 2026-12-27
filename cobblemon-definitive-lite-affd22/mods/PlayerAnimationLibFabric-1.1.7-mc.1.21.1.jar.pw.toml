@@ -1,0 +1,12 @@
+name = "PlayerAnimationLibFabric-1.1.7+mc.1.21.1.jar"
+filename = "PlayerAnimationLibFabric-1.1.7+mc.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ha1mEyJS/versions/J4pRCc2n/PlayerAnimationLibFabric-1.1.7%2Bmc.1.21.1.jar"
+hash-format = "sha1"
+hash = "144aa22e37ce4a405b4dba5b7dd2fa865a50cab2"
+
+[update.modrinth]
+mod-id = "ha1mEyJS"
+version = "J4pRCc2n"
