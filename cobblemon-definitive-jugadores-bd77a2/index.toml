@@ -827,7 +827,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "2d00cc5b99347b6fb08bfbf3b0e65f42e510656d69de249364f2a9ede41d059e"
+hash = "c28c5bfa1866760d3c83b6574e29a4728e23fd3a3d87e303d849e896127b743e"
 metafile = true
 
 [[files]]
@@ -3687,7 +3687,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "a21316b18baf578ce6b59f13d2cbf6f867339d8cfc6ab5cff6f672e78503bc25"
+hash = "2dd00385c30e2ad47da0386bf34c4602dd30b9f6f8fcf907fa60fba9f80cdfdd"
 metafile = true
 
 [[files]]
@@ -3817,7 +3817,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "819f18ea1f191c54f27ec5412b572a24723ae8f0cddec07f3f4ebdcca1514d8a"
+hash = "a0d37e6fafbd7d7353f403518978999d202ac2d492f7a09d7eecd7377520752b"
 metafile = true
 
 [[files]]
@@ -3942,12 +3942,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "6692eaf7416a97ba6f1938e059b37905e90a773ac13179a2fd67e0e6186910b8"
+hash = "3e0c5f9dfcea7c4114452f04749589f627b3e82521a7ce01e39d534d59fe2955"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "7053ab52f04827521c3b977905b4abec3dbd9bdc34b6827c6009d156fa246d7c"
+hash = "8f16f29e60410c4337b99719d359da859a4be65325e000c15a964e41ce6dc91f"
 metafile = true
 
 [[files]]
