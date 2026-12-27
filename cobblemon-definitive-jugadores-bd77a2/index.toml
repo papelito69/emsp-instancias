@@ -4027,12 +4027,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "3e0c5f9dfcea7c4114452f04749589f627b3e82521a7ce01e39d534d59fe2955"
+hash = "bad4d9a4575e2591e4bc8a3e5338868772571b68dace15766142ca0c98f2d6f7"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "8f16f29e60410c4337b99719d359da859a4be65325e000c15a964e41ce6dc91f"
+hash = "3f83d56dcec8501e07af42eef8994e06346c0d18ec7802d49a41607270faf0b1"
 metafile = true
 
 [[files]]
