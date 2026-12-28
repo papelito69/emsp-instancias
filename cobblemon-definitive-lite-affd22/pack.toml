@@ -1,12 +1,12 @@
 name = "Cobblemon Definitive - Lite"
 author = "papelito69"
-version = "1.0.19"
+version = "1.0.20"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0f76bc248f65b19b92869fb1d331b1c48785d921364637befd4e64eefc396bb4"
+hash = "3c839d9a36574b25519c201027a21cfda4eb999c432d46feef9ff894c01e1a3f"
 
 [versions]
 minecraft = "1.21.1"
