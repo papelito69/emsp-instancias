@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon Definitive - Lite",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -10114,16 +10114,6 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a12d9dd3312b2688-cobblemon-definitive-misiones-1.1.0.jar",
       "sha1": "a12d9dd3312b2688a8b141138cabff094d9598cd",
       "size": 128673,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/cobblemon-definitive-opciones-1.2.2.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/bb8e6604f21f1ad5-cobblemon-definitive-opciones-1.2.2.jar",
-      "sha1": "bb8e6604f21f1ad511597a4bf09c3a5966439400",
-      "size": 1438698,
       "source": {
         "type": "url"
       },
