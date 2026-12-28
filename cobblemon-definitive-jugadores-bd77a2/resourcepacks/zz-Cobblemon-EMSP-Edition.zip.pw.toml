@@ -1,0 +1,8 @@
+name = "zz Cobblemon EMSP Edition.zip"
+filename = "zz Cobblemon EMSP Edition.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/3ef4acba2c092edd-zz_Cobblemon_EMSP_Edition.zip"
+hash-format = "sha1"
+hash = "3ef4acba2c092edddadc48bc080eb322d4098a66"

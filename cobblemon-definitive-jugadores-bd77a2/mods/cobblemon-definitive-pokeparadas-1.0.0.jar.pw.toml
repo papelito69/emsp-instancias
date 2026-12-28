@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-pokeparadas-1.0.0.jar"
+filename = "cobblemon-definitive-pokeparadas-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/ee98de3e91a9ee9e-cobblemon-definitive-pokeparadas-1.0.0.jar"
+hash-format = "sha1"
+hash = "ee98de3e91a9ee9edc6fb8a8dbfebf6b0d787657"

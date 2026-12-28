@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-granja-1.0.0.jar"
+filename = "cobblemon-definitive-granja-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e4abc1401b950e95-cobblemon-definitive-granja-1.0.0.jar"
+hash-format = "sha1"
+hash = "e4abc1401b950e95161c6c0ffe0cd549d90b0ca0"
