@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon EMSP Edition - Lite",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -11181,6 +11181,16 @@
         "type": "modrinth",
         "project_id": "BxQzS0ON",
         "version_id": "qfIDokhb"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/journey-mounts-1.7.2+cobblemon1.8.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/b233ecadf3d21a71-journey-mounts-1.7.2_cobblemon1.8.4.jar",
+      "sha1": "b233ecadf3d21a7104799194528943be1ec26dd4",
+      "size": 119750,
+      "source": {
+        "type": "url"
       },
       "side": "both"
     },
