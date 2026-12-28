@@ -3,6 +3,6 @@ filename = "pinyin.properties"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/64f811227eac58d1-pinyin.properties"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/a616c6064fe0795c-pinyin.properties"
 hash-format = "sha1"
-hash = "64f811227eac58d1a87dbd816632db1f7cf2cf46"
+hash = "a616c6064fe0795c11c026a794fb3bb50a692c81"
