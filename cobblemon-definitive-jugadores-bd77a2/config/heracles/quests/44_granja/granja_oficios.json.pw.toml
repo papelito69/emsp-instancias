@@ -1,0 +1,8 @@
+name = "granja_oficios.json"
+filename = "granja_oficios.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/cb355f6df515bc15-granja_oficios.json"
+hash-format = "sha1"
+hash = "cb355f6df515bc157467c19feac6db8d0fa2f7fa"

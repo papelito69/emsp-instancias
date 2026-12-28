@@ -3,6 +3,6 @@ filename = "advancementplaques.toml"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c34da18bdf45fe0e-advancementplaques.toml"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/fe2729c4801e1958-advancementplaques.toml"
 hash-format = "sha1"
-hash = "c34da18bdf45fe0e19089247f5be90f6b6415de4"
+hash = "fe2729c4801e19580244b0031663911ed31fc9c2"

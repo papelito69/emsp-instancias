@@ -1,0 +1,8 @@
+name = "granja_bienvenida.json"
+filename = "granja_bienvenida.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/9bd5a55547aec7aa-granja_bienvenida.json"
+hash-format = "sha1"
+hash = "9bd5a55547aec7aaa6f19495013e863252fd3e13"

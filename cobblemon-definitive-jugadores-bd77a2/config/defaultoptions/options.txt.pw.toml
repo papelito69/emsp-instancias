@@ -3,6 +3,6 @@ filename = "options.txt"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/a2f7b12d32679356-options.txt"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/31dcaef88001966b-options.txt"
 hash-format = "sha1"
-hash = "a2f7b12d32679356b699efd2069f092e668c1c03"
+hash = "31dcaef88001966b0074fe27cbd9a356d1c62c02"

@@ -1,0 +1,12 @@
+name = "ItemBorders-1.21-fabric-1.2.5.jar"
+filename = "ItemBorders-1.21-fabric-1.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/b1fMg6sH/versions/yZWXg0WM/ItemBorders-1.21-fabric-1.2.5.jar"
+hash-format = "sha1"
+hash = "be585baafcfe1f6b972b8a819f66177d3b1b985b"
+
+[update.modrinth]
+mod-id = "b1fMg6sH"
+version = "yZWXg0WM"

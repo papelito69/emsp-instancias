@@ -1,0 +1,12 @@
+name = "PickUpNotifier-v21.1.1-1.21.1-Fabric.jar"
+filename = "PickUpNotifier-v21.1.1-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZX66K16c/versions/4syRr8dj/PickUpNotifier-v21.1.1-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "674cfd523ebf5bb04fcdb58ab542169474d4c48b"
+
+[update.modrinth]
+mod-id = "ZX66K16c"
+version = "4syRr8dj"

@@ -1,0 +1,8 @@
+name = "granja_horno.json"
+filename = "granja_horno.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/81fd71c757558b98-granja_horno.json"
+hash-format = "sha1"
+hash = "81fd71c757558b988ba09a5bf1768fda9decf8d6"
