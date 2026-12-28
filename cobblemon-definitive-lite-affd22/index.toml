@@ -4971,6 +4971,11 @@ hash = "969e7a96a053e552b25c0af2d5d2c5c0657dcc59f01ff9fa2122a5db206888e2"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-casino-1.0.1.jar.pw.toml"
+hash = "841d87ce0ce80f54044e3514afcc9791bbea743202139ec2d1f99851fd56b22e"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-espanol-1.0.4.jar.pw.toml"
 hash = "c347e9ca794884efedd2337b8d6fb6321816b7cc920d1fcf61aa9c530f2feff2"
 metafile = true
@@ -5018,6 +5023,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-opciones-1.2.4.jar.pw.toml"
 hash = "743b20e65a2657bc7e6b9679d5f5059c59af6b10a92eee520249289626f3ff90"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-opciones-1.2.5.jar.pw.toml"
+hash = "d715a240bd8dd5c2a38c323f9d93ea12d1a57e3b460b127efc17722f3edc173e"
 metafile = true
 
 [[files]]
@@ -5353,6 +5363,11 @@ metafile = true
 [[files]]
 file = "mods/journey-mounts-1.7.2-cobblemon1.8.4.jar.pw.toml"
 hash = "d8516caff010a6fe9de09475bd92373962a17c4d3bb1d30c660ebf1c34c471f4"
+metafile = true
+
+[[files]]
+file = "mods/journey-mounts-1.7.3-cobblemon1.8.4.jar.pw.toml"
+hash = "76bbffa5d219480a13f5e78ffcb0737b70c45c73771e0ec7da3c50b57f311b78"
 metafile = true
 
 [[files]]
