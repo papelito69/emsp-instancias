@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon Definitive - Jugadores",
-  "version": "1.0.44",
+  "version": "1.0.45",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -85,9 +85,9 @@
     },
     {
       "path": "config/ReactiveMusic.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d96f45fa9bfda040-ReactiveMusic.json5",
-      "sha1": "d96f45fa9bfda040230dd98c9328d2d76849adc5",
-      "size": 472,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/5be453a053141bda-ReactiveMusic.json5",
+      "sha1": "5be453a053141bda557c8703765a536340157cd5",
+      "size": 460,
       "source": {
         "type": "url"
       },
@@ -1685,8 +1685,8 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c1635e2f17bd391b-indigo-renderer.properties",
-      "sha1": "c1635e2f17bd391b141e0511005ffbea63451798",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/1219a88e4217203c-indigo-renderer.properties",
+      "sha1": "1219a88e4217203cb2c828525f5e64606d4968b7",
       "size": 290,
       "source": {
         "type": "url"
@@ -7525,8 +7525,8 @@
     },
     {
       "path": "config/iris.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/9cb55eb262bd7c60-iris.properties",
-      "sha1": "9cb55eb262bd7c6010b6a9c3916e08e941946491",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/5e79a09c6a06ddd8-iris.properties",
+      "sha1": "5e79a09c6a06ddd8efe31a9f710f6f427c38f7af",
       "size": 298,
       "source": {
         "type": "url"
@@ -7815,8 +7815,8 @@
     },
     {
       "path": "config/packetfixer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f3573a3e2052fd58-packetfixer.properties",
-      "sha1": "f3573a3e2052fd589725c0416d35dbb77c55ba3d",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/bcff1e052a357ed5-packetfixer.properties",
+      "sha1": "bcff1e052a357ed5812e9d40b2c953f6319d8c9e",
       "size": 488,
       "source": {
         "type": "url"
@@ -8065,8 +8065,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/6feabfd407d3399a-pinyin.properties",
-      "sha1": "6feabfd407d3399a0ec993c6d85ac7021a33207b",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/30c9d8cdc0f2f876-pinyin.properties",
+      "sha1": "30c9d8cdc0f2f876641ce49adfa3e88d821f8fe2",
       "size": 48,
       "source": {
         "type": "url"
@@ -8075,8 +8075,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/053bd742f1840b2b-pinyin_double.properties",
-      "sha1": "053bd742f1840b2b10fccf027f7e02a10016db53",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e2cb6b4e43a6597f-pinyin_double.properties",
+      "sha1": "e2cb6b4e43a6597fdefea6f21fe24a9f93e10212",
       "size": 73,
       "source": {
         "type": "url"

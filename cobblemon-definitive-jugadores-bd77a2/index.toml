@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "4bf3c88a1bbe037bbeeb66df0fa430debdd01d1d405a652e9fffa8d373510e96"
+hash = "89dc54b80b3b0e109147316b8e8ace6602f8a7cf08c6ba83b5bc339ca8f03b92"
 metafile = true
 
 [[files]]
@@ -837,7 +837,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "7c0f424b1b2fdd188a047d5eb0ab6c4ce94d842018264bfb3d40fc79266303cb"
+hash = "378056666e0ed77dd1c3bc83c57a2edbdbdf6f813eb9885d0600620021ec0759"
 metafile = true
 
 [[files]]
@@ -3757,7 +3757,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "67d9fa9fb2e97b2e166e0d7bd3a86253cf92b1aeb81c78b7060c8705284ebecc"
+hash = "40cb1a9efa9cdc23e3fd1d5f859ab0d515d12c037cc63286da6fe6077d11ec2f"
 metafile = true
 
 [[files]]
@@ -3902,7 +3902,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "a8737d0c9da2296e29c887eef7d1f906736714ef66a32141c5b678d448eb0819"
+hash = "68a6f1cad6458605fffdde00248c38271d795ac29ecaac26d51c79d988ba19d3"
 metafile = true
 
 [[files]]
@@ -4027,12 +4027,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "bad4d9a4575e2591e4bc8a3e5338868772571b68dace15766142ca0c98f2d6f7"
+hash = "df92b9093e6649a269d9dc18f66d6251dd12a05db03319e2eeedc5fc2b62587c"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "3f83d56dcec8501e07af42eef8994e06346c0d18ec7802d49a41607270faf0b1"
+hash = "3265aff959330cfb49047bfa9c0f5abeddeb5c6530b83542bf5976be2c1e09c9"
 metafile = true
 
 [[files]]
