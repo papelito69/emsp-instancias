@@ -3,6 +3,6 @@ filename = "bank.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f8a2cc2825d8a56d-bank.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/860100d9c7227c35-bank.json"
 hash-format = "sha1"
-hash = "f8a2cc2825d8a56db2538db78f02a16bba7a0b77"
+hash = "860100d9c7227c35f6e87de0d535e7265890291c"

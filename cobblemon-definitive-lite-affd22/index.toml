@@ -282,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "config/cobbledollars/bank.json.pw.toml"
-hash = "15814602924228106ea1a6ad891e6856b7a15afc83ea32aa30d0180e7579cd88"
+hash = "fd8a6f2551d029c70a93f23e648eacff42e4997f705e29de5cb3170836962c88"
 metafile = true
 
 [[files]]
