@@ -1,0 +1,12 @@
+name = "LegendaryTooltips-1.21.1-fabric-1.5.5.jar"
+filename = "LegendaryTooltips-1.21.1-fabric-1.5.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/atHH8NyV/versions/f4suO4vX/LegendaryTooltips-1.21.1-fabric-1.5.5.jar"
+hash-format = "sha1"
+hash = "d2a47d7bfdf8008bdb98aa03bc94087be4078a07"
+
+[update.modrinth]
+mod-id = "atHH8NyV"
+version = "f4suO4vX"

@@ -1,0 +1,8 @@
+name = "pickupnotifier-client.toml"
+filename = "pickupnotifier-client.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/1a80bb90b03f6192-pickupnotifier-client.toml"
+hash-format = "sha1"
+hash = "1a80bb90b03f619279ec3542bae614085475a5ed"

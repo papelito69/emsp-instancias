@@ -1,0 +1,8 @@
+name = "granja_maquinaria.json"
+filename = "granja_maquinaria.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/8122e2a7a4de4773-granja_maquinaria.json"
+hash-format = "sha1"
+hash = "8122e2a7a4de47734b62724a70c9ad9e7cfad1d2"

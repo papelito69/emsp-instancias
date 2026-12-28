@@ -1,0 +1,12 @@
+name = "culturaldelights-1.21.1-0.19.8.2-refabricated.jar"
+filename = "culturaldelights-1.21.1-0.19.8.2-refabricated.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YttyNOFA/versions/mRrCRNLb/culturaldelights-1.21.1-0.19.8.2-refabricated.jar"
+hash-format = "sha1"
+hash = "c8398acbbf64cc77593d979927c395874c0972b6"
+
+[update.modrinth]
+mod-id = "YttyNOFA"
+version = "mRrCRNLb"

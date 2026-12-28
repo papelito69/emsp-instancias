@@ -1,0 +1,8 @@
+name = "granja_cosecha.json"
+filename = "granja_cosecha.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e5cefdffce8d697a-granja_cosecha.json"
+hash-format = "sha1"
+hash = "e5cefdffce8d697a5979973b7c06daf27796dca3"

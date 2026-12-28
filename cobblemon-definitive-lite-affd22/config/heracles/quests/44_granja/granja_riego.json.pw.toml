@@ -1,0 +1,8 @@
+name = "granja_riego.json"
+filename = "granja_riego.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/6d700fce61f6ffb4-granja_riego.json"
+hash-format = "sha1"
+hash = "6d700fce61f6ffb4206ecb0587c595aec760b65c"

@@ -42,7 +42,7 @@ metafile = true
 
 [[files]]
 file = "config/advancementplaques.toml.pw.toml"
-hash = "a256bb73823f349265ff7aa118903620789e546936787d6d2277fa9f5575b1a8"
+hash = "267067df7935d50687cc270b0cbbfcbb46d6fc349eb28589ee2769b3b32bd835"
 metafile = true
 
 [[files]]
@@ -237,7 +237,7 @@ metafile = true
 
 [[files]]
 file = "config/casinorocket/item_gachapon.json.pw.toml"
-hash = "89ce6c845125d387f532183b6036775b9ef2c0a399c5d32261bd1640b12037a3"
+hash = "c0d115032257c10fdb6b9d8c348ccf723335700bc175b36489d750752ef6d378"
 metafile = true
 
 [[files]]
@@ -282,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "config/cobbledollars/bank.json.pw.toml"
-hash = "0fa43f9dfd96591e6db3efdf4b2a1b2b91c25180f00dc87f5728772d180ff0f5"
+hash = "15814602924228106ea1a6ad891e6856b7a15afc83ea32aa30d0180e7579cd88"
 metafile = true
 
 [[files]]
@@ -297,7 +297,7 @@ metafile = true
 
 [[files]]
 file = "config/cobbledollars/default_shop.json.pw.toml"
-hash = "d56d5f9f0dfad4a461ae85a1dc54d282b6b558e5b5af2bd83d71e766e2b2e987"
+hash = "22ea5739c07080c7612350b1ea7b8f9d20a3c859b07216dd37345b327ae26abc"
 metafile = true
 
 [[files]]
@@ -423,6 +423,11 @@ metafile = true
 [[files]]
 file = "config/cobblemon_move_tutor/server.toml.pw.toml"
 hash = "78075af98a4b395ae11f0794fa4ad5bb2c2e109f04c76f4ace2ba4fe2c51a70e"
+metafile = true
+
+[[files]]
+file = "config/cobblemon_pokestops/common.toml.pw.toml"
+hash = "7b4c3b7df99124cfe3ab1401f0155a43ddedcb08f7d78dd376773f390f94714d"
 metafile = true
 
 [[files]]
@@ -687,7 +692,7 @@ metafile = true
 
 [[files]]
 file = "config/defaultoptions/options.txt.pw.toml"
-hash = "b982fe910be5ff5273647cd83e079abb66ea315d69afac14c494ce349911b040"
+hash = "9a558b1cd56593700595bbcb000f2f4d1bd904a80aed98c523085a576eb2e181"
 metafile = true
 
 [[files]]
@@ -817,12 +822,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/group_settings.json.pw.toml"
-hash = "2da85bd48af57b51a987787597fea50a75e12cc19718159d3f4b54de8b07e8ca"
+hash = "2b363f03b345a0354e65a2bb7c7839483eca3a21a3e0a9081348e0fcf471ccdc"
 metafile = true
 
 [[files]]
 file = "config/heracles/groups.txt.pw.toml"
-hash = "07f9eae04df10293730f6a6d8013d1b34f010fd1b01ab9a80d722d6eaea5ff59"
+hash = "0fd9e8acb7f3c2452e20fdb41dd3be329fd9548398a1507f96f015cde2df32b3"
 metafile = true
 
 [[files]]
@@ -852,7 +857,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/01_inicio/inicio_hola.json.pw.toml"
-hash = "63e2116bcbb695e95b90a2e254068c40fc33e3c77a20ede94163a23903275b7a"
+hash = "15b733e0e1243e5d00caf993330ea1172f04561229701ad5dcc9c3de12a3a737"
 metafile = true
 
 [[files]]
@@ -3586,8 +3591,68 @@ hash = "6671a4f13a703b65499fd273e6e6b8b3cedc2e9fbc53153c1e7b8d9ba1c902a3"
 metafile = true
 
 [[files]]
+file = "config/heracles/quests/44_granja/granja_abono.json.pw.toml"
+hash = "b06dad3cf9c88b12e1856e39153bbd8954856cc2d89eb9eb8591c535bbcec6b0"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_ayudantes.json.pw.toml"
+hash = "6e86630f0d9bcdb1b1ffa8eeed7f03da705ed8adb668af3847dd999a0097f201"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_banquete.json.pw.toml"
+hash = "cc0582847bde568919a69acb95ca37ae50137d34069778ed4e48da461c2f0845"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_bienvenida.json.pw.toml"
+hash = "4dd63844a89e69350aa44a928cb25ff71dd9f09f61161ded565fe614696276ae"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_cocina.json.pw.toml"
+hash = "1c56c9dd3e7a53bba2f87245bcaea182db96eb642b86edca1d1c7edc9bfcb949"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_cosecha.json.pw.toml"
+hash = "4e3eaa52b0d141eaa705b4f89bfc7012ebaa9ce5c6d4b8dd67c30859708c8fb2"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_horno.json.pw.toml"
+hash = "447363f31845cc1a0b2c80de7d6c7227afe820301a8a31be5128085988a217fc"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_maiz.json.pw.toml"
+hash = "91c012c879224d9920c124527c45e9450cbe13bba9ccbfdd63879931784c5314"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_maquinaria.json.pw.toml"
+hash = "461bb32398e1ae796c3ebba8461c2a3063ad87a90581c4aeca8d05fc375e9861"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_oficios.json.pw.toml"
+hash = "5d20c49433c43bbbd81a793b7be16af91ee7c4f647b691d90d5ffc36c46df34b"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_pedidos.json.pw.toml"
+hash = "81bb6f4b1e8dcc8c2e166aa04b3e04abceac7700086fdad108d143baa306bef9"
+metafile = true
+
+[[files]]
+file = "config/heracles/quests/44_granja/granja_riego.json.pw.toml"
+hash = "6ee317344d08c233ca5ee5a38ea2fcfa623c36d5a2c132e5fd96c84d24e8a300"
+metafile = true
+
+[[files]]
 file = "config/heracles/tutorial.html.pw.toml"
-hash = "7c10923eb3e6b9e1f24c709bc33114080dc215d1e365c312731c5ee4bd1a1e76"
+hash = "588d8ba0efb7cd5b1ea6390e3a6f0e20b47d07c50f3cea00819557f52517bcda"
 metafile = true
 
 [[files]]
@@ -3813,6 +3878,11 @@ metafile = true
 [[files]]
 file = "config/pastureloot.toml.pw.toml"
 hash = "83580b8efece1bafe25eccf54c9266f599ba09c377ab351678a9220977ce3fd0"
+metafile = true
+
+[[files]]
+file = "config/pickupnotifier/pickupnotifier-client.toml.pw.toml"
+hash = "979828c0753fd93c7186a2da2ae3d539abb849a6b9fe1d024e633bba10995181"
 metafile = true
 
 [[files]]
@@ -4422,7 +4492,12 @@ metafile = true
 
 [[files]]
 file = "datapacks/zz-Cobblemon-Definitive---Ajustes.zip.pw.toml"
-hash = "665d1e023efd6a770507e2c805ed076fde06c1e0089075bf262065101600fada"
+hash = "0f8ef61b87ce07dbbfce61669b2ed5647b832d8bc35166e996ee39494e121c7a"
+metafile = true
+
+[[files]]
+file = "mods/AdvancementPlaques-1.21.1-fabric-1.6.8.jar.pw.toml"
+hash = "4de410aacb91375ef7b0356710201dfb88d54bf31adef909b78f439d2702c407"
 metafile = true
 
 [[files]]
@@ -4521,6 +4596,11 @@ hash = "5a8203bfc1949ae4e5b4457568926d94f739d887538c8bbede6d652f6a888bcb"
 metafile = true
 
 [[files]]
+file = "mods/Iceberg-1.21.1-fabric-1.3.3.jar.pw.toml"
+hash = "d84e659afc191bcc51b0455340aa8dde52150362a94de34cbc2bab3d1e613577"
+metafile = true
+
+[[files]]
 file = "mods/ImmediatelyFast-Fabric-1.6.15-1.21.1.jar.pw.toml"
 hash = "38f41f616fb547eec6bc81f532e38387d1d8a1c3f43c5c4d6aca2274e23f0cb4"
 metafile = true
@@ -4531,6 +4611,11 @@ hash = "318e6191cc2c628f0a733f40a4739c4a5f9efb490d4e1c7856c64483836443ca"
 metafile = true
 
 [[files]]
+file = "mods/ItemBorders-1.21-fabric-1.2.5.jar.pw.toml"
+hash = "279c3092acbdd16f18c1c5945adb5b006d7aca0943bb88acd9d4dd0cc6d33e74"
+metafile = true
+
+[[files]]
 file = "mods/Jade-1.21.1-Fabric-15.10.6.jar.pw.toml"
 hash = "b81cce56741a4ce857e0dc4fabac50b951f0fb9a6d33c034b41d936c5b8e345a"
 metafile = true
@@ -4538,6 +4623,11 @@ metafile = true
 [[files]]
 file = "mods/Ksyxis-1.4.6.jar.pw.toml"
 hash = "3d1b28dba0192feec338b60c473a092f17d1955a12bdb17d3822b8dd9c679c70"
+metafile = true
+
+[[files]]
+file = "mods/LegendaryTooltips-1.21.1-fabric-1.5.5.jar.pw.toml"
+hash = "576be5bc825dfdb04b27415d9e958645be298f6188b8d2b0437f3cc8f6027f9f"
 metafile = true
 
 [[files]]
@@ -4586,6 +4676,11 @@ hash = "f0d52950f168df3d839fd4613d6d7ac524d1b43ab4863f83a185bf8efd351b7e"
 metafile = true
 
 [[files]]
+file = "mods/PickUpNotifier-v21.1.1-1.21.1-Fabric.jar.pw.toml"
+hash = "595da0890bb35275266027aa979bf2c8ce18f710304732325cf521cadac9d049"
+metafile = true
+
+[[files]]
 file = "mods/Ping-Wheel-1.13.1-fabric-1.21.1.jar.pw.toml"
 hash = "6b6810d6494502a6a5db96c104ae80cb80cc809c4b80820b9aaba2d0807dfbe5"
 metafile = true
@@ -4598,6 +4693,11 @@ metafile = true
 [[files]]
 file = "mods/PlayerAnimationLibFabric-1.1.7-mc.1.21.1.jar.pw.toml"
 hash = "6f606e31d226b5f7abffb21b5c7fd4e9518b293d309b992d7c56ebab4d156ad2"
+metafile = true
+
+[[files]]
+file = "mods/Prism-1.21.1-fabric-1.0.11.jar.pw.toml"
+hash = "73944434541d957214bd99c43dde46353f18d1345b687aa5528531503511f8c5"
 metafile = true
 
 [[files]]
@@ -4852,97 +4952,82 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-armaduras-1.0.0.jar.pw.toml"
-hash = "5d627d960dd24c325a6d140fecec5e929dbd5c3058d4403c309cd8ddc97c247e"
+hash = "b5c1a666e5863ca389a8c74507a9547a12e7d66678b1c0a519faa41d21fc309d"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-arreglos-1.3.12.jar.pw.toml"
-hash = "3068869bbb9ca7ca861958350809ccbfe045e3b9740add11d467cf82cbe28005"
+hash = "b7699d7e87c05923c27089ed5951c4db92d5939be47e69251a587b689e933e31"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-aventura-1.3.0.jar.pw.toml"
-hash = "875c4c13d9c7f46856e2325866e52c464b13d80b2051ca224c899d85cf36543a"
+hash = "1d9f3916e5442477f8367a5ec236609dde74e90b215a3881133b783c51c6826a"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-casino-1.0.0.jar.pw.toml"
-hash = "08bbb0b5f6efa795d2f44a34b6ecefa29c00ceadbe89cc7d3ee03177fb19b0d3"
+hash = "969e7a96a053e552b25c0af2d5d2c5c0657dcc59f01ff9fa2122a5db206888e2"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-espanol-1.0.4.jar.pw.toml"
-hash = "a77e6396fbc51068fbb30ca4ede5dab6a5f1a60cbc225b4c529cbc1d7b3eba3b"
+hash = "c347e9ca794884efedd2337b8d6fb6321816b7cc920d1fcf61aa9c530f2feff2"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-fakemon-dimensiones-1.0.0.jar.pw.toml"
-hash = "f996a3857821b580c43fc5d41106d9ec2c4e5355e572641a55d2e896b39aad46"
+hash = "3fe7a9334ef7e23848b2e6fb30f1d06d4937b9a4287b0d37afd210d5a7165a4d"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-gimnasios-3.3.0.jar.pw.toml"
-hash = "c6ac74a67b6c7db756f34671746940494c7f14c60bf78686b62cdca2cbc67299"
+hash = "f29169613f82cd01ab46b22a98669ca81b1fb1092eb14ceab29eb4a6180f27d3"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-historia-1.0.1.jar.pw.toml"
-hash = "c286b19d58b20c503309ab94c23f64d17eb506f335771470c8201deaf6e0de03"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-investigaciones-1.0.0.jar.pw.toml"
-hash = "04805c866c5dd3aa3935187ca2eba06ad1777619544fe757b1b94e8107a5efa9"
+hash = "ab13207af1e86e15e67d44c043bd9911eb17273b910a30b340379cbc975368d0"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-laboratorio-1.1.1.jar.pw.toml"
-hash = "735042bf62199df0157e423c4e00fadf84ac108113bf22eab437f8cf4ec4170d"
+hash = "324f630ab58deda55bf282297391887ae6c0365eab5adf4eeafbcd01efdca31b"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-ligero-1.0.0.jar.pw.toml"
-hash = "e74c962195248e2c0612a5ac5d41eefddbf1d65025f4ffc5305d635a1f501bb8"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-misiones-1.1.0.jar.pw.toml"
-hash = "4830e42797361e50bb2294e5da765e3c7056b97e77e78a73be21da5ce85a6059"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-opciones-1.2.3.jar.pw.toml"
-hash = "683b78852a87aa46cdaa5face196c26a37152c6944787d7936b889ff3b97ecee"
+hash = "0b2cf635ec2490197e6a40be31f2332b04c7488309f332cc0b185249e2447174"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-progreso-1.0.0.jar.pw.toml"
-hash = "59433788b77f98f904ff55a92ff9ddc66cd7641ed8c8c8812b24f9b83c850419"
+hash = "99d8326846b22d8f4e0bb0f1f70644849ed89c6762d18819722c3fcd8e263430"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-skins-1.0.0.jar.pw.toml"
-hash = "c1f716cdd3cdf1bf8e893a3aadb93d76b6974b6b873ddb8ef73e8df9278d8320"
+hash = "8dca6e1d63a80ad488d1b034e00e916de892aeed0384d5c58d080fc41891cdf7"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-tecnologia-1.0.0.jar.pw.toml"
-hash = "f2779dc09d0eeaae63164393cdcd93a3fd9fdb04a9ca267fcc97b3dfebd85f71"
+hash = "d9b307982863cebb77a9493a1b0b302a58478328d2fbdd40542709cdec932c78"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-templos-1.0.0.jar.pw.toml"
-hash = "333130d4500350171ec9704015c6b36de48a62739943775c2769e0c0176bf508"
+hash = "548f3eea0a727375ddd3ff7f4df42a452ac7e93bef6f847abe86cdc2f09a4941"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-vecinos-1.0.0.jar.pw.toml"
-hash = "31d28079f9f2c8717523c1952ac72e8319367536a9f77975aadab975ee0fd269"
+hash = "b80d8d4d5de8c2cd084f00d4e5dbcf751c96733b3633a9141f4f6227ec31233b"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-definitive-vida-1.0.1.jar.pw.toml"
-hash = "32087fbd1b53be1cab09d119c385dc4a97dfc2a3159190aa5e0a88e4128df386"
+hash = "cc4b568e4a658a5878676cbe773d386d6c7a0549149c663b4521d4cba8eaccd7"
 metafile = true
 
 [[files]]
@@ -4973,6 +5058,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-move-tutor-fabric-1.7.0.jar.pw.toml"
 hash = "45bb2e5fe4b174c4dba9a882fc0187a8e075be3d361e2833aed6fcdb503373a9"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-pokestops-fabric-1.12.0.jar.pw.toml"
+hash = "6dd475f4e0c059717583c40b7fe4bfb87cebe3a77cdc855d7c67d6f80519fb83"
 metafile = true
 
 [[files]]
@@ -5103,6 +5193,11 @@ metafile = true
 [[files]]
 file = "mods/cri-fabric-1.11.1.jar.pw.toml"
 hash = "ca8d2b9d37b416345724ffa506135251dd655544e7ac3b4c14c0fbb6569556ba"
+metafile = true
+
+[[files]]
+file = "mods/culturaldelights-1.21.1-0.19.8.2-refabricated.jar.pw.toml"
+hash = "2e4fdd671115562985ed6ae367ab77ada91d319570ee2511c4d1a1bc100a4ce4"
 metafile = true
 
 [[files]]
@@ -5258,6 +5353,16 @@ metafile = true
 [[files]]
 file = "mods/lenientdeath-1.2.5-1.21.1.jar.pw.toml"
 hash = "372ce944abf86f8e2be7792ce6981d4bb06943a216adb0211f0480f723b5448f"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-farm_and_charm-fabric-1.1.32.jar.pw.toml"
+hash = "5dc0db1769081ae4514c022a60f020be4978a4ce35b46cffabbeafd65ff1886a"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-foundation-fabric-1.1.5.jar.pw.toml"
+hash = "2980e7c155b5b1f770dfc66c765d35993ca710d24cd1434faa82e823667968f6"
 metafile = true
 
 [[files]]
@@ -5453,6 +5558,11 @@ metafile = true
 [[files]]
 file = "mods/pokemon-fly-transitions-fabric-2.2.1.jar.pw.toml"
 hash = "8374451ecde14ab5e19bfa9d42d013a2776d651625945b9e51224827b25b76aa"
+metafile = true
+
+[[files]]
+file = "mods/puzzleslib-v21.1.66-mc1.21.1-fabric.jar.pw.toml"
+hash = "3981f04c76f74c2968693a7c9a09cf8d072dbe86fbd629df63471321b2943be4"
 metafile = true
 
 [[files]]
@@ -5738,9 +5848,4 @@ metafile = true
 [[files]]
 file = "resourcepacks/muddiescosmetics--4-.zip.pw.toml"
 hash = "62a6c10750f8caabe3d93ef7b2be91eed696add42a354c2370ee3d6016d47f96"
-metafile = true
-
-[[files]]
-file = "resourcepacks/zz-Cobblemon-Definitive.zip.pw.toml"
-hash = "38df2e925a94ac26fbf5b6f9401ef71d9dc29f396296a96337225c9deae429e9"
 metafile = true

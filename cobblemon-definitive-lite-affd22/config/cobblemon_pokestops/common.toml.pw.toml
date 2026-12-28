@@ -1,0 +1,8 @@
+name = "common.toml"
+filename = "common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9a8c845caf5671fd-common.toml"
+hash-format = "sha1"
+hash = "9a8c845caf5671fd87d8fc2eec4d8acabaeda9a0"

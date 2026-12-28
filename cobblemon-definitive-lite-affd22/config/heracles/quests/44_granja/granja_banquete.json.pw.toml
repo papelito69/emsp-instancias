@@ -1,0 +1,8 @@
+name = "granja_banquete.json"
+filename = "granja_banquete.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/cdbb77990e0ae28d-granja_banquete.json"
+hash-format = "sha1"
+hash = "cdbb77990e0ae28d2836d08d4ea6a83e47dc059d"
