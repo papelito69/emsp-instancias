@@ -3787,7 +3787,7 @@ metafile = true
 
 [[files]]
 file = "config/jade/usernamecache.json.pw.toml"
-hash = "0874704e65b0a58f72ba6da8cd99104f2016d16ac3747d914b6b71437a9af638"
+hash = "ae00a16529c73602581644cc36f0156c570e80383ef06c5679bb3c3f091fb0a6"
 metafile = true
 
 [[files]]
