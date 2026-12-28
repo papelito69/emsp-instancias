@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.58",
+  "version": "1.0.59",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -10704,16 +10704,6 @@
       "side": "both"
     },
     {
-      "path": "mods/cobblemon-definitive-casino-1.0.0.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/696da9427fc60367-cobblemon-definitive-casino-1.0.0.jar",
-      "sha1": "696da9427fc603671fc2663b3c421e5c9e5a039c",
-      "size": 285417,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
       "path": "mods/cobblemon-definitive-casino-1.0.1.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c1bbf91953beef3d-cobblemon-definitive-casino-1.0.1.jar",
       "sha1": "c1bbf91953beef3dfab2e2fbfbd0aa857bdfcbf0",
@@ -10798,16 +10788,6 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8f9fe84451ac547a-cobblemon-definitive-misiones-1.2.0.jar",
       "sha1": "8f9fe84451ac547aef55b98dad1e73ea1d156286",
       "size": 165455,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/cobblemon-definitive-opciones-1.2.4.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/00f85dbf0b2c07d2-cobblemon-definitive-opciones-1.2.4.jar",
-      "sha1": "00f85dbf0b2c07d2a3a2d313d57c57deff430f54",
-      "size": 1476776,
       "source": {
         "type": "url"
       },
@@ -11710,16 +11690,6 @@
         "type": "modrinth",
         "project_id": "YL57xq9U",
         "version_id": "bAo1Qhte"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/journey-mounts-1.7.2+cobblemon1.8.4.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/b233ecadf3d21a71-journey-mounts-1.7.2_cobblemon1.8.4.jar",
-      "sha1": "b233ecadf3d21a7104799194528943be1ec26dd4",
-      "size": 119750,
-      "source": {
-        "type": "url"
       },
       "side": "both"
     },

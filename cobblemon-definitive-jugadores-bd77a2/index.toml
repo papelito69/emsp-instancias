@@ -5181,11 +5181,6 @@ hash = "8702ff6c381f0538fd4ae5aaadabf580e1a1c531b176c34123990790b8d955f8"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-casino-1.0.0.jar.pw.toml"
-hash = "31a38fb294700973a905fbf3ddaa7e9253bcf97fe75886448dbee5bc379d442f"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-definitive-casino-1.0.1.jar.pw.toml"
 hash = "bd2a92d4bf463ddba93584153cb7bc8f3267ee4ea2008d2beac650a3c9d30a2c"
 metafile = true
@@ -5228,11 +5223,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-misiones-1.2.0.jar.pw.toml"
 hash = "40eb5da7ead784cf9442f5a53aa1a9809c8a39e72a84d9d53343ca0c881edc50"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-opciones-1.2.4.jar.pw.toml"
-hash = "d29a1f5d7374cf34bf1aeb2df48d2a54880afb229ca8b2c63b119e2633311525"
 metafile = true
 
 [[files]]
@@ -5593,11 +5583,6 @@ metafile = true
 [[files]]
 file = "mods/iris-fabric-1.8.14-beta.1-mc1.21.1.jar.pw.toml"
 hash = "c2fed76b1dea0ed416653e3c04c4b3f0fee8c1271d39a80f9c894c4d1a891369"
-metafile = true
-
-[[files]]
-file = "mods/journey-mounts-1.7.2-cobblemon1.8.4.jar.pw.toml"
-hash = "5436f879c405c62d98024d9de4170102fe89e946d9f32df06ce21477c2b28964"
 metafile = true
 
 [[files]]
