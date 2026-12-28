@@ -5586,6 +5586,11 @@ hash = "c2fed76b1dea0ed416653e3c04c4b3f0fee8c1271d39a80f9c894c4d1a891369"
 metafile = true
 
 [[files]]
+file = "mods/journey-mounts-1.7.2-cobblemon1.8.4.jar.pw.toml"
+hash = "5436f879c405c62d98024d9de4170102fe89e946d9f32df06ce21477c2b28964"
+metafile = true
+
+[[files]]
 file = "mods/kazeran-eeveelutions-1.6.jar.pw.toml"
 hash = "db69e70ab536dfdf74f77d2952fe2ad0da3491da42168c0a8e80bb2076594785"
 metafile = true
