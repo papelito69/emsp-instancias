@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-casino-1.0.1.jar"
+filename = "cobblemon-definitive-casino-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c1bbf91953beef3d-cobblemon-definitive-casino-1.0.1.jar"
+hash-format = "sha1"
+hash = "c1bbf91953beef3dfab2e2fbfbd0aa857bdfcbf0"
