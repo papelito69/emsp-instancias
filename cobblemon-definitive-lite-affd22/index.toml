@@ -4966,11 +4966,6 @@ hash = "1d9f3916e5442477f8367a5ec236609dde74e90b215a3881133b783c51c6826a"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-casino-1.0.0.jar.pw.toml"
-hash = "969e7a96a053e552b25c0af2d5d2c5c0657dcc59f01ff9fa2122a5db206888e2"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-definitive-casino-1.0.1.jar.pw.toml"
 hash = "841d87ce0ce80f54044e3514afcc9791bbea743202139ec2d1f99851fd56b22e"
 metafile = true
@@ -5018,11 +5013,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-misiones-1.2.0.jar.pw.toml"
 hash = "24ab5c2ec6b44b267f7dfc58c863d7267950ad1ac056b08daf4171bfd0c6eb49"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-opciones-1.2.4.jar.pw.toml"
-hash = "743b20e65a2657bc7e6b9679d5f5059c59af6b10a92eee520249289626f3ff90"
 metafile = true
 
 [[files]]
@@ -5358,11 +5348,6 @@ metafile = true
 [[files]]
 file = "mods/iolaus-0.0.8-fabric.jar.pw.toml"
 hash = "1c15619f67dd0586290eb9f400f449c2998ba9b9c5ffe5f53ffa36e1a7c78feb"
-metafile = true
-
-[[files]]
-file = "mods/journey-mounts-1.7.2-cobblemon1.8.4.jar.pw.toml"
-hash = "d8516caff010a6fe9de09475bd92373962a17c4d3bb1d30c660ebf1c34c471f4"
 metafile = true
 
 [[files]]
