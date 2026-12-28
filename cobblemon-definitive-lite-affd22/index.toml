@@ -4986,8 +4986,18 @@ hash = "f29169613f82cd01ab46b22a98669ca81b1fb1092eb14ceab29eb4a6180f27d3"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-granja-1.0.0.jar.pw.toml"
+hash = "ccfd4eb9295a7c0ae3f9743f6d3a44b048d718a74ed20db5fd5b915731422b7d"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-historia-1.0.1.jar.pw.toml"
 hash = "ab13207af1e86e15e67d44c043bd9911eb17273b910a30b340379cbc975368d0"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-investigaciones-1.0.0.jar.pw.toml"
+hash = "6d784212b93eca67a8fe4c9ef72c563ed2fff48b9eeb0cec713aaf70c4d225fb"
 metafile = true
 
 [[files]]
@@ -4998,6 +5008,21 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-ligero-1.0.0.jar.pw.toml"
 hash = "0b2cf635ec2490197e6a40be31f2332b04c7488309f332cc0b185249e2447174"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-misiones-1.2.0.jar.pw.toml"
+hash = "24ab5c2ec6b44b267f7dfc58c863d7267950ad1ac056b08daf4171bfd0c6eb49"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-opciones-1.2.4.jar.pw.toml"
+hash = "743b20e65a2657bc7e6b9679d5f5059c59af6b10a92eee520249289626f3ff90"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-pokeparadas-1.0.0.jar.pw.toml"
+hash = "01bf38a875cf214b00cdbaf3fc19701dc78147762cb835ff573033ffeb76ac57"
 metafile = true
 
 [[files]]
@@ -5848,4 +5873,9 @@ metafile = true
 [[files]]
 file = "resourcepacks/muddiescosmetics--4-.zip.pw.toml"
 hash = "62a6c10750f8caabe3d93ef7b2be91eed696add42a354c2370ee3d6016d47f96"
+metafile = true
+
+[[files]]
+file = "resourcepacks/zz-Cobblemon-EMSP-Edition.zip.pw.toml"
+hash = "5019b24d168617f03186e662d074745ce12648034461e529dcf6134a8196ee92"
 metafile = true
