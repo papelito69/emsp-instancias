@@ -3,6 +3,6 @@ filename = "openpartiesandclaims-server.toml"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c430c1d7d4e09e81-openpartiesandclaims-server.toml"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/90f735f7cb6ae227-openpartiesandclaims-server.toml"
 hash-format = "sha1"
-hash = "c430c1d7d4e09e81a755c92e62dcb9ce7d6b35e9"
+hash = "90f735f7cb6ae227fbb4463e656389a2d664dbf9"

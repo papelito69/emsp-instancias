@@ -3837,7 +3837,7 @@ metafile = true
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml.pw.toml"
-hash = "7dcb19925cf94ecc11b2a3857c735fa658ae36228f047ac06c4d6d490a03d8fa"
+hash = "0cf8776f98a35a8a35bbaff9b7852f3beb3571886cd893d88317cc4bfdc46334"
 metafile = true
 
 [[files]]
