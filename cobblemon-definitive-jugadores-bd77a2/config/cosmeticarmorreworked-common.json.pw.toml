@@ -1,0 +1,8 @@
+name = "cosmeticarmorreworked-common.json"
+filename = "cosmeticarmorreworked-common.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/fdc5161da913741f-cosmeticarmorreworked-common.json"
+hash-format = "sha1"
+hash = "fdc5161da913741f26194e11f60b6df375889554"

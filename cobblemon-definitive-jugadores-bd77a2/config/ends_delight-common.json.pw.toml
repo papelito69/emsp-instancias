@@ -1,0 +1,8 @@
+name = "ends_delight-common.json"
+filename = "ends_delight-common.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f831e093b410714c-ends_delight-common.json"
+hash-format = "sha1"
+hash = "f831e093b410714c8747bb413e1e1f2c711bbc25"

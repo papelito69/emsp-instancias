@@ -121,6 +121,11 @@ hash = "91b0d1993f27b35f3b07b686b05cf057d2e0b9d1e145cd2718f89884d05e3c16"
 metafile = true
 
 [[files]]
+file = "config/bakery.json.pw.toml"
+hash = "134391de682cbbbbe19d80833040e85871f0ef6649c3c409f2080bcf2eae968e"
+metafile = true
+
+[[files]]
 file = "config/battlepass/settings.toml.pw.toml"
 hash = "4059f4f8051eaea5b8d3548beb83a0e745b881175246de0cfc3483101e9d6b60"
 metafile = true
@@ -716,6 +721,16 @@ hash = "0696d3a1722ec6c2a12ed51d099206335c922c8021a5067bd1aa257f1e0da8d0"
 metafile = true
 
 [[files]]
+file = "config/cosmeticarmorreworked-client.json.pw.toml"
+hash = "c964695318af22bf6a5f76f9568146cc6770762b44621b1ffb450e6940fe6673"
+metafile = true
+
+[[files]]
+file = "config/cosmeticarmorreworked-common.json.pw.toml"
+hash = "a454120c55e4fad2a2319f14a1af6260ab0562893a405ca1f83722da86247398"
+metafile = true
+
+[[files]]
 file = "config/crazyphone-client.properties.pw.toml"
 hash = "d6d88c39e7a6d1815eae6cef987145a0acf4fc4bb409782f0d8542a1cbad63db"
 metafile = true
@@ -801,6 +816,11 @@ hash = "fd4e752e88ec58dc6fb8f86d4870f5d324f684942ca4793e5945dccdca6d6b3c"
 metafile = true
 
 [[files]]
+file = "config/ends_delight-common.json.pw.toml"
+hash = "75ee5a95b8aed1b1cf253c8912075ee77a373469510c468a2eed5e4913552293"
+metafile = true
+
+[[files]]
 file = "config/entity_model_features.json.pw.toml"
 hash = "788c4db1f9d845f0a49b7575c0dc5bf2108b07acfb41f470bdf865fb14fc6c02"
 metafile = true
@@ -852,7 +872,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "40a4f747ab5f25f5a89c897156d461607369f7e694ef9b4cb1c7690448a85ee2"
+hash = "3ac0dc6c8954e0fd703a8f1913598d04767cb0c8f9be740fa6c03ee9be3dd904"
 metafile = true
 
 [[files]]
@@ -3761,6 +3781,11 @@ hash = "cce2586082159bf4234c44fcdbf92d8997fd7d7e8b72f562ae7b6cecff0fdab9"
 metafile = true
 
 [[files]]
+file = "config/herbalbrews.json.pw.toml"
+hash = "0ae242d1eb55ff8d26c12c9c0568a6e970faf59574f58c0d973ee08f94b035c4"
+metafile = true
+
+[[files]]
 file = "config/immediatelyfast.json.pw.toml"
 hash = "d2c4aa1d229b8b9792cd4e6c353c0b8920690b054bad368fa97d14b9cdd43578"
 metafile = true
@@ -3842,7 +3867,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "ca8a172362e069549667bfeb5e7b7d86150a5cd097891d39a629e219a1b3a30e"
+hash = "e9643557f95ae9186f0ef30089ae9cc3d5a950a8cb2c5ee74d2356ec3e3aee36"
 metafile = true
 
 [[files]]
@@ -3951,6 +3976,11 @@ hash = "dc2a6665832114e983a253fbe812961676b0be9dcd7b7320732951da2f0741fe"
 metafile = true
 
 [[files]]
+file = "config/mynethersdelight.toml.pw.toml"
+hash = "6179caad9de6005daaf7de7525ee7919f6cd31a6d0ede014c613435d068e2093"
+metafile = true
+
+[[files]]
 file = "config/neruina.json5.pw.toml"
 hash = "32d0a0312e7a9032e68b4760f3739e307058a1d5a153b9306803aea807a296cc"
 metafile = true
@@ -3997,7 +4027,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "51b9984d9beffc501c73c824c4e7b57dae0c9ef14c908e12cf763721e7c443d8"
+hash = "312ef177573a4b59383f4cc9baf45eb9f0c827ffa79b97afe6cf5fb617f7cb2b"
 metafile = true
 
 [[files]]
@@ -4127,12 +4157,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "a9933b722173baff74c4e755dbba6498ea4ef32516fea515e7d4fdf1dcd10390"
+hash = "490ca02942b2242bb5b9579b08ccb77608ff23557735d064655ca99cd994c6b5"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "46d23d019fb429b8e68c3ae74385bdbd476e7547cbabbdafa7dda77593498e73"
+hash = "94d309ee5372078a4661dcd6075c145048c65bfb9bbd4c1563703e83daebf85c"
 metafile = true
 
 [[files]]
@@ -4442,7 +4472,7 @@ metafile = true
 
 [[files]]
 file = "config/voicechat/player-volumes.properties.pw.toml"
-hash = "7db72cc9b81f3c5a5181d16781a28bae62f816cad432c084d9611b4ec3e4176f"
+hash = "a3bd6c9edc6b7d2d96e1296b50d1c2bb5a6638579524ca762f2c9f1ab9d87858"
 metafile = true
 
 [[files]]

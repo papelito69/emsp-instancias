@@ -1,0 +1,8 @@
+name = "herbalbrews.json"
+filename = "herbalbrews.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/34d89ab28d98621e-herbalbrews.json"
+hash-format = "sha1"
+hash = "34d89ab28d98621e27feed0aa193ba416390672f"
