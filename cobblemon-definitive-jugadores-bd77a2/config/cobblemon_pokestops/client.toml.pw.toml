@@ -1,0 +1,8 @@
+name = "client.toml"
+filename = "client.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/7d1a30e8f7319e47-client.toml"
+hash-format = "sha1"
+hash = "7d1a30e8f7319e4738613288bc59de5111d975b2"

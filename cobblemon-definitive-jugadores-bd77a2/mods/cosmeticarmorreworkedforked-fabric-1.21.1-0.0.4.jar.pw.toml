@@ -1,0 +1,12 @@
+name = "cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar"
+filename = "cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6cpT8CUC/versions/Opxo4B2b/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar"
+hash-format = "sha1"
+hash = "a90c4092ed5a65e808013675c59eeaeb4c791ed6"
+
+[update.modrinth]
+mod-id = "6cpT8CUC"
+version = "Opxo4B2b"

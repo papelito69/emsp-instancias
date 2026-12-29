@@ -1,0 +1,8 @@
+name = "legendarytooltips.toml"
+filename = "legendarytooltips.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/98746028e4aed738-legendarytooltips.toml"
+hash-format = "sha1"
+hash = "98746028e4aed7385c9e5ae7c9254398d1d44da3"

@@ -3,6 +3,6 @@ filename = "sort-order.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8e5cd50f840669f1-sort-order.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/540dab59ea757dad-sort-order.json"
 hash-format = "sha1"
-hash = "8e5cd50f840669f16b0138f612b4354c492cb9ed"
+hash = "540dab59ea757dad26aaa49321b215fe11debb4d"

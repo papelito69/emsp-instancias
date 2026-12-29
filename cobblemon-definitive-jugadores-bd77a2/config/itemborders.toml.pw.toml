@@ -1,0 +1,8 @@
+name = "itemborders.toml"
+filename = "itemborders.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/c1080641edd3817a-itemborders.toml"
+hash-format = "sha1"
+hash = "c1080641edd3817a60afb070ff8a216135d1e3bd"
