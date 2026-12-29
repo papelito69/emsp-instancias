@@ -3,6 +3,6 @@ filename = "favorites.json5"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d9e427853400a368-favorites.json5"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/1252c36f5a474487-favorites.json5"
 hash-format = "sha1"
-hash = "d9e427853400a3682f51bec276462a11a9972441"
+hash = "1252c36f5a47448715ac0a079592eadbf8ff6e64"
