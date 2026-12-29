@@ -5216,6 +5216,11 @@ hash = "bd2a92d4bf463ddba93584153cb7bc8f3267ee4ea2008d2beac650a3c9d30a2c"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-comida-es-1.0.0.jar.pw.toml"
+hash = "2f1b049dc350817af01e8c4be4df6ad171b2dc24718a976cbd65c53668402477"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-espanol-1.0.4.jar.pw.toml"
 hash = "d349bf3a290ce4ba4db2f55d19ae388c00f729246fe5d30650425b3e47de6a62"
 metafile = true
@@ -5258,6 +5263,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-opciones-1.2.5.jar.pw.toml"
 hash = "31daa950820e8201b483170c04dbdc796d9e48c17c4808e234d7a4475d5184d6"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-opciones-1.2.6.jar.pw.toml"
+hash = "9fe4d824d05841f55e188727a98bb9586248c792a0284018391ddaa183ff6a19"
 metafile = true
 
 [[files]]
