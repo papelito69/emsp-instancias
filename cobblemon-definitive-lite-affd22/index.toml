@@ -5021,11 +5021,6 @@ hash = "24ab5c2ec6b44b267f7dfc58c863d7267950ad1ac056b08daf4171bfd0c6eb49"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-opciones-1.2.5.jar.pw.toml"
-hash = "d715a240bd8dd5c2a38c323f9d93ea12d1a57e3b460b127efc17722f3edc173e"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-definitive-opciones-1.2.6.jar.pw.toml"
 hash = "b5dcba1b047378a9602668fab8dab3e47517fd6031bc48731186570a97f3e60b"
 metafile = true
