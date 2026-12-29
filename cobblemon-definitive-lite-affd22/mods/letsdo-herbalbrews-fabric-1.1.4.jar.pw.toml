@@ -1,0 +1,12 @@
+name = "letsdo-herbalbrews-fabric-1.1.4.jar"
+filename = "letsdo-herbalbrews-fabric-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Eh11TaTm/versions/43g8sVYA/letsdo-herbalbrews-fabric-1.1.4.jar"
+hash-format = "sha1"
+hash = "eaeaea2f5a80485cf4a747036385f7056e8c15a8"
+
+[update.modrinth]
+mod-id = "Eh11TaTm"
+version = "43g8sVYA"

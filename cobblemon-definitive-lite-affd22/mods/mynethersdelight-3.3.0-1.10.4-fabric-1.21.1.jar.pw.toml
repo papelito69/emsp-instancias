@@ -1,0 +1,12 @@
+name = "mynethersdelight-3.3.0-1.10.4-fabric+1.21.1.jar"
+filename = "mynethersdelight-3.3.0-1.10.4-fabric+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uIOfYdnw/versions/3qkeljhq/mynethersdelight-3.3.0-1.10.4-fabric%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "7986b5c0c44361678a300d5d665f980c95ea49f1"
+
+[update.modrinth]
+mod-id = "uIOfYdnw"
+version = "3qkeljhq"

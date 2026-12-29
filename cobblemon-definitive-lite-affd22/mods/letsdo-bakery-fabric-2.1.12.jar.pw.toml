@@ -1,0 +1,12 @@
+name = "letsdo-bakery-fabric-2.1.12.jar"
+filename = "letsdo-bakery-fabric-2.1.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oNB5jhlA/versions/glNI0nRE/letsdo-bakery-fabric-2.1.12.jar"
+hash-format = "sha1"
+hash = "dd43d8eabde00001579650d8b8e37fe51500b6ec"
+
+[update.modrinth]
+mod-id = "oNB5jhlA"
+version = "glNI0nRE"

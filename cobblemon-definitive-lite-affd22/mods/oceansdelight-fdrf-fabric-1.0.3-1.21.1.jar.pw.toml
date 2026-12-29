@@ -1,0 +1,12 @@
+name = "oceansdelight-fdrf-fabric-1.0.3-1.21.1.jar"
+filename = "oceansdelight-fdrf-fabric-1.0.3-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DGiq4ZSW/versions/KXsDdyGk/oceansdelight-fdrf-fabric-1.0.3-1.21.1.jar"
+hash-format = "sha1"
+hash = "949e5bad3fbd2d3f3e1ff1b5ec4c4dfff7e02622"
+
+[update.modrinth]
+mod-id = "DGiq4ZSW"
+version = "KXsDdyGk"

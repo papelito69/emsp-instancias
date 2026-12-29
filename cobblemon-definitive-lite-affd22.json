@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon EMSP Edition - Lite",
-  "version": "1.0.31",
+  "version": "1.0.32",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -10798,6 +10798,19 @@
       "side": "both"
     },
     {
+      "path": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/6cpT8CUC/versions/Opxo4B2b/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
+      "sha512": "c7cd57e5eb226b31140e12719cbfe85aaa664eba7e78f53de8ca2fe0a3ea0ea1b25c7d636fb051d8c10a32a2bc899ec76ac989193037fcddf110b67502db1f91",
+      "sha1": "a90c4092ed5a65e808013675c59eeaeb4c791ed6",
+      "size": 101631,
+      "source": {
+        "type": "modrinth",
+        "project_id": "6cpT8CUC",
+        "version_id": "Opxo4B2b"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/counter-fabric-1.8.4-1.9.5.jar",
       "url": "https://cdn.modrinth.com/data/rj8uLYP4/versions/nKXRHvUu/counter-fabric-1.8.4-1.9.5.jar",
       "sha512": "a915cc13b2ef1a4307929f4bfef4d6732f4011538353d403c2ea2c08c128f405ac3bf0741735bb438049b26f0467ad08344acaef05a679ad123370c14af4d6ae",
@@ -10934,6 +10947,19 @@
         "type": "modrinth",
         "project_id": "pZ2wrerK",
         "version_id": "daqt5qcK"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/ends_delight-2.6+refabricated.1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/yHN0njMr/versions/VkP67Q42/ends_delight-2.6%2Brefabricated.1.21.1.jar",
+      "sha512": "b1c7d19e95d73fb4ae3b462971789e25d9bc3babc277b66093826b31c164445fb15201b0ba900846610838707c8409d70f2e5ffe1a4a06edfc36ac3ef38af1cd",
+      "sha1": "add2c1a817bef96bfc04e0e2b59bb1a91147420b",
+      "size": 257119,
+      "source": {
+        "type": "modrinth",
+        "project_id": "yHN0njMr",
+        "version_id": "VkP67Q42"
       },
       "side": "both"
     },
@@ -11260,6 +11286,19 @@
       "side": "both"
     },
     {
+      "path": "mods/letsdo-bakery-fabric-2.1.12.jar",
+      "url": "https://cdn.modrinth.com/data/oNB5jhlA/versions/glNI0nRE/letsdo-bakery-fabric-2.1.12.jar",
+      "sha512": "a0b4d965be722d142d065ff2648ebd25d3368d12c30a7382da419ecec8fc678ee35b7652bd4a415846a262ee4e1991c853ef88ea037638c4f0e539b1a478c7ab",
+      "sha1": "dd43d8eabde00001579650d8b8e37fe51500b6ec",
+      "size": 1074277,
+      "source": {
+        "type": "modrinth",
+        "project_id": "oNB5jhlA",
+        "version_id": "glNI0nRE"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/letsdo-farm_and_charm-fabric-1.1.32.jar",
       "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/lN3C0b4A/letsdo-farm_and_charm-fabric-1.1.32.jar",
       "sha512": "510b3f7dde4f338951e582364e8d19fe515751e08b26a7c06583fd7f2ec5092bb949ee74e0c670c44a49641f417d4ad8deab27702139fafad971f401ee395cd0",
@@ -11282,6 +11321,19 @@
         "type": "modrinth",
         "project_id": "fUmGbGfK",
         "version_id": "nyvKhloT"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/letsdo-herbalbrews-fabric-1.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/Eh11TaTm/versions/43g8sVYA/letsdo-herbalbrews-fabric-1.1.4.jar",
+      "sha512": "08dc756092b5ffa7bf820761ad43ff4e87cb10b46f4c9fbfe54b4b2dc917c15c5ca98a672ed7f146d956e56b93f3d56d603d307c5b68d5756fca6c9d9f890490",
+      "sha1": "eaeaea2f5a80485cf4a747036385f7056e8c15a8",
+      "size": 752135,
+      "source": {
+        "type": "modrinth",
+        "project_id": "Eh11TaTm",
+        "version_id": "43g8sVYA"
       },
       "side": "both"
     },
@@ -11507,6 +11559,32 @@
       "side": "both"
     },
     {
+      "path": "mods/moredelight-26.04.30-1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/znHQQtuU/versions/sIZPOFH7/moredelight-26.04.30-1.21-fabric.jar",
+      "sha512": "928d37114450ec5d12f419e9c380ba80b4558e7c6705a4a16efd9321c4c145c99f6dc565ff05d33c561dd1e458d845781261faf764418d6aa2cc7c7e4b3e6bc8",
+      "sha1": "9a7ad8cce7f0dcad636d34eefff0f901c96b0bfb",
+      "size": 148418,
+      "source": {
+        "type": "modrinth",
+        "project_id": "znHQQtuU",
+        "version_id": "sIZPOFH7"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/mynethersdelight-3.3.0-1.10.4-fabric+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/uIOfYdnw/versions/3qkeljhq/mynethersdelight-3.3.0-1.10.4-fabric%2B1.21.1.jar",
+      "sha512": "61603c3525bec78d3b0cd3627c48060284fd3ca80738d97d8cfbb63bad52fb470442895fcf375330b602a648f12f1e68f5fecdfb5e8de0dc664be9147a7f9cf1",
+      "sha1": "7986b5c0c44361678a300d5d665f980c95ea49f1",
+      "size": 1243224,
+      "source": {
+        "type": "modrinth",
+        "project_id": "uIOfYdnw",
+        "version_id": "3qkeljhq"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/neruina-3.3.5+1.21.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/1s5x833P/versions/6UWn8dxD/neruina-3.3.5%2B1.21.1-fabric.jar",
       "sha512": "cfb2f390b83a86187e165935c27fa1241cb5d1dd167743861bf6d209cf183835312909b1c8cf99ef57156e53beca8f48da2df945ab0bdd10f549888bb1e85d1d",
@@ -11555,6 +11633,19 @@
         "type": "modrinth",
         "project_id": "yM94ont6",
         "version_id": "gR0LY1dB"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/oceansdelight-fdrf-fabric-1.0.3-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/KXsDdyGk/oceansdelight-fdrf-fabric-1.0.3-1.21.1.jar",
+      "sha512": "ab03e4aac973d3bed85bc5bc654d8b5cf96a160b90887535b90d6b58c2c249de0e674b7823da04cd117595f2041228bb7845e4936010d57c2d2eaa8af7ea8e05",
+      "sha1": "949e5bad3fbd2d3f3e1ff1b5ec4c4dfff7e02622",
+      "size": 98824,
+      "source": {
+        "type": "modrinth",
+        "project_id": "DGiq4ZSW",
+        "version_id": "KXsDdyGk"
       },
       "side": "both"
     },
