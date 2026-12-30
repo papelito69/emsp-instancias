@@ -1,6 +1,21 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Cobblemon-Trainer-Pass/quests.json.pw.toml"
+hash = "196c397da8ddbdf731368444334a79206206b6d7937327ce069419119a86d660"
+metafile = true
+
+[[files]]
+file = "config/Cobblemon-Trainer-Pass/rewards.json.pw.toml"
+hash = "5156c0f24916b53b73623b081400e5b3feb10fa632a01dadec00a30fe20b1007"
+metafile = true
+
+[[files]]
+file = "config/Cobblemon-Trainer-Pass/settings.json.pw.toml"
+hash = "3f33a91d982f2e28b71576fc07d7025945254948bea10c526b45ec0b0a08ee4a"
+metafile = true
+
+[[files]]
 file = "config/LegendaryMonuments/config.json.pw.toml"
 hash = "5ee9051441f23f06b2fd77321987640084129162c940331747ab768ed3473206"
 metafile = true
@@ -86,6 +101,11 @@ hash = "f41cbb6e87d4f64cbaf14b46bf7cee2b0353e96d1e255b762c844f9c92b6abeb"
 metafile = true
 
 [[files]]
+file = "config/arcadecraft.json.pw.toml"
+hash = "115d1cdf9d24b43df9f546ae008c3e5d2acaacdeae4464b8591b7110994def36"
+metafile = true
+
+[[files]]
 file = "config/asymmetricbattles-common.yaml.pw.toml"
 hash = "b1c3bf943a5c45a767b2ea685631383bc20f1527c4b9c30d65660d5042820367"
 metafile = true
@@ -93,6 +113,16 @@ metafile = true
 [[files]]
 file = "config/badoptimizations.txt.pw.toml"
 hash = "44692a092e9543cb976f580bbed127b9db6cd8d00366186019b5c0bc683856cf"
+metafile = true
+
+[[files]]
+file = "config/bakery.json.pw.toml"
+hash = "e952a48caf5f430c1fa0a7ce9773a213be3e173423d3c7be0df6958f18891677"
+metafile = true
+
+[[files]]
+file = "config/battlepass/settings.toml.pw.toml"
+hash = "2bbea9c175ffe3bf664a62bffbc0c6cbf591e7ee75e3c421ea1d315b98a186c4"
 metafile = true
 
 [[files]]
@@ -226,6 +256,11 @@ hash = "0787b336372583c66fd8e680217d30983ffe12f6a3b04f5a8ed08fd5fe2db192"
 metafile = true
 
 [[files]]
+file = "config/casino_roulette.json.pw.toml"
+hash = "1a6e402267a32aed18c307651573a037f703e86a6a67c667174d9750fcc4aba1"
+metafile = true
+
+[[files]]
 file = "config/casinorocket/casino_chips_config.json.pw.toml"
 hash = "50086dc85ec8562483e7dbf595f165fe5454f3cab388dd1401754ddc3d0f86e6"
 metafile = true
@@ -331,6 +366,11 @@ hash = "d4b2ec76e8ee2038a96d298f0d8999642631fe0a89f0f1350152bde47708ff7b"
 metafile = true
 
 [[files]]
+file = "config/cobblemon-cards-species-rarity.json.pw.toml"
+hash = "e690a807e3e2452e23b989112e4cbae695aa7625df00f34caba71c2cd5f33004"
+metafile = true
+
+[[files]]
 file = "config/cobblemon-cards.json.pw.toml"
 hash = "a23a9e7f223ed0af085256d45a20fc9df810f609d6b6cd4d37fdba7def0409e0"
 metafile = true
@@ -411,8 +451,23 @@ hash = "3007fb8e120e79a1c83541bdbc82d7752c5618c0d1b72adbb42c7a9965157a29"
 metafile = true
 
 [[files]]
+file = "config/cobblemon_hug-client.json.pw.toml"
+hash = "3f5c73c9ec6edc6b892f89b4f3e29507f4de7e7e3d8303e0374e78da0634da9c"
+metafile = true
+
+[[files]]
+file = "config/cobblemon_hug.json.pw.toml"
+hash = "2adb3c829b81aedfd5e82647df6ad835d9bad83511006fb70a01f5d150c88a16"
+metafile = true
+
+[[files]]
 file = "config/cobblemon_incubator.json.pw.toml"
 hash = "08b93d040b1923bf4c29f128540294518b452958e330d6c58d5bf017ddb5b5a1"
+metafile = true
+
+[[files]]
+file = "config/cobblemon_leaderboards-server.properties.pw.toml"
+hash = "75589ad9de98e3014472a264cb3c8ec98a700a615703cac2742750d9d1d4342a"
 metafile = true
 
 [[files]]
@@ -426,8 +481,18 @@ hash = "78075af98a4b395ae11f0794fa4ad5bb2c2e109f04c76f4ace2ba4fe2c51a70e"
 metafile = true
 
 [[files]]
+file = "config/cobblemon_pokestops/client.toml.pw.toml"
+hash = "75990e0645b8654dfe56e02f6405a6518a972e1b9867964f10eb34f360f1aeb5"
+metafile = true
+
+[[files]]
 file = "config/cobblemon_pokestops/common.toml.pw.toml"
 hash = "7b4c3b7df99124cfe3ab1401f0155a43ddedcb08f7d78dd376773f390f94714d"
+metafile = true
+
+[[files]]
+file = "config/cobblemon_pokestops/startup.toml.pw.toml"
+hash = "212175c30bba3de7b3f9ef66e48fabc91bd739bfb930a2ff995dd312ef81bcd6"
 metafile = true
 
 [[files]]
@@ -493,6 +558,11 @@ metafile = true
 [[files]]
 file = "config/cobblemonminigames/shop/mega_showdown.yml.pw.toml"
 hash = "cbde6dc2da678168928392d6be11890212d72e0574ebaf56dc1cfd0fafa89ec8"
+metafile = true
+
+[[files]]
+file = "config/cobblemonminimaprenders.json.pw.toml"
+hash = "7055047d6b86c59532b2282ea6b078c7f13d8be62ef405b6fce5625da9108e76"
 metafile = true
 
 [[files]]
@@ -646,6 +716,21 @@ hash = "997c42cfdebd3283e80fb182925291bc949389b77ed39b3c84e89f9541b0e4c0"
 metafile = true
 
 [[files]]
+file = "config/cosmeticarmorreworked-client.json.pw.toml"
+hash = "bbdc0f5df652ef957f5a3c1f5964842c840abcd767d7a24798aca47a33bbbe97"
+metafile = true
+
+[[files]]
+file = "config/cosmeticarmorreworked-common.json.pw.toml"
+hash = "8b2def80f9a765efe261907ed08fb56fac594b94bd6732392afd0760bd41e78e"
+metafile = true
+
+[[files]]
+file = "config/crazyphone-client.properties.pw.toml"
+hash = "db6f10726d3c0d6f81850c427816c9e4ce9ed2b68fed4db1b862d9b510fa4d4a"
+metafile = true
+
+[[files]]
 file = "config/creativecore-client.json.pw.toml"
 hash = "bc11d172beca6e4f3b3ea2cc03ef00312397985eda3743a5378d94e5f2517215"
 metafile = true
@@ -696,6 +781,11 @@ hash = "9a558b1cd56593700595bbcb000f2f4d1bd904a80aed98c523085a576eb2e181"
 metafile = true
 
 [[files]]
+file = "config/definitiva-ajustes.txt.pw.toml"
+hash = "9fd207c8df55f10276263d700427ef99c1968027c87ba0f12c5415d651201c48"
+metafile = true
+
+[[files]]
 file = "config/droploottables.json.pw.toml"
 hash = "2309b3aebabcdacb810fae87b4938f6ef9709b0ca5185c15939f1208bbc99ae8"
 metafile = true
@@ -718,6 +808,11 @@ metafile = true
 [[files]]
 file = "config/emotecraft_emote_map.json.pw.toml"
 hash = "9c78efeb8263fbed2f53483ae981490e14e9fedb262c16ecec7dedbb175cd0ec"
+metafile = true
+
+[[files]]
+file = "config/ends_delight-common.json.pw.toml"
+hash = "13babf96acb6022680fb8f8a4c5e314d8e412f175e00f78e8e95230c1bfe42d3"
 metafile = true
 
 [[files]]
@@ -761,8 +856,28 @@ hash = "d931af07d24429f2c526b34e15f18bc088eefbf9b46fba04257b27b5cbdea669"
 metafile = true
 
 [[files]]
+file = "config/exposure-client.toml.pw.toml"
+hash = "4585762877e388d3ec8cbe704d5288e4a81d63e74fc8c5bc00865451d8925583"
+metafile = true
+
+[[files]]
+file = "config/exposure-common.toml.pw.toml"
+hash = "95ddf6fe8eca16c733a10f019503b69a89e0810e4663da2a746059467d8be79e"
+metafile = true
+
+[[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "f95ab051047defbf6c2c8113b8bb970e125f8d5356e5cd9f1a6bdeade8e4c01a"
+hash = "12b4140d869b8956a8fbd650c2f7cebb0e311499b9877b7d894dec7b2b0b1c78"
+metafile = true
+
+[[files]]
+file = "config/farm_and_charm.json.pw.toml"
+hash = "ca7eb0455f38353802902726aade2f775280a08bcec11de703232c5045ecba7d"
+metafile = true
+
+[[files]]
+file = "config/farmersdelight-client.json.pw.toml"
+hash = "0dbb14040a71ed9bcdf108ce87af8e206c9bc490b95eef0e54548963006bec75"
 metafile = true
 
 [[files]]
@@ -803,6 +918,11 @@ metafile = true
 [[files]]
 file = "config/forgivingvoid-common.toml.pw.toml"
 hash = "1600425ce0797ae6a0a700a34cb321007623a37fb8bcbfa16cefffff44b6b691"
+metafile = true
+
+[[files]]
+file = "config/foundation.json.pw.toml"
+hash = "3a5d52e70d7ebe93a0d6e471bd2a622491ce80ed959d771250c5beddea0860df"
 metafile = true
 
 [[files]]
@@ -3656,13 +3776,28 @@ hash = "588d8ba0efb7cd5b1ea6390e3a6f0e20b47d07c50f3cea00819557f52517bcda"
 metafile = true
 
 [[files]]
+file = "config/herbalbrews.json.pw.toml"
+hash = "d13dbaa7639cf43aa5be805835b7979ded4160578de5be292066e492796664b4"
+metafile = true
+
+[[files]]
 file = "config/immediatelyfast.json.pw.toml"
 hash = "ed7b57b3450b2e1c8f8781a1df5dfff30417180e5f5863bb8b0a40be5c0f7aa3"
 metafile = true
 
 [[files]]
+file = "config/immersive_melodies.json.pw.toml"
+hash = "cdf75dbbcb9557bb5767ef47c66b40da62cfb48f72d9151c82651de0c468586b"
+metafile = true
+
+[[files]]
 file = "config/interactic.json5.pw.toml"
 hash = "837d79f60b9429be55485ed1392f4b70c7adfe312ece4831c987786505b3a1d3"
+metafile = true
+
+[[files]]
+file = "config/inventoryprofilesnext/209.102.251.77&9080/villager-trading-config-v2.json.pw.toml"
+hash = "45386f66b8ffc747f0e65a196991d948567b8f2b92d00f9c3277b844655ecc53"
 metafile = true
 
 [[files]]
@@ -3721,6 +3856,11 @@ hash = "41a9edd808b3a8063265167905dd126ab41725efd72c02e102f40c6faecbdddf"
 metafile = true
 
 [[files]]
+file = "config/itemborders.toml.pw.toml"
+hash = "9c3aafbeeee4cd0ce49df9adafbc8ff4750a7e5f79808824f40df5e345838f60"
+metafile = true
+
+[[files]]
 file = "config/jade/hide-blocks.json.pw.toml"
 hash = "3099231881c4defa74c5e8d2c285194a2c426dd028bd1536c302b807328d01d1"
 metafile = true
@@ -3737,22 +3877,27 @@ metafile = true
 
 [[files]]
 file = "config/jade/plugins.json.pw.toml"
-hash = "3a4fbaa4818f13a5ea2ba46864f55e4dc5401499ca87d99b07ffda5cbc00748c"
+hash = "fe13704afb8168b47b8bd60853a5b9dfc584fa5e3f96fd2022f1be25247029e0"
 metafile = true
 
 [[files]]
 file = "config/jade/sort-order.json.pw.toml"
-hash = "f3e450d6ccd229b5ef3d1b250b40eb420dbd849534d3f814fbadefa2a6ae2a73"
+hash = "ddd51aa7dd4e8784cd8de8b266817c0ead1d8a3b7013364e7d55680bb4b68cec"
 metafile = true
 
 [[files]]
 file = "config/jade/usernamecache.json.pw.toml"
-hash = "3c4d281890429a55455d524d333dd8c07a4fc5d9364751a878d4d4a8a34f3a40"
+hash = "c1bdf3676302430a40d2667646b028391cc60f0bac234aed831a6a2170b386fd"
 metafile = true
 
 [[files]]
 file = "config/lambdynlights.toml.pw.toml"
 hash = "f7090c11eb785671febe29cb2d9ae4b561fcfb9c8a20ee7e9ce348e3bfc9fa07"
+metafile = true
+
+[[files]]
+file = "config/legendarytooltips.toml.pw.toml"
+hash = "9690d11c92efc40ce865a20c0a4e34cca33c5e9aee622bf50b0f3c10b886122a"
 metafile = true
 
 [[files]]
@@ -3768,6 +3913,11 @@ metafile = true
 [[files]]
 file = "config/lithostitched.json.pw.toml"
 hash = "f96281fa3252fcabe29b65f8031532cb6edfe72edb61952639c5b0add74fb55f"
+metafile = true
+
+[[files]]
+file = "config/lootr.json.pw.toml"
+hash = "70f0506028f7f2660b7a9952e8d5d6909318a4eb73f33c9f67914ff41dbf11e1"
 metafile = true
 
 [[files]]
@@ -3811,6 +3961,11 @@ hash = "86b548d78441bf202e9fcaa50d0f138132116d9f3482b203a64e1da95f9b9489"
 metafile = true
 
 [[files]]
+file = "config/mynethersdelight.toml.pw.toml"
+hash = "8e541bdd124f624ffda984642639dca92fed544780b881d25e00f672cea1f59e"
+metafile = true
+
+[[files]]
 file = "config/neruina.json5.pw.toml"
 hash = "69b4efcb3bdce62ed57d83c121cc97833afe9da073f9b0626f7446d6c7e38078"
 metafile = true
@@ -3841,8 +3996,23 @@ hash = "0cf8776f98a35a8a35bbaff9b7852f3beb3571886cd893d88317cc4bfdc46334"
 metafile = true
 
 [[files]]
+file = "config/oritech-client.toml.pw.toml"
+hash = "fce29f924815db936b6a28db22339db3805b7a76de03ffbdcbd3a0d04e4c8af2"
+metafile = true
+
+[[files]]
+file = "config/oritech-common.toml.pw.toml"
+hash = "40566162788b750fc5f3276ee6579815ff5ead6bcd5ec6ae6c3b312a506b15e8"
+metafile = true
+
+[[files]]
+file = "config/oritech-startup.toml.pw.toml"
+hash = "4ff997dc03c81387993a7358baa9977d5b7d7b3196d3d210991d47bb04106700"
+metafile = true
+
+[[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "c1ad15e0cd9a20ecb585eac56738c4f9d8af35c81fd2481dd368b30e8fc8b04e"
+hash = "f2c3fa32a8fcee7e07a62db6bba911d1c481583c79b614ff65eea3d5ae7827f0"
 metafile = true
 
 [[files]]
@@ -3881,6 +4051,11 @@ hash = "83580b8efece1bafe25eccf54c9266f599ba09c377ab351678a9220977ce3fd0"
 metafile = true
 
 [[files]]
+file = "config/patapoke.json.pw.toml"
+hash = "cad2394ded1774b176fa533820471c68e42851acd421f5c02745a92f571500fe"
+metafile = true
+
+[[files]]
 file = "config/pickupnotifier/pickupnotifier-client.toml.pw.toml"
 hash = "979828c0753fd93c7186a2da2ae3d539abb849a6b9fe1d024e633bba10995181"
 metafile = true
@@ -3913,6 +4088,11 @@ metafile = true
 [[files]]
 file = "config/pokemon_fly_transitions/pokemon_fly_transitions-server.json.pw.toml"
 hash = "a1ece07d966d40a5350340fd4c710f987c041b3eb6d1603f625f53c5ae6a9374"
+metafile = true
+
+[[files]]
+file = "config/radiofm-client.toml.pw.toml"
+hash = "cd93a793f6355a85b286aa8dbbbf80a7990b4f82bf3472598b747a203e8232db"
 metafile = true
 
 [[files]]
@@ -3962,12 +4142,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "4d68a93edf22a339d8a9e9f3246fc9c0d123b9e44bffe00fa969646974cb8aa1"
+hash = "74de4e20e4be0f1dcc29ffcbb848487ce071df30596e8e3188295fdd129325db"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "d1dde705e40ade4d66b4031be569b8ffb0be0f276cc621ca9388404e7483c2b5"
+hash = "baf35518da3aef76146630825380910e8b3924b20bbe7b112959fc4e4258e487"
 metafile = true
 
 [[files]]
@@ -4017,7 +4197,7 @@ metafile = true
 
 [[files]]
 file = "config/sodium-fingerprint.json.pw.toml"
-hash = "8586e0fbf1f10ed6ff49cea3428412348480210771c7a514a4237cae75f7a902"
+hash = "a32c5196ec6de5cf20c778641dfc4da52976c4d30bf034ceb8ae845f49a1abe8"
 metafile = true
 
 [[files]]
@@ -4068,6 +4248,11 @@ metafile = true
 [[files]]
 file = "config/spawn_notification.json.pw.toml"
 hash = "9424c0cb7651f017a9490d253d35dd858782acaff7e270584d0fa264c24e23c2"
+metafile = true
+
+[[files]]
+file = "config/talkingheads.json5.pw.toml"
+hash = "16ccb95b41b5bc5025de78f543fab3f5f0240cc80abd0da3a2ebc667ba0286de"
 metafile = true
 
 [[files]]
@@ -4263,6 +4448,36 @@ metafile = true
 [[files]]
 file = "config/visuality.json.pw.toml"
 hash = "458b815d39db2572c12aecd16a849d3d661837ea6c3d477499f6751c9c11d177"
+metafile = true
+
+[[files]]
+file = "config/voicechat/category-volumes.properties.pw.toml"
+hash = "7c5c3cc9ef03b202411cc01ed8c5101e207ca221ced5c9a1b1525e8b3d94112e"
+metafile = true
+
+[[files]]
+file = "config/voicechat/player-volumes.properties.pw.toml"
+hash = "9c8899f203166414bec1d46145761ec0d5f1b16269d2ca0a31f1c08073eccc2d"
+metafile = true
+
+[[files]]
+file = "config/voicechat/translations.properties.pw.toml"
+hash = "1ed6ed004e246094dd10e8144bd0e39d7102207c0c73a48ce2a2415b8c35450d"
+metafile = true
+
+[[files]]
+file = "config/voicechat/username-cache.json.pw.toml"
+hash = "98b34e18e6c87370f0c150e055bbf4f3ffd10fa1131b0a4997f1d27fd67fcb66"
+metafile = true
+
+[[files]]
+file = "config/voicechat/voicechat-client.properties.pw.toml"
+hash = "7c86358c798ab7c9d42dccbcfdadbe2cdf35878f538f4bf9d04f72064c28aa36"
+metafile = true
+
+[[files]]
+file = "config/voicechat/voicechat-server.properties.pw.toml"
+hash = "303a9f6edb90c49b51538b5377f4b8c1208cb7184ceba33018a9cc717d121474"
 metafile = true
 
 [[files]]
@@ -5928,4 +6143,19 @@ metafile = true
 [[files]]
 file = "resourcepacks/zz-Cobblemon-EMSP-Edition.zip.pw.toml"
 hash = "5019b24d168617f03186e662d074745ce12648034461e529dcf6134a8196ee92"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.10.1.zip.pw.toml"
+hash = "534ab08b24beb5c58903e1067ff32d5051a60a42556855f55d31bb487f2d27c6"
+metafile = true
+
+[[files]]
+file = "shaderpacks/MakeUp-UltraFast-9.6b.zip.pw.toml"
+hash = "5fd4a6cd42561779826f36ce6454a507c13e9243e770a68651713f336daef0a9"
+metafile = true
+
+[[files]]
+file = "shaderpacks/Mellow-v3.5.1.zip.pw.toml"
+hash = "5f2d48efcf36a96e8fdca755a4db7305d9af578a0ec98a3f03af685bc32b52a3"
 metafile = true

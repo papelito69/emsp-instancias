@@ -1,0 +1,8 @@
+name = "quests.json"
+filename = "quests.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/cb509e72a372e7c7-quests.json"
+hash-format = "sha1"
+hash = "cb509e72a372e7c7a84646a8173bdce8ed716d36"

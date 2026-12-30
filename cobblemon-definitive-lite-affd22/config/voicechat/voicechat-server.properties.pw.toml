@@ -1,0 +1,8 @@
+name = "voicechat-server.properties"
+filename = "voicechat-server.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/7d34c5f1eea97f0f-voicechat-server.properties"
+hash-format = "sha1"
+hash = "7d34c5f1eea97f0f867a67963f77ae2dbfc25c4c"

@@ -1,0 +1,8 @@
+name = "cobblemonminimaprenders.json"
+filename = "cobblemonminimaprenders.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9432e929dff4ec80-cobblemonminimaprenders.json"
+hash-format = "sha1"
+hash = "9432e929dff4ec8003ffa05c26954d2347cf1bf0"

@@ -1,0 +1,8 @@
+name = "cobblemon-cards-species-rarity.json"
+filename = "cobblemon-cards-species-rarity.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4d7ee8857bf531bc-cobblemon-cards-species-rarity.json"
+hash-format = "sha1"
+hash = "4d7ee8857bf531bc818a566cd66acc3523b2c3e1"

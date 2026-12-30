@@ -1,0 +1,8 @@
+name = "cobblemon_hug.json"
+filename = "cobblemon_hug.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/126cdc8ebf5de372-cobblemon_hug.json"
+hash-format = "sha1"
+hash = "126cdc8ebf5de37264db1b779aaed6132947149a"

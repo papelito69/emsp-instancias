@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon EMSP Edition - Lite",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -13,6 +13,36 @@
   "update_url": "https://raw.githubusercontent.com/papelito69/emsp-instancias/main/cobblemon-definitive-lite-affd22.json",
   "server": "209.102.251.77:9080",
   "files": [
+    {
+      "path": "config/Cobblemon-Trainer-Pass/quests.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/cb509e72a372e7c7-quests.json",
+      "sha1": "cb509e72a372e7c7a84646a8173bdce8ed716d36",
+      "size": 17953,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/Cobblemon-Trainer-Pass/rewards.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/92effb98ddeae9c8-rewards.json",
+      "sha1": "92effb98ddeae9c8b5e8c4d3ed9d58965d2afa1d",
+      "size": 31947,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/Cobblemon-Trainer-Pass/settings.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/76ad79f8e91fc075-settings.json",
+      "sha1": "76ad79f8e91fc075ff883b2eee1eeb896c60e0ef",
+      "size": 1326,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
     {
       "path": "config/LegendaryMonuments/config.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9515e64e367a4ef3-config.json",
@@ -184,6 +214,16 @@
       "side": "both"
     },
     {
+      "path": "config/arcadecraft.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4d8632068f499fe0-arcadecraft.json",
+      "sha1": "4d8632068f499fe02ffbd564613ce2a7dd39c40f",
+      "size": 406,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/asymmetricbattles-common.yaml",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ff01f9182b4e426c-asymmetricbattles-common.yaml",
       "sha1": "ff01f9182b4e426c045b2ff49af1c4f6988a25c6",
@@ -198,6 +238,26 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9d854dd9d0ad9270-badoptimizations.txt",
       "sha1": "9d854dd9d0ad9270a66195599c8ac650852b2bfb",
       "size": 3540,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/bakery.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/8d50b0683ec2324f-bakery.json",
+      "sha1": "8d50b0683ec2324f4663a5e954e359a280ee23d0",
+      "size": 4742,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/battlepass/settings.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c78d4480698eeebc-settings.toml",
+      "sha1": "c78d4480698eeebc100a8fbfe82b27b1f1c7b802",
+      "size": 709,
       "source": {
         "type": "url"
       },
@@ -464,6 +524,16 @@
       "side": "both"
     },
     {
+      "path": "config/casino_roulette.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f10a1a96e6328efd-casino_roulette.json",
+      "sha1": "f10a1a96e6328efda6b58e315d0681c7500ad440",
+      "size": 489,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/casinorocket/casino_chips_config.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/b098a2927b557bbe-casino_chips_config.json",
       "sha1": "b098a2927b557bbefc452b6ed7835165d2e5a01e",
@@ -674,6 +744,16 @@
       "side": "both"
     },
     {
+      "path": "config/cobblemon-cards-species-rarity.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4d7ee8857bf531bc-cobblemon-cards-species-rarity.json",
+      "sha1": "4d7ee8857bf531bc818a566cd66acc3523b2c3e1",
+      "size": 1180,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/cobblemon-cards.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/43d534afb500a15f-cobblemon-cards.json",
       "sha1": "43d534afb500a15fb739855782ce4634f98dc113",
@@ -834,10 +914,40 @@
       "side": "both"
     },
     {
+      "path": "config/cobblemon_hug-client.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d6d6ffa48a697f9d-cobblemon_hug-client.json",
+      "sha1": "d6d6ffa48a697f9d5dbb40b514c9e0541755a13f",
+      "size": 217,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/cobblemon_hug.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/126cdc8ebf5de372-cobblemon_hug.json",
+      "sha1": "126cdc8ebf5de37264db1b779aaed6132947149a",
+      "size": 26141,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/cobblemon_incubator.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/fcb2a1e49cd384c2-cobblemon_incubator.json",
       "sha1": "fcb2a1e49cd384c266355af2a683c11883929c43",
       "size": 749,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/cobblemon_leaderboards-server.properties",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/af879fc324993f0a-cobblemon_leaderboards-server.properties",
+      "sha1": "af879fc324993f0a5fa4221de198d51a0fd239af",
+      "size": 542,
       "source": {
         "type": "url"
       },
@@ -864,10 +974,30 @@
       "side": "both"
     },
     {
+      "path": "config/cobblemon_pokestops/client.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/7d1a30e8f7319e47-client.toml",
+      "sha1": "7d1a30e8f7319e4738613288bc59de5111d975b2",
+      "size": 325,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/cobblemon_pokestops/common.toml",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9a8c845caf5671fd-common.toml",
       "sha1": "9a8c845caf5671fd87d8fc2eec4d8acabaeda9a0",
       "size": 1591,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/cobblemon_pokestops/startup.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/cf8995612d59b58a-startup.toml",
+      "sha1": "cf8995612d59b58aeac4f0186a2b66ba4641735a",
+      "size": 138,
       "source": {
         "type": "url"
       },
@@ -998,6 +1128,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/dbfa849e476f1812-mega_showdown.yml",
       "sha1": "dbfa849e476f1812b74532f546efaea0f7ffccf5",
       "size": 26539,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/cobblemonminimaprenders.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9432e929dff4ec80-cobblemonminimaprenders.json",
+      "sha1": "9432e929dff4ec8003ffa05c26954d2347cf1bf0",
+      "size": 228,
       "source": {
         "type": "url"
       },
@@ -1304,6 +1444,36 @@
       "side": "both"
     },
     {
+      "path": "config/cosmeticarmorreworked-client.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/be92b2679e7364ff-cosmeticarmorreworked-client.json",
+      "sha1": "be92b2679e7364ffc0efb215228a5a27d5a354a9",
+      "size": 370,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/cosmeticarmorreworked-common.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/fdc5161da913741f-cosmeticarmorreworked-common.json",
+      "sha1": "fdc5161da913741f26194e11f60b6df375889554",
+      "size": 118,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/crazyphone-client.properties",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e78805bd4f094f00-crazyphone-client.properties",
+      "sha1": "e78805bd4f094f008b2c53c0f5283f22027781db",
+      "size": 1161,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/creativecore-client.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/2ac12a74fc6c40a6-creativecore-client.json",
       "sha1": "2ac12a74fc6c40a697dfeb4ee9eda22e9241a6b7",
@@ -1404,6 +1574,16 @@
       "side": "both"
     },
     {
+      "path": "config/definitiva-ajustes.txt",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a814ef7ece7e2801-definitiva-ajustes.txt",
+      "sha1": "a814ef7ece7e2801af909b0496ec84b74692f2c1",
+      "size": 98,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/droploottables.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e14ffcfd1a6b8ddf-droploottables.json",
       "sha1": "e14ffcfd1a6b8ddfb9cac1af354574b22eabf626",
@@ -1448,6 +1628,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/be63473ca7f8286a-emotecraft_emote_map.json",
       "sha1": "be63473ca7f8286a8827f2e151fff6ce4016ff4d",
       "size": 117,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/ends_delight-common.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f831e093b410714c-ends_delight-common.json",
+      "sha1": "f831e093b410714c8747bb413e1e1f2c711bbc25",
+      "size": 420,
       "source": {
         "type": "url"
       },
@@ -1534,10 +1724,50 @@
       "side": "both"
     },
     {
+      "path": "config/exposure-client.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a1b57ef8f2fcee55-exposure-client.toml",
+      "sha1": "a1b57ef8f2fcee55c0e91ba9114d555c80fe034e",
+      "size": 7717,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/exposure-common.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/80459d7cb71ad169-exposure-common.toml",
+      "sha1": "80459d7cb71ad169906fd8b3b1b4ba26ea527f2b",
+      "size": 351,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/fabric/indigo-renderer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/63c00d08c7f4447a-indigo-renderer.properties",
-      "sha1": "63c00d08c7f4447abaf168bde1f4b80b3b78cc44",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ddf6834e60a8ac31-indigo-renderer.properties",
+      "sha1": "ddf6834e60a8ac310ae2e8392289d93dd8b220ff",
       "size": 290,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/farm_and_charm.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e3a76fab7aeee63c-farm_and_charm.json",
+      "sha1": "e3a76fab7aeee63c288e7e8da1c82325d4fa9f0d",
+      "size": 4074,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/farmersdelight-client.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/81a433049ebea128-farmersdelight-client.json",
+      "sha1": "81a433049ebea128d4362d25321621c7572ac6d5",
+      "size": 281,
       "source": {
         "type": "url"
       },
@@ -1618,6 +1848,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ffe4606c57365090-forgivingvoid-common.toml",
       "sha1": "ffe4606c57365090a90b6809ffdfc1d34ac3f91b",
       "size": 2167,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/foundation.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/61574834dcaafeaf-foundation.json",
+      "sha1": "61574834dcaafeaf21edde0b3780769722761fa8",
+      "size": 1172,
       "source": {
         "type": "url"
       },
@@ -7324,6 +7564,16 @@
       "side": "both"
     },
     {
+      "path": "config/herbalbrews.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/34d89ab28d98621e-herbalbrews.json",
+      "sha1": "34d89ab28d98621e27feed0aa193ba416390672f",
+      "size": 290,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/immediatelyfast.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9005fdfb4eeaa64c-immediatelyfast.json",
       "sha1": "9005fdfb4eeaa64cf158b244b263aa5347d03db0",
@@ -7334,10 +7584,30 @@
       "side": "both"
     },
     {
+      "path": "config/immersive_melodies.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d804db2f8591c51e-immersive_melodies.json",
+      "sha1": "d804db2f8591c51e4929e88895154f0f17dd8b9e",
+      "size": 1209,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/interactic.json5",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ef3e4268a64a9f6a-interactic.json5",
       "sha1": "ef3e4268a64a9f6a3c5db3c57cbc68f09ccaa928",
       "size": 1021,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/inventoryprofilesnext/209.102.251.77&9080/villager-trading-config-v2.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e2593acfcb9d84fa-villager-trading-config-v2.json",
+      "sha1": "e2593acfcb9d84fa2c050b145242d28cc28fb25f",
+      "size": 1177,
       "source": {
         "type": "url"
       },
@@ -7454,6 +7724,16 @@
       "side": "both"
     },
     {
+      "path": "config/itemborders.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c1080641edd3817a-itemborders.toml",
+      "sha1": "c1080641edd3817a60afb070ff8a216135d1e3bd",
+      "size": 4709,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/jade/hide-blocks.json",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a503776a467ca75d-hide-blocks.json",
       "sha1": "a503776a467ca75d97916f99bf665dbf64a521a9",
@@ -7485,9 +7765,9 @@
     },
     {
       "path": "config/jade/plugins.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/80702a024d7f2825-plugins.json",
-      "sha1": "80702a024d7f282572eeabb418684fd9f3ec45a0",
-      "size": 2423,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ce7e9fc8a306fe57-plugins.json",
+      "sha1": "ce7e9fc8a306fe57b882b8cc97cd7e1cc6e073e1",
+      "size": 2633,
       "source": {
         "type": "url"
       },
@@ -7495,9 +7775,9 @@
     },
     {
       "path": "config/jade/sort-order.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ed143a343a53553b-sort-order.json",
-      "sha1": "ed143a343a53553bf23a05046713ceb74e167f22",
-      "size": 2435,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/540dab59ea757dad-sort-order.json",
+      "sha1": "540dab59ea757dad26aaa49321b215fe11debb4d",
+      "size": 2631,
       "source": {
         "type": "url"
       },
@@ -7505,9 +7785,9 @@
     },
     {
       "path": "config/jade/usernamecache.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e291b5ff2964ae18-usernamecache.json",
-      "sha1": "e291b5ff2964ae181a9805dbfe88407b9136ee22",
-      "size": 113,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/19366e696138dd67-usernamecache.json",
+      "sha1": "19366e696138dd67700435198248b9f569305055",
+      "size": 172,
       "source": {
         "type": "url"
       },
@@ -7518,6 +7798,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f1802304ca2baab1-lambdynlights.toml",
       "sha1": "f1802304ca2baab1cf4018c25267c203846fe7c2",
       "size": 1448,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/legendarytooltips.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/98746028e4aed738-legendarytooltips.toml",
+      "sha1": "98746028e4aed7385c9e5ae7c9254398d1d44da3",
+      "size": 9259,
       "source": {
         "type": "url"
       },
@@ -7548,6 +7838,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9ae03c2dafdba47d-lithostitched.json",
       "sha1": "9ae03c2dafdba47d9518aae1865d20e5abadbe03",
       "size": 273,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/lootr.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c3e9f609eb4c0637-lootr.json",
+      "sha1": "c3e9f609eb4c0637b5c56c81af568eb6cc5c59e9",
+      "size": 2008,
       "source": {
         "type": "url"
       },
@@ -7634,6 +7934,16 @@
       "side": "both"
     },
     {
+      "path": "config/mynethersdelight.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/90ea8d3334f6ed4f-mynethersdelight.toml",
+      "sha1": "90ea8d3334f6ed4f245f72aa05925be88f31a074",
+      "size": 1938,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/neruina.json5",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/63e3b795d076798a-neruina.json5",
       "sha1": "63e3b795d076798a22ab3d735e32d990e106db68",
@@ -7694,9 +8004,39 @@
       "side": "both"
     },
     {
+      "path": "config/oritech-client.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e39cbae3e3db7222-oritech-client.toml",
+      "sha1": "e39cbae3e3db7222f4c385eeaa33aa1c84c96042",
+      "size": 461,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/oritech-common.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/031c7d587e8c391b-oritech-common.toml",
+      "sha1": "031c7d587e8c391bbc1af47c4aad16a019e6cb9f",
+      "size": 15654,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/oritech-startup.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d5b34d71fc13fa91-oritech-startup.toml",
+      "sha1": "d5b34d71fc13fa91a2f6ed74a1f0a69f95f52a3b",
+      "size": 4267,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/packetfixer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/5b3577a6583f7375-packetfixer.properties",
-      "sha1": "5b3577a6583f7375ba63a7c1fa8fb7fb736762c1",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/8884b01c131ee8c4-packetfixer.properties",
+      "sha1": "8884b01c131ee8c4c73665925ebe1a6fd280dd33",
       "size": 488,
       "source": {
         "type": "url"
@@ -7774,6 +8114,16 @@
       "side": "both"
     },
     {
+      "path": "config/patapoke.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e3dbb73b70d6f6ec-patapoke.json",
+      "sha1": "e3dbb73b70d6f6ec32b6679364c4cd3953c2d715",
+      "size": 86,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "config/pickupnotifier/pickupnotifier-client.toml",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/1a80bb90b03f6192-pickupnotifier-client.toml",
       "sha1": "1a80bb90b03f619279ec3542bae614085475a5ed",
@@ -7838,6 +8188,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/653324833796d50a-pokemon_fly_transitions-server.json",
       "sha1": "653324833796d50a32f5c46c5597b42aa336494c",
       "size": 998,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/radiofm-client.toml",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/b6753f1b905d3ef3-radiofm-client.toml",
+      "sha1": "b6753f1b905d3ef3c72250282efe2893d6ba6559",
+      "size": 196,
       "source": {
         "type": "url"
       },
@@ -7935,8 +8295,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/991a0e4245b77868-pinyin.properties",
-      "sha1": "991a0e4245b778689695e51a8fc258b6dc5c0e02",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/2fde6ce001cf4d5e-pinyin.properties",
+      "sha1": "2fde6ce001cf4d5e19a9fc1027d738c91d60d4c9",
       "size": 48,
       "source": {
         "type": "url"
@@ -7945,8 +8305,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4621cc0dd3fb1d8f-pinyin_double.properties",
-      "sha1": "4621cc0dd3fb1d8f53198598c0c41504d6b7d8c4",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ffbd230b6f9844a1-pinyin_double.properties",
+      "sha1": "ffbd230b6f9844a1f3a1fcf94cc1040acb06ee0e",
       "size": 73,
       "source": {
         "type": "url"
@@ -8045,8 +8405,8 @@
     },
     {
       "path": "config/sodium-fingerprint.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d4c8b0baf089b4c3-sodium-fingerprint.json",
-      "sha1": "d4c8b0baf089b4c3bce2496ca158b54c7668173a",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4a1db5b9d0eabe17-sodium-fingerprint.json",
+      "sha1": "4a1db5b9d0eabe1724292875a7b0e5bf5f00b0d5",
       "size": 427,
       "source": {
         "type": "url"
@@ -8148,6 +8508,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f2e6d6280dca9b1b-spawn_notification.json",
       "sha1": "f2e6d6280dca9b1bc39a0412957896cb472d5509",
       "size": 1357,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/talkingheads.json5",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/678633031d446e31-talkingheads.json5",
+      "sha1": "678633031d446e318cf382742f0454ef70630e3f",
+      "size": 396,
       "source": {
         "type": "url"
       },
@@ -8538,6 +8908,66 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/80e501a907e937c3-visuality.json",
       "sha1": "80e501a907e937c3daa7f0d4808f1a86df280248",
       "size": 1051,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/voicechat/category-volumes.properties",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c9f8fd05a81e6090-category-volumes.properties",
+      "sha1": "c9f8fd05a81e609071657f5c4c27d5cd377c5b12",
+      "size": 46,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/voicechat/player-volumes.properties",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c77eeb6fb16c2844-player-volumes.properties",
+      "sha1": "c77eeb6fb16c2844e9bbcf19667d30c9401212d5",
+      "size": 44,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/voicechat/translations.properties",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/383e00e7dd0d5f00-translations.properties",
+      "sha1": "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3",
+      "size": 1182,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/voicechat/username-cache.json",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/bf21a9e8fbc5a384-username-cache.json",
+      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
+      "size": 2,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/voicechat/voicechat-client.properties",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/59b5eaec3d7c5027-voicechat-client.properties",
+      "sha1": "59b5eaec3d7c50277c53791f77a3e85019803cad",
+      "size": 5063,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/voicechat/voicechat-server.properties",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/7d34c5f1eea97f0f-voicechat-server.properties",
+      "sha1": "7d34c5f1eea97f0f867a67963f77ae2dbfc25c4c",
+      "size": 3214,
       "source": {
         "type": "url"
       },
@@ -12674,6 +13104,45 @@
       "size": 877476,
       "source": {
         "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+      "sha512": "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02",
+      "sha1": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5",
+      "size": 567670,
+      "source": {
+        "type": "modrinth",
+        "project_id": "R6NEzAwj",
+        "version_id": "6R8q1g3h"
+      },
+      "side": "both"
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+      "sha512": "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4",
+      "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
+      "size": 406863,
+      "source": {
+        "type": "modrinth",
+        "project_id": "izsIPI7a",
+        "version_id": "lmC9ppNR"
+      },
+      "side": "both"
+    },
+    {
+      "path": "shaderpacks/Mellow v3.5.1.zip",
+      "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/PBhzx8fG/Mellow%20v3.5.1.zip",
+      "sha512": "62a1892563f27fc1ae66e047d52f2b9979c7a67c5dab3ad14089aac721f840d3f663e5b7903de0b21fe3c1798eb5eb698b867483cc32f405153803ee05e898c6",
+      "sha1": "3a0aa9c5b03115ac16d84422151a9353c5c7f198",
+      "size": 1973313,
+      "source": {
+        "type": "modrinth",
+        "project_id": "BUxf36AP",
+        "version_id": "PBhzx8fG"
       },
       "side": "both"
     }

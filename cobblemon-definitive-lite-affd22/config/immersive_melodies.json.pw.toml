@@ -1,0 +1,8 @@
+name = "immersive_melodies.json"
+filename = "immersive_melodies.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d804db2f8591c51e-immersive_melodies.json"
+hash-format = "sha1"
+hash = "d804db2f8591c51e4929e88895154f0f17dd8b9e"

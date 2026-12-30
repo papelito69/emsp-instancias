@@ -1,0 +1,8 @@
+name = "cosmeticarmorreworked-client.json"
+filename = "cosmeticarmorreworked-client.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/be92b2679e7364ff-cosmeticarmorreworked-client.json"
+hash-format = "sha1"
+hash = "be92b2679e7364ffc0efb215228a5a27d5a354a9"

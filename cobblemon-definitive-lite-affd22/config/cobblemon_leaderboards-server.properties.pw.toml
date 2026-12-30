@@ -1,0 +1,8 @@
+name = "cobblemon_leaderboards-server.properties"
+filename = "cobblemon_leaderboards-server.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/af879fc324993f0a-cobblemon_leaderboards-server.properties"
+hash-format = "sha1"
+hash = "af879fc324993f0a5fa4221de198d51a0fd239af"

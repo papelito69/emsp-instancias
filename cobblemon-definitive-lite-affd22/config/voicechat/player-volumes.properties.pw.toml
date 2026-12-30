@@ -1,0 +1,8 @@
+name = "player-volumes.properties"
+filename = "player-volumes.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c77eeb6fb16c2844-player-volumes.properties"
+hash-format = "sha1"
+hash = "c77eeb6fb16c2844e9bbcf19667d30c9401212d5"

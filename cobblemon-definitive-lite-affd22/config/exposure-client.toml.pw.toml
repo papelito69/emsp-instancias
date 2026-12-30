@@ -1,0 +1,8 @@
+name = "exposure-client.toml"
+filename = "exposure-client.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a1b57ef8f2fcee55-exposure-client.toml"
+hash-format = "sha1"
+hash = "a1b57ef8f2fcee55c0e91ba9114d555c80fe034e"

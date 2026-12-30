@@ -1,0 +1,8 @@
+name = "translations.properties"
+filename = "translations.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/383e00e7dd0d5f00-translations.properties"
+hash-format = "sha1"
+hash = "383e00e7dd0d5f00daa2ffcfd24c939d255dc7e3"

@@ -1,0 +1,8 @@
+name = "bakery.json"
+filename = "bakery.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/8d50b0683ec2324f-bakery.json"
+hash-format = "sha1"
+hash = "8d50b0683ec2324f4663a5e954e359a280ee23d0"

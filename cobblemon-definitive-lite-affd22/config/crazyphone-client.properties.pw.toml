@@ -1,0 +1,8 @@
+name = "crazyphone-client.properties"
+filename = "crazyphone-client.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e78805bd4f094f00-crazyphone-client.properties"
+hash-format = "sha1"
+hash = "e78805bd4f094f008b2c53c0f5283f22027781db"

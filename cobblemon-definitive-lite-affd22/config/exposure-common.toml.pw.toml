@@ -1,0 +1,8 @@
+name = "exposure-common.toml"
+filename = "exposure-common.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/80459d7cb71ad169-exposure-common.toml"
+hash-format = "sha1"
+hash = "80459d7cb71ad169906fd8b3b1b4ba26ea527f2b"

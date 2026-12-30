@@ -1,0 +1,8 @@
+name = "cobblemon_hug-client.json"
+filename = "cobblemon_hug-client.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d6d6ffa48a697f9d-cobblemon_hug-client.json"
+hash-format = "sha1"
+hash = "d6d6ffa48a697f9d5dbb40b514c9e0541755a13f"

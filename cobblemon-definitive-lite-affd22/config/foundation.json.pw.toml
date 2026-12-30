@@ -1,0 +1,8 @@
+name = "foundation.json"
+filename = "foundation.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/61574834dcaafeaf-foundation.json"
+hash-format = "sha1"
+hash = "61574834dcaafeaf21edde0b3780769722761fa8"

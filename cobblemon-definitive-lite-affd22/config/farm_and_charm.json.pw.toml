@@ -1,0 +1,8 @@
+name = "farm_and_charm.json"
+filename = "farm_and_charm.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e3a76fab7aeee63c-farm_and_charm.json"
+hash-format = "sha1"
+hash = "e3a76fab7aeee63c288e7e8da1c82325d4fa9f0d"

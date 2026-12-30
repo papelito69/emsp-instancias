@@ -1,0 +1,8 @@
+name = "arcadecraft.json"
+filename = "arcadecraft.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4d8632068f499fe0-arcadecraft.json"
+hash-format = "sha1"
+hash = "4d8632068f499fe02ffbd564613ce2a7dd39c40f"

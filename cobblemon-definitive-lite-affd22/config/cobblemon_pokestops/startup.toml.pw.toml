@@ -1,0 +1,8 @@
+name = "startup.toml"
+filename = "startup.toml"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/cf8995612d59b58a-startup.toml"
+hash-format = "sha1"
+hash = "cf8995612d59b58aeac4f0186a2b66ba4641735a"

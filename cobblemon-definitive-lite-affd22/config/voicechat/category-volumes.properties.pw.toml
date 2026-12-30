@@ -1,0 +1,8 @@
+name = "category-volumes.properties"
+filename = "category-volumes.properties"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c9f8fd05a81e6090-category-volumes.properties"
+hash-format = "sha1"
+hash = "c9f8fd05a81e609071657f5c4c27d5cd377c5b12"
