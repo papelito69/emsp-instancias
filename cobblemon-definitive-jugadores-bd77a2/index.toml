@@ -4157,12 +4157,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "8505d38a2bb064d73402c01f217914432b42ebcb16790561589a800c80391a8e"
+hash = "26b135cb8263d35c7d3b09670e560f39529c2510834d894666d0f8e8c101c291"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "f898547ab701ce4ea4416979d705329b57d9f888418193eeb05ade8c1fc0d0b0"
+hash = "0a8af2fbd027ddc1ab6adcf26daa3e411384d7cf3b83d9e1af6827bea583abec"
 metafile = true
 
 [[files]]
