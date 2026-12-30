@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon EMSP Edition - Lite",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -1745,8 +1745,8 @@
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ddf6834e60a8ac31-indigo-renderer.properties",
-      "sha1": "ddf6834e60a8ac310ae2e8392289d93dd8b220ff",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/48048d938143bcfe-indigo-renderer.properties",
+      "sha1": "48048d938143bcfeceac28139cdf4945938b0644",
       "size": 290,
       "source": {
         "type": "url"
@@ -8035,8 +8035,8 @@
     },
     {
       "path": "config/packetfixer.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/8884b01c131ee8c4-packetfixer.properties",
-      "sha1": "8884b01c131ee8c4c73665925ebe1a6fd280dd33",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/3f0639b8a704d560-packetfixer.properties",
+      "sha1": "3f0639b8a704d5602a85708e3f6c07740334d1d6",
       "size": 488,
       "source": {
         "type": "url"
@@ -8295,8 +8295,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/2fde6ce001cf4d5e-pinyin.properties",
-      "sha1": "2fde6ce001cf4d5e19a9fc1027d738c91d60d4c9",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/d4fd07c6c5efbabb-pinyin.properties",
+      "sha1": "d4fd07c6c5efbabbb52c64b97147725ac6bf0fb0",
       "size": 48,
       "source": {
         "type": "url"
@@ -8305,8 +8305,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/ffbd230b6f9844a1-pinyin_double.properties",
-      "sha1": "ffbd230b6f9844a1f3a1fcf94cc1040acb06ee0e",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/65e4db876f17bcf0-pinyin_double.properties",
+      "sha1": "65e4db876f17bcf087fcf6d2546a2f1d0dec7a65",
       "size": 73,
       "source": {
         "type": "url"
