@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "b235278f25a59914a207be8faad2397c37ee981e08b0fb66d8892837866d923a"
+hash = "c26a42c31ccd1341c094d157c670bd31562699d253f010dd4aa327c83dc31cdd"
 metafile = true
 
 [[files]]
@@ -4157,12 +4157,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "26b135cb8263d35c7d3b09670e560f39529c2510834d894666d0f8e8c101c291"
+hash = "de0931d9e02e7b9dfc288119a8d3094920cb1172ab4fa518d4034900a4e3f417"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "0a8af2fbd027ddc1ab6adcf26daa3e411384d7cf3b83d9e1af6827bea583abec"
+hash = "b8fd4a2a14efc133c498f449b86ba65d95b0815ee82917baf11c1c0ce07ed618"
 metafile = true
 
 [[files]]

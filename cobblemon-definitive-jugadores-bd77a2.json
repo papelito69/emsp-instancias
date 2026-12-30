@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.82",
+  "version": "1.0.83",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -85,8 +85,8 @@
     },
     {
       "path": "config/ReactiveMusic.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/767e1ae9d92300f8-ReactiveMusic.json5",
-      "sha1": "767e1ae9d92300f85b492e58e28a369d0075eedc",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/fa0aed87b5cb65e6-ReactiveMusic.json5",
+      "sha1": "fa0aed87b5cb65e6f234ceda26999d0e60e730cd",
       "size": 460,
       "source": {
         "type": "url"
@@ -8325,8 +8325,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/7ec50f7cbe099b7f-pinyin.properties",
-      "sha1": "7ec50f7cbe099b7f0b945efc858de3df0baedde7",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8485a00635f42ff8-pinyin.properties",
+      "sha1": "8485a00635f42ff8046f816d483eb7f46dcbb853",
       "size": 48,
       "source": {
         "type": "url"
@@ -8335,8 +8335,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/ce8751f432160cec-pinyin_double.properties",
-      "sha1": "ce8751f432160cec55864734f754e0b26e7a60f6",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/483267935e0594ed-pinyin_double.properties",
+      "sha1": "483267935e0594ed52b016bb8c297492f3fdfc78",
       "size": 73,
       "source": {
         "type": "url"
