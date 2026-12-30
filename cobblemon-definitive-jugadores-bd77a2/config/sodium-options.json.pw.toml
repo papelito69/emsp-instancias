@@ -3,6 +3,6 @@ filename = "sodium-options.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f94c57d0a992e420-sodium-options.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d765f2ae5a5f66d8-sodium-options.json"
 hash-format = "sha1"
-hash = "f94c57d0a992e4201e71401c82e2de166bb9bd48"
+hash = "d765f2ae5a5f66d8959683081dcb56142cf861fa"

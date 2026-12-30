@@ -4222,7 +4222,7 @@ metafile = true
 
 [[files]]
 file = "config/sodium-options.json.pw.toml"
-hash = "4a94ba9ac4c488d10ac0d3c60688aa8cdc645fb2aa95bbf3b36556e4e04c8e97"
+hash = "42bb0d463a8af522af9196dd9e440fe6a6c7936146cc5503105afb4d2399929e"
 metafile = true
 
 [[files]]
