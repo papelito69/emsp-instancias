@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "b235278f25a59914a207be8faad2397c37ee981e08b0fb66d8892837866d923a"
+hash = "80f9ffdae51092af9e4bd9cc8c0f1e486f99945a841d4ed5c23c02aa5f295a4b"
 metafile = true
 
 [[files]]
@@ -4147,7 +4147,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/favorites.json5.pw.toml"
-hash = "8145a106b245750b78d87a739dd4d04859b1134a1db3ab63e25c5bed295e279e"
+hash = "3c905f37c7fdb65b2657cbdaedc85e79a66fdbc9b419a6186b7607ee50e9f198"
 metafile = true
 
 [[files]]
