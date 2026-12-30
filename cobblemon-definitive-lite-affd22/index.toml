@@ -4961,8 +4961,8 @@ hash = "b7699d7e87c05923c27089ed5951c4db92d5939be47e69251a587b689e933e31"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-asientos-1.0.0.jar.pw.toml"
-hash = "a30515e621d2c689545eeb071a8353074f967903dfc6f2c1f2d58e040ce5777d"
+file = "mods/cobblemon-definitive-asientos-1.0.1.jar.pw.toml"
+hash = "2e16f63beca55aa3b60bd244c8c8baec2ff24765aa93e0e4d48fe49a2b37febd"
 metafile = true
 
 [[files]]
