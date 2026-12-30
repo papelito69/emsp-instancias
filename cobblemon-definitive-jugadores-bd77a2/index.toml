@@ -5236,6 +5236,11 @@ hash = "601c89a297589330b233da76bb777be8a3782ccf38b6bb33248b89d1589b9af6"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-asientos-1.0.0.jar.pw.toml"
+hash = "b710585af8f1be9b21b36c7e2aed258253129427b9f3f803d68715a1ea371bbc"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-aventura-1.3.0.jar.pw.toml"
 hash = "8702ff6c381f0538fd4ae5aaadabf580e1a1c531b176c34123990790b8d955f8"
 metafile = true
@@ -5243,6 +5248,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-casino-1.0.1.jar.pw.toml"
 hash = "bd2a92d4bf463ddba93584153cb7bc8f3267ee4ea2008d2beac650a3c9d30a2c"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-comercio-1.0.0.jar.pw.toml"
+hash = "0450892c5823b98003bacb801a7e3346addea3c602d34753a25d1b2f08752251"
 metafile = true
 
 [[files]]

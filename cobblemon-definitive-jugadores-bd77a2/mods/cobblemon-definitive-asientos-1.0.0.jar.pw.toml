@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-asientos-1.0.0.jar"
+filename = "cobblemon-definitive-asientos-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/95cc5e004e043950-cobblemon-definitive-asientos-1.0.0.jar"
+hash-format = "sha1"
+hash = "95cc5e004e04395049b6d3a5305a6e73b27be9be"
