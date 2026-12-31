@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "9960e85dec98d92ce485f9c422139671569bd43bb703b29483e170c60fa7963f"
+hash = "17a17ffe858c9ad40daffc81e3b4acc5ae2d2c36824363267dce7d3191446349"
 metafile = true
 
 [[files]]
@@ -3872,7 +3872,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "1d22e364a6566223c86dfff67e29b121686e27df3c33d1f9cbbcea14b99a5138"
+hash = "34b98b0e57cb1ce9f3e7c16a5ae5742e81f5e9831640c47a2c9ca66bb8212549"
 metafile = true
 
 [[files]]
@@ -3972,7 +3972,7 @@ metafile = true
 
 [[files]]
 file = "config/moogs_structures.json.pw.toml"
-hash = "6663c2a560858843ad9aebb508088c66d6d3e9478cccee1fc48049edccf54c78"
+hash = "3b28db65d4291a6a55ba5daab1393d1acca2a807bb09e0e9feb726c922f51bb1"
 metafile = true
 
 [[files]]
@@ -4032,7 +4032,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "7d766576c7f5867e38f53bca21e36a76b713723e7d502b4a53933cf016cb035f"
+hash = "7f5ddc103f5eec89ba93acc5df4035158223024a56c225f093a6535953d0fb15"
 metafile = true
 
 [[files]]
@@ -4142,7 +4142,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/config.json5.pw.toml"
-hash = "1955d52b626b0da4f84a309043a6d9f1d14a7aec5ddee20be3caf3d2c3f89b11"
+hash = "57fd4128695eca871d7aee51149bfdcdfd0e8e94eeffb8f79a11f6b042ef4a67"
 metafile = true
 
 [[files]]
