@@ -982,7 +982,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/01_inicio/inicio_hola.json.pw.toml"
-hash = "15b733e0e1243e5d00caf993330ea1172f04561229701ad5dcc9c3de12a3a737"
+hash = "401f4457a857b4ec5f2fc649d2d5e7392e9895e75b0ce3169b1986317def122b"
 metafile = true
 
 [[files]]
@@ -1002,12 +1002,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/01_inicio/inicio_teclas.json.pw.toml"
-hash = "8862aa0e7f87a0aa3cff4ed18d81693443216666ff6ae0c5b4289792dba76010"
+hash = "b1cf9092158e9e303ea20d7583941a9cb814952510037c1a16899096809424d8"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/01_inicio/inicio_telefono.json.pw.toml"
-hash = "3f82deb487ac439c6715c70be9bc33897c224428cd9eea0d5085ca5d2c46a6b9"
+hash = "11d24a7562f0b670e62a5ef17ff2bb986d9efe6efabbe7b101f938ab828d4cca"
 metafile = true
 
 [[files]]
@@ -1022,7 +1022,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/02_captura/captura_dex.json.pw.toml"
-hash = "527221a3d9594582b6f49ea346f2d18491b2c13c0b650351b098df32072e6915"
+hash = "c9dfdf8beec3731e0559c3915bab7873b21830a3b69954f1f523b149a794f801"
 metafile = true
 
 [[files]]
@@ -5246,6 +5246,11 @@ hash = "f29169613f82cd01ab46b22a98669ca81b1fb1092eb14ceab29eb4a6180f27d3"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-gimnasios-grupo-1.0.0.jar.pw.toml"
+hash = "a4f383d0352c1579bd1f55cc507033efc1c802f65acb5969ee3345aad8786c99"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-granja-1.0.0.jar.pw.toml"
 hash = "ccfd4eb9295a7c0ae3f9743f6d3a44b048d718a74ed20db5fd5b915731422b7d"
 metafile = true
@@ -5298,6 +5303,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-tecnologia-1.0.0.jar.pw.toml"
 hash = "d9b307982863cebb77a9493a1b0b302a58478328d2fbdd40542709cdec932c78"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-telefono-1.0.0.jar.pw.toml"
+hash = "7fbd8c20a8b2426f113c4fc03bd6db763207be73bce061b56a5598145f9d6a87"
 metafile = true
 
 [[files]]

@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon EMSP Edition - Lite",
-  "version": "1.0.49",
+  "version": "1.0.50",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -1975,9 +1975,9 @@
     },
     {
       "path": "config/heracles/quests/01_inicio/inicio_hola.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/108d522f1dcef3b4-inicio_hola.json",
-      "sha1": "108d522f1dcef3b4899fece234950e46b57f76b8",
-      "size": 2238,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/7bd0072fc174db7c-inicio_hola.json",
+      "sha1": "7bd0072fc174db7cc92c5e2d0f07d4ba7d1ce08b",
+      "size": 2237,
       "source": {
         "type": "url"
       },
@@ -2015,9 +2015,9 @@
     },
     {
       "path": "config/heracles/quests/01_inicio/inicio_teclas.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f993df7c388934c7-inicio_teclas.json",
-      "sha1": "f993df7c388934c768b796c9400ca6a5190222aa",
-      "size": 2267,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/8e2c247c6b506c83-inicio_teclas.json",
+      "sha1": "8e2c247c6b506c837f8cef1beefcefcc1fc23221",
+      "size": 2249,
       "source": {
         "type": "url"
       },
@@ -2025,9 +2025,9 @@
     },
     {
       "path": "config/heracles/quests/01_inicio/inicio_telefono.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/945452228c7569c1-inicio_telefono.json",
-      "sha1": "945452228c7569c113ff474658f14713d41b384b",
-      "size": 1542,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/efabb8c549adb5d3-inicio_telefono.json",
+      "sha1": "efabb8c549adb5d393ba81a202f30b2eee6fef0a",
+      "size": 1624,
       "source": {
         "type": "url"
       },
@@ -2055,8 +2055,8 @@
     },
     {
       "path": "config/heracles/quests/02_captura/captura_dex.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/8ea0af395ea4cf20-captura_dex.json",
-      "sha1": "8ea0af395ea4cf209d8c49e905e61a4957b5a3b7",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/f3e5ce424f47e7f7-captura_dex.json",
+      "sha1": "f3e5ce424f47e7f7ff65b4d9333bb4b64c007c8f",
       "size": 1506,
       "source": {
         "type": "url"
@@ -10819,6 +10819,16 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-gimnasios-grupo-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/9edfb909875a791f-cobblemon-definitive-gimnasios-grupo-1.0.0.jar",
+      "sha1": "9edfb909875a791f0668c3ea4a6ec4f1ed3d09d8",
+      "size": 3372,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-granja-1.0.0.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e4abc1401b950e95-cobblemon-definitive-granja-1.0.0.jar",
       "sha1": "e4abc1401b950e95161c6c0ffe0cd549d90b0ca0",
@@ -10923,6 +10933,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a52a82bb8ec6d640-cobblemon-definitive-tecnologia-1.0.0.jar",
       "sha1": "a52a82bb8ec6d640b012852db55651a0c1b1dba8",
       "size": 142003,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-telefono-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/17f62f7cdc1ff7c1-cobblemon-definitive-telefono-1.0.0.jar",
+      "sha1": "17f62f7cdc1ff7c13114414474f36793aab6e1a2",
+      "size": 13631,
       "source": {
         "type": "url"
       },

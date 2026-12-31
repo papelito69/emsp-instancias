@@ -3,6 +3,6 @@ filename = "inicio_telefono.json"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/945452228c7569c1-inicio_telefono.json"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/efabb8c549adb5d3-inicio_telefono.json"
 hash-format = "sha1"
-hash = "945452228c7569c113ff474658f14713d41b384b"
+hash = "efabb8c549adb5d393ba81a202f30b2eee6fef0a"
