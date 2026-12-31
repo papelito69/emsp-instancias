@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "3aa79466afe8b61dc98f79e87b837a0e28d09b50cb98c5921dcb1b517ca80077"
+hash = "04cec94763aa37f12a499fe6c4489a1a9d0e39648f184b826834ebfe2cc27932"
 metafile = true
 
 [[files]]
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "e4da1b21525661244c00eafb4bd3ad0a940c9bae53e0197229f9de58a007b987"
+hash = "691bb35e3c6840c38697e2f82764a2b459bc249956ee99e422e10e3256abfaed"
 metafile = true
 
 [[files]]
@@ -987,7 +987,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/01_inicio/inicio_hola.json.pw.toml"
-hash = "8f5c82e17655601b805e0d8f418e335ebb96dc812619d54f3735e08fc46fd25e"
+hash = "6e1434dbb48c9c3ae5887d416b9ed2cee1aa394451337bd21590169f66fdd726"
 metafile = true
 
 [[files]]
@@ -1007,12 +1007,12 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/01_inicio/inicio_teclas.json.pw.toml"
-hash = "a246baf8e742306d60559663eb2e05a408ea8fc4ff4593920de292466e14f1a7"
+hash = "068014824e28ca15f30232790a1a7b741b1a3d02b0482048d594c440d0f4df3e"
 metafile = true
 
 [[files]]
 file = "config/heracles/quests/01_inicio/inicio_telefono.json.pw.toml"
-hash = "9d6c47e8d9957f9ba84918a08488ccef7dc434dc8c897c5e99edf700a45ee381"
+hash = "a328231b60d87ff995e29baf71408c0ea8980692f59e79fcda46136492d72916"
 metafile = true
 
 [[files]]
@@ -1027,7 +1027,7 @@ metafile = true
 
 [[files]]
 file = "config/heracles/quests/02_captura/captura_dex.json.pw.toml"
-hash = "cec1f9623e3b623a1bc521a08eab22664be1e66b7a5436a9a4b66f6bac916729"
+hash = "c2f08ef49df37171cf688cef8208b3dd339c7b8c47f5e5011346ea053bba33f7"
 metafile = true
 
 [[files]]
@@ -3872,7 +3872,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "07bcf9ddbb27f967cd8a57ee90136c016ae5f22208dbe3eb81b3ebd94975e892"
+hash = "c1ad5436b34b598fe501b3ceb004443e3711546b6ef6fa58429250ab57762899"
 metafile = true
 
 [[files]]
@@ -3907,7 +3907,7 @@ metafile = true
 
 [[files]]
 file = "config/jade/usernamecache.json.pw.toml"
-hash = "b754130477a7da90ea31db68f5154c78ab18248da3dd841b5b606dfee6fdc6da"
+hash = "3b85a635ea955f1343ee585d53fb31d18e4e515b5155eb6273552d71a3baf980"
 metafile = true
 
 [[files]]
@@ -4032,7 +4032,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "3a25b0b1af3d228b7e87f11093c4f06221d32d8ddfe2457bfd3afec39a7e9b3f"
+hash = "87e3366cdbd359578bfd563caeef17214564f4dc13cf9653dbbf5d38d42d0a42"
 metafile = true
 
 [[files]]
@@ -4147,7 +4147,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/favorites.json5.pw.toml"
-hash = "40dd047bcff01f7d9d4db2aaefdf6894b62b49d2b18519eeeb71bd8296c96bc0"
+hash = "3c905f37c7fdb65b2657cbdaedc85e79a66fdbc9b419a6186b7607ee50e9f198"
 metafile = true
 
 [[files]]
@@ -4157,12 +4157,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "eecc4e8b7837854568d5a310a4dde92a6b95d34bd8bce164ed16dab1cf7777c9"
+hash = "3f272db4bfb0e2a0323c6bb95f0d49782c15c4213d669c74849165efb63d568c"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "f98d70c7fa0c97d8edb8797fa8545239a41d103ec815eaee06e2b7dd5dab2155"
+hash = "44cc80d6046b421753eed19116ccac7a11c29bb97cdb68e65b91a7a09f66921f"
 metafile = true
 
 [[files]]
@@ -5306,6 +5306,11 @@ hash = "d432e7a6a41402d2db8cdfbf5bc7cd61e93a0989af560d849bf2faa8330254f6"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-gimnasios-grupo-1.0.0.jar.pw.toml"
+hash = "12cb9b98ff56553a6d0edfd20b5620fbacca5292102a4956a8adf4a4ee584697"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-granja-1.0.0.jar.pw.toml"
 hash = "0dfdeaead9207196d9ebbb6d9001b31d7c14fe7076b0ba9077fa0e4384b12aa8"
 metafile = true
@@ -5358,6 +5363,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-tecnologia-1.0.0.jar.pw.toml"
 hash = "d46295b48311acdf39fc0e9dcb7d7422ea847922ac355781368c348185639c20"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-telefono-1.0.0.jar.pw.toml"
+hash = "08a7aca768fff9448619cf40872d2bc0d81c26b31896d0aaa05c1ad01ed013a3"
 metafile = true
 
 [[files]]

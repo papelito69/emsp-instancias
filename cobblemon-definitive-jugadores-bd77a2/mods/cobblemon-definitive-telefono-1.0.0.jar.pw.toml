@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-telefono-1.0.0.jar"
+filename = "cobblemon-definitive-telefono-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/17f62f7cdc1ff7c1-cobblemon-definitive-telefono-1.0.0.jar"
+hash-format = "sha1"
+hash = "17f62f7cdc1ff7c13114414474f36793aab6e1a2"

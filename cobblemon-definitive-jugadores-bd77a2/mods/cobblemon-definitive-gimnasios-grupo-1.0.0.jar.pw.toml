@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-gimnasios-grupo-1.0.0.jar"
+filename = "cobblemon-definitive-gimnasios-grupo-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/9edfb909875a791f-cobblemon-definitive-gimnasios-grupo-1.0.0.jar"
+hash-format = "sha1"
+hash = "9edfb909875a791f0668c3ea4a6ec4f1ed3d09d8"
