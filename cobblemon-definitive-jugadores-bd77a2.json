@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.85",
+  "version": "1.0.86",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -9385,6 +9385,16 @@
       "side": "both"
     },
     {
+      "path": "datapacks/Mythical Exploration 1.2.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/5ca79c1cbcde0a04-Mythical_Exploration_1.2.zip",
+      "sha1": "5ca79c1cbcde0a04e31d39a1edd605d376f4dc1a",
+      "size": 804891,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "datapacks/Northala datapack.zip",
       "url": "https://cdn.modrinth.com/data/vW1R4cLg/versions/AYwtge45/Northala%20datapack.zip",
       "sha512": "b797d5fedf38536e8804a8210d42f86a32c176db3de8433ba453f8c0cc3acada597ae0f42a62f68df85c726d491daaf3c05e52e01044db413b7f6cde5a88fc6d",
@@ -9497,6 +9507,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/41e5df694da1baa2-zz_Cobblemon_Definitive_-_Ajustes.zip",
       "sha1": "41e5df694da1baa27a7507f362ffeb0097dcbbbe",
       "size": 60751,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "datapacks/zz-emsp-estructuras-botin.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/a9b96a2ceca80ba7-zz-emsp-estructuras-botin.zip",
+      "sha1": "a9b96a2ceca80ba7fd95844c81d33cb518de1518",
+      "size": 2649,
       "source": {
         "type": "url"
       },
@@ -10876,6 +10896,16 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-asientos-1.0.2.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/89973e6702291ac1-cobblemon-definitive-asientos-1.0.2.jar",
+      "sha1": "89973e6702291ac168681c9de1a0cebd08194d99",
+      "size": 10420,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-aventura-1.3.0.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/324fce53b1408596-cobblemon-definitive-aventura-1.3.0.jar",
       "sha1": "324fce53b14085967b8c296354e13fc8786ccd1f",
@@ -10920,6 +10950,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/39de1f8dccb36f77-cobblemon-definitive-espanol-1.0.4.jar",
       "sha1": "39de1f8dccb36f773bb1d669c27cd1d35fb9eeee",
       "size": 1061792,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-espanol-1.0.6.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/9be9b1ec5c592373-cobblemon-definitive-espanol-1.0.6.jar",
+      "sha1": "9be9b1ec5c59237381e1b258ec71db7afa0bac0c",
+      "size": 1120012,
       "source": {
         "type": "url"
       },
@@ -11000,6 +11040,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/4a177529054d07e4-cobblemon-definitive-opciones-1.2.6.jar",
       "sha1": "4a177529054d07e44fc996f6737afbcf210b099e",
       "size": 1472213,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-opciones-1.2.7.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/86eab332f13bf854-cobblemon-definitive-opciones-1.2.7.jar",
+      "sha1": "86eab332f13bf854b0002336e0ca0727564e458f",
+      "size": 1482657,
       "source": {
         "type": "url"
       },

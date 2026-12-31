@@ -4676,6 +4676,11 @@ hash = "1cdbc334a9141131f71ba2d5e89f1821dd77c3749a65f37c1a33dd2ad6753d30"
 metafile = true
 
 [[files]]
+file = "datapacks/Mythical-Exploration-1.2.zip.pw.toml"
+hash = "423df34969f0e64b6c87bd25979740189a1b0dab9d037f9f456bcd0bf1d0526b"
+metafile = true
+
+[[files]]
 file = "datapacks/Northala-datapack.zip.pw.toml"
 hash = "427545eac3ae69d77cc3af5c6ac446bd5bd4da33f2a40cb1c40697da1fcaab87"
 metafile = true
@@ -4723,6 +4728,11 @@ metafile = true
 [[files]]
 file = "datapacks/zz-Cobblemon-Definitive---Ajustes.zip.pw.toml"
 hash = "420ebd78cb981b271de23bb3ea5deebde1610d3634305787d487086089b9851b"
+metafile = true
+
+[[files]]
+file = "datapacks/zz-emsp-estructuras-botin.zip.pw.toml"
+hash = "a3dbb635e8df92b52594db197fa43c583cc4c328434e95e819b65fd1c94bc85c"
 metafile = true
 
 [[files]]
@@ -5261,6 +5271,11 @@ hash = "16db5f33147d8cab3193a0b709f09d3f97b7d6f3746fedf7a6e222d17862a72c"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-asientos-1.0.2.jar.pw.toml"
+hash = "de3bd5c60e31998b51b211db3e7869f98c23f748360d4c4cadb9f958492ffb3f"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-aventura-1.3.0.jar.pw.toml"
 hash = "8702ff6c381f0538fd4ae5aaadabf580e1a1c531b176c34123990790b8d955f8"
 metafile = true
@@ -5283,6 +5298,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-espanol-1.0.4.jar.pw.toml"
 hash = "d349bf3a290ce4ba4db2f55d19ae388c00f729246fe5d30650425b3e47de6a62"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-espanol-1.0.6.jar.pw.toml"
+hash = "415612828b1bcec0613e065293ecb93fd2573b9214382fb15f2044d21fc21fc9"
 metafile = true
 
 [[files]]
@@ -5323,6 +5343,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-opciones-1.2.6.jar.pw.toml"
 hash = "9fe4d824d05841f55e188727a98bb9586248c792a0284018391ddaa183ff6a19"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-opciones-1.2.7.jar.pw.toml"
+hash = "6861096499fd0e9dd5efd6876bbcd7adde715045de88266185d17a36006c31fc"
 metafile = true
 
 [[files]]
