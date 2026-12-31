@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.84",
+  "version": "1.0.85",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -88,6 +88,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/fa0aed87b5cb65e6-ReactiveMusic.json5",
       "sha1": "fa0aed87b5cb65e6f234ceda26999d0e60e730cd",
       "size": 460,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "config/VinURLConfig.json5",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/4706a407756bed81-VinURLConfig.json5",
+      "sha1": "4706a407756bed8195ddab14faa3b09898731775",
+      "size": 343,
       "source": {
         "type": "url"
       },
@@ -655,9 +665,9 @@
     },
     {
       "path": "config/cobbledollars/bank.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/860100d9c7227c35-bank.json",
-      "sha1": "860100d9c7227c35f6e87de0d535e7265890291c",
-      "size": 1679319,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/562d6f3aaa3004c5-bank.json",
+      "sha1": "562d6f3aaa3004c54924c47558b41809f97eb45f",
+      "size": 1679326,
       "source": {
         "type": "url"
       },
@@ -8224,16 +8234,6 @@
       "side": "both"
     },
     {
-      "path": "config/radiofm-client.toml",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/9ee6bdb7273b7265-radiofm-client.toml",
-      "sha1": "9ee6bdb7273b7265b219ac2968b1b9de9e4495ec",
-      "size": 195,
-      "source": {
-        "type": "url"
-      },
-      "side": "both"
-    },
-    {
       "path": "config/rctmod-client.toml",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/7ece52c319dbf132-rctmod-client.toml",
       "sha1": "7ece52c319dbf1329b7df00a926d05a4bd893661",
@@ -9529,6 +9529,19 @@
       "side": "both"
     },
     {
+      "path": "mods/AioStructures-4.9.5.1.jar",
+      "url": "https://cdn.modrinth.com/data/fhlJH7f6/versions/cBUwuLX6/AioStructures-4.9.5.1.jar",
+      "sha512": "17ce5f6d37264818bf10bdb97ca38ea97bc564a4ba32a83c7d95f286639c7484e2981bea6d5c5fc0317b9985ad04ac1848feb7f8460cdabd046f46c0fe939ae1",
+      "sha1": "ccc12f4036109877be8b82f52b9b5aa9547bb876",
+      "size": 784875,
+      "source": {
+        "type": "modrinth",
+        "project_id": "fhlJH7f6",
+        "version_id": "cBUwuLX6"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/fM515JnW/versions/TU7GvIBB/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
       "sha512": "81c9c94f927d5e22df3a7a1ea7a6284820f55969d724cc76cb7435525db19eff630068e68c14c8b2b60b9ce86f8d8b9e88db35278efcc57d3f7ef9cc04e65e26",
@@ -9776,6 +9789,19 @@
       "side": "both"
     },
     {
+      "path": "mods/Dungeon And Village Ad Astra 1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/u9zCDhSS/versions/eEvVkGa1/Dungeon%20And%20Village%20Ad%20Astra%201.21.1.jar",
+      "sha512": "46a5e1e7bb451a0eca1ca038082d10f4fb76ecfaa3f78d3ff339a06623d3a66b1d68043bd73bad5344b08daea3f6a0b8487c8f3104e63b4ac48e67c007f755d6",
+      "sha1": "d5919c891e22831e7c310ff5141703018ce7f2f6",
+      "size": 630314,
+      "source": {
+        "type": "modrinth",
+        "project_id": "u9zCDhSS",
+        "version_id": "eEvVkGa1"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
       "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/EvJ02zHJ/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
       "sha512": "8a1d32b6316a19433252bbe28881b66904a12c25fa11663ef44c4136fdfbd06f899de8a06a4931ca1711f43a7c89c1011cd5c5ec2c9a1b640f49e964aa3d7ada",
@@ -9971,6 +9997,45 @@
       "side": "both"
     },
     {
+      "path": "mods/MoogsNetherStructures-universal-1.21-3.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/5J0Tdae7/MoogsNetherStructures-universal-1.21-3.2.2.jar",
+      "sha512": "7c8c7beab425d283cd38c79810360bec8e70541ca8f89aab658e9ccbba4759520229a21e1da0aa384561ad150200c3863bd5d9c8c40ba00afb11e8fc7873001d",
+      "sha1": "35759ad92b8536ea2bd44d38d2e54211daa3a813",
+      "size": 5048651,
+      "source": {
+        "type": "modrinth",
+        "project_id": "nGUXvjTa",
+        "version_id": "5J0Tdae7"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/MoogsOceanStructures-universal-1.21-1.2.1.jar",
+      "url": "https://cdn.modrinth.com/data/ZKBkklMv/versions/9VKzGoRD/MoogsOceanStructures-universal-1.21-1.2.1.jar",
+      "sha512": "79cd3b7ff4fa4cd1965126b496ec361ff651ae2e1c56cafe951f26448d037e68342ebbde1fbde801ee4edadd095a8aa925c055daac55091a3a08b12896ba441a",
+      "sha1": "d2630900d95e8b5b09d3147afd49947ee476351d",
+      "size": 1791725,
+      "source": {
+        "type": "modrinth",
+        "project_id": "ZKBkklMv",
+        "version_id": "9VKzGoRD"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/MoogsSoaringStructures-universal-1.21-2.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/RJCLIx7k/versions/VQMcnp1s/MoogsSoaringStructures-universal-1.21-2.3.1.jar",
+      "sha512": "8515e51185364fe7c0a4bb8de377befe492a3c3f46b6865a1282f7015586018ebb1862ba9a2df2432fa802cb935862d81008ec60d693a92849a39fc85551aa64",
+      "sha1": "4f36782548d2337466e42c7bce33d220206eccb6",
+      "size": 5073317,
+      "source": {
+        "type": "modrinth",
+        "project_id": "RJCLIx7k",
+        "version_id": "VQMcnp1s"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/MoogsStructureLib-fabric-1.21.1-4.1.1.jar",
       "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/SL9DmVp9/MoogsStructureLib-fabric-1.21.1-4.1.1.jar",
       "sha512": "893bb483d3c01331445ed14fcd2df7c4ba725e10c84a8ec139efb8051546e7210b60d94a1f51ae35dbbed3537e6038fa76048c7adb8d8b95a57a319da319f2de",
@@ -10136,19 +10201,6 @@
         "type": "modrinth",
         "project_id": "3sLJoaQH",
         "version_id": "m0wKdhx4"
-      },
-      "side": "both"
-    },
-    {
-      "path": "mods/RadioFM-1.4.0+1.21.1.fabric.jar",
-      "url": "https://cdn.modrinth.com/data/2491H6Zq/versions/QnarVi3f/RadioFM-1.4.0%2B1.21.1.fabric.jar",
-      "sha512": "ce36d17c1546971aea3389336a283c6c0bc92b9367d3a8d781d0094f4396a87158f1c2fabefc240938855bd56c9d912dc00921cb219732842fe16c40ccaaba88",
-      "sha1": "c433682497daf1d0b02ad1ae40376696861bdc2a",
-      "size": 34691038,
-      "source": {
-        "type": "modrinth",
-        "project_id": "2491H6Zq",
-        "version_id": "QnarVi3f"
       },
       "side": "both"
     },
@@ -11236,6 +11288,19 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemonextrastructures-1.21.1-1.3.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/IkJ2gbjT/versions/if8INxVC/cobblemonextrastructures-1.21.1-1.3.0-fabric.jar",
+      "sha512": "5819e2b4e136e7438559e767fe873190b52f57d8c657b0d55a4524522ac008188fde0e9dab5801b6fb5984a6807b345536acda864def876d8651c466de5a8bc8",
+      "sha1": "0ec56be1046c3cb786fdb8ac988a7b8b01508aee",
+      "size": 1136541,
+      "source": {
+        "type": "modrinth",
+        "project_id": "IkJ2gbjT",
+        "version_id": "if8INxVC"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemonminigames-fabric-4.4.0+cobblemon1.8.0.jar",
       "url": "https://cdn.modrinth.com/data/KVNtCTpr/versions/3cSA57ty/cobblemonminigames-fabric-4.4.0%2Bcobblemon1.8.0.jar",
       "sha512": "508093fc9522c6b2a3d37309f77ab4094fe1e29d56673a190ab8dc994979d2e4222b287e8fb8086ebc6c72d786af34fcc073180c5e03f81b7cbea698d56da3e9",
@@ -11245,6 +11310,19 @@
         "type": "modrinth",
         "project_id": "KVNtCTpr",
         "version_id": "3cSA57ty"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemonopponents-fabric-1.8.0.jar",
+      "url": "https://cdn.modrinth.com/data/12e2QV8Q/versions/nmq9DGIq/cobblemonopponents-fabric-1.8.0.jar",
+      "sha512": "32205040422c5d06e843328b8736a2a2c73bd049c8b4a680ea7f98787b427b08c8206366f90b73228835749135d2be0d5cf1da4db1171444e0d878049b032887",
+      "sha1": "9e8c98e4fec63041326d87fabaf1e56397c85de7",
+      "size": 30740566,
+      "source": {
+        "type": "modrinth",
+        "project_id": "12e2QV8Q",
+        "version_id": "nmq9DGIq"
       },
       "side": "both"
     },
@@ -12903,6 +12981,19 @@
         "type": "modrinth",
         "project_id": "wh0wnzrT",
         "version_id": "q5AuBuxL"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/vinurl-2.6.0+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/5PsMUIsq/versions/LzyNim32/vinurl-2.6.0%2Bmc1.21.1.jar",
+      "sha512": "4193a3b76577fd6aea923f11908ebfa7ec65ef33991031ec36ba8b2b9a075775ecd6329376cbf6b816badb402ae37f780c04f0be9215aa1ac6aa9fa17dba4961",
+      "sha1": "62b65eb7efc0daad92fa6ea15b7290c74c011993",
+      "size": 199265,
+      "source": {
+        "type": "modrinth",
+        "project_id": "5PsMUIsq",
+        "version_id": "LzyNim32"
       },
       "side": "both"
     },

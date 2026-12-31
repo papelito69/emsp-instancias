@@ -1,0 +1,12 @@
+name = "MoogsOceanStructures-universal-1.21-1.2.1.jar"
+filename = "MoogsOceanStructures-universal-1.21-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZKBkklMv/versions/9VKzGoRD/MoogsOceanStructures-universal-1.21-1.2.1.jar"
+hash-format = "sha1"
+hash = "d2630900d95e8b5b09d3147afd49947ee476351d"
+
+[update.modrinth]
+mod-id = "ZKBkklMv"
+version = "9VKzGoRD"

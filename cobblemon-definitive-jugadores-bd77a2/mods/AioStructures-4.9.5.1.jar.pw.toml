@@ -1,0 +1,12 @@
+name = "AioStructures-4.9.5.1.jar"
+filename = "AioStructures-4.9.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fhlJH7f6/versions/cBUwuLX6/AioStructures-4.9.5.1.jar"
+hash-format = "sha1"
+hash = "ccc12f4036109877be8b82f52b9b5aa9547bb876"
+
+[update.modrinth]
+mod-id = "fhlJH7f6"
+version = "cBUwuLX6"

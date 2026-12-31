@@ -1,0 +1,8 @@
+name = "VinURLConfig.json5"
+filename = "VinURLConfig.json5"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/4706a407756bed81-VinURLConfig.json5"
+hash-format = "sha1"
+hash = "4706a407756bed8195ddab14faa3b09898731775"

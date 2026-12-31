@@ -1,0 +1,12 @@
+name = "vinurl-2.6.0+mc1.21.1.jar"
+filename = "vinurl-2.6.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5PsMUIsq/versions/LzyNim32/vinurl-2.6.0%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "62b65eb7efc0daad92fa6ea15b7290c74c011993"
+
+[update.modrinth]
+mod-id = "5PsMUIsq"
+version = "LzyNim32"
