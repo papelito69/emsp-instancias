@@ -737,7 +737,7 @@ metafile = true
 
 [[files]]
 file = "config/crazyphone-client.properties.pw.toml"
-hash = "d6d88c39e7a6d1815eae6cef987145a0acf4fc4bb409782f0d8542a1cbad63db"
+hash = "050d77982fc7b340a13bd56618055edc36cf39ac4a252b65cb454ce6f5c26466"
 metafile = true
 
 [[files]]
