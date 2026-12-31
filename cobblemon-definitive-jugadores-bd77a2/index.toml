@@ -4487,7 +4487,7 @@ metafile = true
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties.pw.toml"
-hash = "f63e9b1e1fb1377e7d88c1940565f8eb52049b298e351582228a38d36f985f50"
+hash = "c6229901585ad3d9cd25b7cc1f4310df24812e3be3c226fed7b716e69df1049d"
 metafile = true
 
 [[files]]
