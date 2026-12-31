@@ -1,0 +1,8 @@
+name = "Mythical Exploration 1.2.zip"
+filename = "Mythical Exploration 1.2.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/5ca79c1cbcde0a04-Mythical_Exploration_1.2.zip"
+hash-format = "sha1"
+hash = "5ca79c1cbcde0a04e31d39a1edd605d376f4dc1a"

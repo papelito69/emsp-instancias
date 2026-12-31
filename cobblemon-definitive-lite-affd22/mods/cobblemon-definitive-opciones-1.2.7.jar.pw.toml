@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-opciones-1.2.7.jar"
+filename = "cobblemon-definitive-opciones-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/3c79321b5a3c2122-cobblemon-definitive-opciones-1.2.7.jar"
+hash-format = "sha1"
+hash = "3c79321b5a3c212217d7ff8fa1395f87083dc9a4"

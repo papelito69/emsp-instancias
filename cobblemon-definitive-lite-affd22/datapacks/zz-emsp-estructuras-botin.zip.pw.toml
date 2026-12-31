@@ -1,0 +1,8 @@
+name = "zz-emsp-estructuras-botin.zip"
+filename = "zz-emsp-estructuras-botin.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/a9b96a2ceca80ba7-zz-emsp-estructuras-botin.zip"
+hash-format = "sha1"
+hash = "a9b96a2ceca80ba7fd95844c81d33cb518de1518"
