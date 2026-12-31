@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.107",
+  "version": "1.0.108",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -85,9 +85,9 @@
     },
     {
       "path": "config/ReactiveMusic.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/026e50bfb27cb628-ReactiveMusic.json5",
-      "sha1": "026e50bfb27cb628cf8560dfe5da87da797afb57",
-      "size": 460,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/7113627780002f9e-ReactiveMusic.json5",
+      "sha1": "7113627780002f9e2742cb29c36d006c5b1a292b",
+      "size": 472,
       "source": {
         "type": "url"
       },
