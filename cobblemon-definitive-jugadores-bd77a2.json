@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.89",
+  "version": "1.0.90",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -8295,9 +8295,9 @@
     },
     {
       "path": "config/roughlyenoughitems/config.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/f87a3ba66abc1ab8-config.json5",
-      "sha1": "f87a3ba66abc1ab8e4a062e4748ff08a23cd4146",
-      "size": 5542,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/b56001f087f7cd2b-config.json5",
+      "sha1": "b56001f087f7cd2b6aa2c9640e4bd813b07e1a1a",
+      "size": 5612,
       "source": {
         "type": "url"
       },
@@ -8325,8 +8325,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/8485a00635f42ff8-pinyin.properties",
-      "sha1": "8485a00635f42ff8046f816d483eb7f46dcbb853",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e7a984f44245136e-pinyin.properties",
+      "sha1": "e7a984f44245136ee99f1b1c48f895c79d775c52",
       "size": 48,
       "source": {
         "type": "url"
@@ -8335,8 +8335,8 @@
     },
     {
       "path": "config/roughlyenoughitems/pinyin_double.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/483267935e0594ed-pinyin_double.properties",
-      "sha1": "483267935e0594ed52b016bb8c297492f3fdfc78",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/6e22b76b6c5ccd26-pinyin_double.properties",
+      "sha1": "6e22b76b6c5ccd26fae48e18af04d36cecdc46f7",
       "size": 73,
       "source": {
         "type": "url"
