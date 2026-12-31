@@ -4472,7 +4472,7 @@ metafile = true
 
 [[files]]
 file = "config/voicechat/player-volumes.properties.pw.toml"
-hash = "a3bd6c9edc6b7d2d96e1296b50d1c2bb5a6638579524ca762f2c9f1ab9d87858"
+hash = "7d227399b8dded38f4ef261c91a71f88750b1ffe0dad870efc51c721534fec89"
 metafile = true
 
 [[files]]
@@ -4482,7 +4482,7 @@ metafile = true
 
 [[files]]
 file = "config/voicechat/username-cache.json.pw.toml"
-hash = "ce96144634c754779a794dedd61ddf158dd6a67a6271b970beb9e630814a864b"
+hash = "39585d5ed52429ab166691b42e52edb31b56dcfb7fd6513e0275b7cd294f7dc9"
 metafile = true
 
 [[files]]

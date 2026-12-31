@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.108",
+  "version": "1.0.109",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -8955,9 +8955,9 @@
     },
     {
       "path": "config/voicechat/player-volumes.properties",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d8e9452571fd4c6f-player-volumes.properties",
-      "sha1": "d8e9452571fd4c6f85b17d12dcf9fc3929d441ff",
-      "size": 132,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/accae0eab839881c-player-volumes.properties",
+      "sha1": "accae0eab839881c0630998bc89e4169bf0ad2cb",
+      "size": 197,
       "source": {
         "type": "url"
       },
@@ -8975,9 +8975,9 @@
     },
     {
       "path": "config/voicechat/username-cache.json",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/e1b968838aaaf1d0-username-cache.json",
-      "sha1": "e1b968838aaaf1d05d0fceacd4ae892e023db70c",
-      "size": 46,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/201e7723514b90eb-username-cache.json",
+      "sha1": "201e7723514b90eb6d36e55bfe8b43afe9646691",
+      "size": 95,
       "source": {
         "type": "url"
       },

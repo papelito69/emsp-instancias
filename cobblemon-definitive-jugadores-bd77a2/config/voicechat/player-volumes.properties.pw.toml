@@ -3,6 +3,6 @@ filename = "player-volumes.properties"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d8e9452571fd4c6f-player-volumes.properties"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/accae0eab839881c-player-volumes.properties"
 hash-format = "sha1"
-hash = "d8e9452571fd4c6f85b17d12dcf9fc3929d441ff"
+hash = "accae0eab839881c0630998bc89e4169bf0ad2cb"
