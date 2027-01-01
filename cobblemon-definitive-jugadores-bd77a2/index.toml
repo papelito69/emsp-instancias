@@ -4147,7 +4147,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/favorites.json5.pw.toml"
-hash = "5772af9d3726ebe07f3074eed8a2bf2c215c923fa5e6bac1c3d76da1e7759ad2"
+hash = "8c479d1aaa8c4cfbb6003aaf9756d0293bf06a5a3b3f2d40187bbc16778fd17a"
 metafile = true
 
 [[files]]
@@ -4487,7 +4487,7 @@ metafile = true
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties.pw.toml"
-hash = "37cf8e1de34fe804dacbfabdb02fee0cdd4a25b72a1b68d6d1b995783f36b34e"
+hash = "39b44438724637078fd22c8131d2d303862e13c834aa11912aa1df08a297c229"
 metafile = true
 
 [[files]]
