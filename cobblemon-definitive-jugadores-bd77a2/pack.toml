@@ -1,12 +1,12 @@
 name = "Cobblemon EMSP Edition"
 author = "papelito69"
-version = "1.0.127"
+version = "1.0.128"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f9469c1f682a206fdc53688aaacfee9c5eee482f215611c06435ffe96ae619d1"
+hash = "355b5aa74c77490cb0e3cc5f8a28df4b8052ec7270cc148a44045743bf047002"
 
 [versions]
 minecraft = "1.21.1"

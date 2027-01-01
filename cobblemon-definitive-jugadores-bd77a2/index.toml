@@ -5611,11 +5611,6 @@ hash = "7a114e76297ea0865128c51652297af5a639b3c27d4172e0b8fce147b63b1e4e"
 metafile = true
 
 [[files]]
-file = "mods/easy-utility-mc-1.6.0-fabric-1.21.1.jar.pw.toml"
-hash = "34313a8963f68b7951359111eee268e1d3724a743ea9e171ac75e4ef257e82e0"
-metafile = true
-
-[[files]]
 file = "mods/easy-utility-mc-1.6.1-fabric-1.21.1.jar.pw.toml"
 hash = "910d720ee9044dc5fe7c052a0da7d089ad3d783069aa13a87f8334e66f0670d9"
 metafile = true
