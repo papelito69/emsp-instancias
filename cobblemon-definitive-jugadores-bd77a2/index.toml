@@ -4032,7 +4032,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "57b6a552037d17948a4d3e611f77e7bec05c76522bad0bdd58a26b5e0ea40ae2"
+hash = "71e870d19810fc3d092778f42b3fe4902c13a0ebb97d05cc1b13b34cf91f2bd7"
 metafile = true
 
 [[files]]
