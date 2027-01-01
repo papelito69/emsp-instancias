@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon EMSP Edition - Lite",
-  "version": "1.0.55",
+  "version": "1.0.56",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -11536,10 +11536,11 @@
       "side": "both"
     },
     {
-      "path": "mods/easy-utility-mc-1.6.0-fabric-1.21.1.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e0ce9f35535c91c4-easy-utility-mc-1.6.0-fabric-1.21.1.jar",
-      "sha1": "e0ce9f35535c91c445500d448ddeda4a51400230",
-      "size": 83832,
+      "path": "mods/easy-utility-mc-1.6.1-fabric-1.21.1.jar",
+      "url": "https://github.com/papelito69/emsp-mods/releases/download/easy-utility-1.6.1_fabric_1.21.1/easy-utility-mc-1.6.1-fabric-1.21.1.jar",
+      "sha512": "204b759970d25124f37b557a4421457554fa6c5a4ae7c204c1fc4d8314b19ddb9de57f7d760b16ce9c9cee7fcbba36be19a5fb9243778893d6c0f03669659041",
+      "sha1": "7559561572e034a75b6b5b8381ced18244f770ee",
+      "size": 84915,
       "source": {
         "type": "url"
       },
