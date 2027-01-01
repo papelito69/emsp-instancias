@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-insignias-1.0.0.jar"
+filename = "cobblemon-definitive-insignias-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c1c76972a00f7d92-cobblemon-definitive-insignias-1.0.0.jar"
+hash-format = "sha1"
+hash = "c1c76972a00f7d926f41c6bc9e567f2ecb38e4fe"

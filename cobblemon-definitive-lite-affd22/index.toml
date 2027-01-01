@@ -5271,6 +5271,11 @@ hash = "956cef46cea70a8bbb0b27a6958f5aa68401ab74d2aec8f5d3aaa7766d54e009"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-insignias-1.0.0.jar.pw.toml"
+hash = "3a876ff9020a3ddc7adcb69926ae6f43cf4cf100fa22987091c397f1adda99c7"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-investigaciones-1.0.0.jar.pw.toml"
 hash = "6d784212b93eca67a8fe4c9ef72c563ed2fff48b9eeb0cec713aaf70c4d225fb"
 metafile = true
@@ -5291,8 +5296,8 @@ hash = "24ab5c2ec6b44b267f7dfc58c863d7267950ad1ac056b08daf4171bfd0c6eb49"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-opciones-1.2.7.jar.pw.toml"
-hash = "2f134f1dd2e2e45e65ded30b3f10d3b38d54bed2a13f9c7f330a5430fe3284f6"
+file = "mods/cobblemon-definitive-opciones-1.2.8.jar.pw.toml"
+hash = "46983efe6ea4838a611186d652fdf748cb19fd6fd10be113395ae95a87d6edaf"
 metafile = true
 
 [[files]]
