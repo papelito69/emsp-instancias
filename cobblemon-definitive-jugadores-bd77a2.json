@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.116",
+  "version": "1.0.117",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -9523,6 +9523,16 @@
       "side": "both"
     },
     {
+      "path": "datapacks/zz-emsp-recetas.zip",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/952f29235b35c90a-zz-emsp-recetas.zip",
+      "sha1": "952f29235b35c90acaf70c350b5dc0033b5cfb32",
+      "size": 240376,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/AdvancementPlaques-1.21.1-fabric-1.6.8.jar",
       "url": "https://cdn.modrinth.com/data/9NM0dXub/versions/g0SNjiMq/AdvancementPlaques-1.21.1-fabric-1.6.8.jar",
       "sha512": "32afe425aecefaaca94abedec39d5a5bfaaa7361a0f36e92577ff70d4003cf9587750213b83693da0da8716f5e2da6e7f68932cc5c19f9ad330977144ab355b1",
@@ -10886,6 +10896,16 @@
       "side": "both"
     },
     {
+      "path": "mods/cobblemon-definitive-asientos-1.0.4.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/90a4171e5c6c9118-cobblemon-definitive-asientos-1.0.4.jar",
+      "sha1": "90a4171e5c6c9118dccd29a5a832705c1ce68c3b",
+      "size": 14286,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
       "path": "mods/cobblemon-definitive-aventura-1.3.0.jar",
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/324fce53b1408596-cobblemon-definitive-aventura-1.3.0.jar",
       "sha1": "324fce53b14085967b8c296354e13fc8786ccd1f",
@@ -10980,6 +11000,16 @@
       "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/39adc4eac284cb11-cobblemon-definitive-historia-1.0.1.jar",
       "sha1": "39adc4eac284cb1187c0e16be5e8cd8f478c7db8",
       "size": 1050533,
+      "source": {
+        "type": "url"
+      },
+      "side": "both"
+    },
+    {
+      "path": "mods/cobblemon-definitive-hitbox-1.0.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/4c640a9563e3f74e-cobblemon-definitive-hitbox-1.0.0.jar",
+      "sha1": "4c640a9563e3f74ed5b1e4bbe9242382000b8555",
+      "size": 1987,
       "source": {
         "type": "url"
       },

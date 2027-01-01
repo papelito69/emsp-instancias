@@ -4736,6 +4736,11 @@ hash = "a3dbb635e8df92b52594db197fa43c583cc4c328434e95e819b65fd1c94bc85c"
 metafile = true
 
 [[files]]
+file = "datapacks/zz-emsp-recetas.zip.pw.toml"
+hash = "4dad52810b3f6d7da5302becc37db80194fa6e34f698ce0205343352063a0bcc"
+metafile = true
+
+[[files]]
 file = "mods/AdvancementPlaques-1.21.1-fabric-1.6.8.jar.pw.toml"
 hash = "4de410aacb91375ef7b0356710201dfb88d54bf31adef909b78f439d2702c407"
 metafile = true
@@ -5266,6 +5271,11 @@ hash = "601c89a297589330b233da76bb777be8a3782ccf38b6bb33248b89d1589b9af6"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-asientos-1.0.4.jar.pw.toml"
+hash = "929e16314167215915a4f04f855cc60456f28ef6de2ab486dcfc697c298d4441"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-aventura-1.3.0.jar.pw.toml"
 hash = "8702ff6c381f0538fd4ae5aaadabf580e1a1c531b176c34123990790b8d955f8"
 metafile = true
@@ -5313,6 +5323,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-historia-1.0.1.jar.pw.toml"
 hash = "eca46c3af91e0c27695400c8b7c1e0bed120380af4b5d4ff53a3cdf74928e371"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-hitbox-1.0.0.jar.pw.toml"
+hash = "b702fcff9f4bedb03d6ebf2af7a6777e27bebd435d2096090d2f3877a268e889"
 metafile = true
 
 [[files]]

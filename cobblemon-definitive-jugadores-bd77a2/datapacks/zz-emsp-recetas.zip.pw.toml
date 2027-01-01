@@ -1,0 +1,8 @@
+name = "zz-emsp-recetas.zip"
+filename = "zz-emsp-recetas.zip"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/952f29235b35c90a-zz-emsp-recetas.zip"
+hash-format = "sha1"
+hash = "952f29235b35c90acaf70c350b5dc0033b5cfb32"
