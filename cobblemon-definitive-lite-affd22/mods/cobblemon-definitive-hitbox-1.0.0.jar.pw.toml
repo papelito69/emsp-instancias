@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-hitbox-1.0.0.jar"
+filename = "cobblemon-definitive-hitbox-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/4c640a9563e3f74e-cobblemon-definitive-hitbox-1.0.0.jar"
+hash-format = "sha1"
+hash = "4c640a9563e3f74ed5b1e4bbe9242382000b8555"
