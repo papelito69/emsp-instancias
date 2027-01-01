@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-lite-affd22",
   "name": "Cobblemon EMSP Edition - Lite",
-  "version": "1.0.54",
+  "version": "1.0.55",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -10779,10 +10779,10 @@
       "side": "both"
     },
     {
-      "path": "mods/cobblemon-definitive-comercio-1.0.0.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/547019d56c9f971d-cobblemon-definitive-comercio-1.0.0.jar",
-      "sha1": "547019d56c9f971d965c632e41a1a6db05556c99",
-      "size": 13647,
+      "path": "mods/cobblemon-definitive-comercio-1.1.0.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c91dcbb13e1fe713-cobblemon-definitive-comercio-1.1.0.jar",
+      "sha1": "c91dcbb13e1fe713ebb73189b5875bd445f52efd",
+      "size": 13970,
       "source": {
         "type": "url"
       },
@@ -10869,10 +10869,10 @@
       "side": "both"
     },
     {
-      "path": "mods/cobblemon-definitive-insignias-1.0.0.jar",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/c1c76972a00f7d92-cobblemon-definitive-insignias-1.0.0.jar",
-      "sha1": "c1c76972a00f7d926f41c6bc9e567f2ecb38e4fe",
-      "size": 15918,
+      "path": "mods/cobblemon-definitive-insignias-1.0.1.jar",
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-lite-affd22/e41e7850ec908800-cobblemon-definitive-insignias-1.0.1.jar",
+      "sha1": "e41e7850ec908800452a17a4cb0471e5f20ccf36",
+      "size": 18958,
       "source": {
         "type": "url"
       },
