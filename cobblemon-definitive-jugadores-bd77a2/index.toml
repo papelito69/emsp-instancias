@@ -5286,11 +5286,6 @@ hash = "bd2a92d4bf463ddba93584153cb7bc8f3267ee4ea2008d2beac650a3c9d30a2c"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-definitive-comercio-1.0.0.jar.pw.toml"
-hash = "0450892c5823b98003bacb801a7e3346addea3c602d34753a25d1b2f08752251"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-definitive-comercio-1.1.0.jar.pw.toml"
 hash = "eb0785871121dc833daa14112c1cf5b79272aa991ec1b69640c7cfca4c3d73e9"
 metafile = true
@@ -5333,11 +5328,6 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-hitbox-1.0.0.jar.pw.toml"
 hash = "b702fcff9f4bedb03d6ebf2af7a6777e27bebd435d2096090d2f3877a268e889"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-definitive-insignias-1.0.0.jar.pw.toml"
-hash = "6661b2f077c7e4b635e5d75195c00526f361a18880bac4d20d7f9e6107d45e74"
 metafile = true
 
 [[files]]
