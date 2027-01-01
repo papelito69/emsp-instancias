@@ -2,7 +2,7 @@
   "format": 1,
   "id": "gh-papelito69-cobblemon-definitive-jugadores-bd77a2",
   "name": "Cobblemon EMSP Edition",
-  "version": "1.0.129",
+  "version": "1.0.130",
   "author": "papelito69",
   "description": "Instancia compartida con EMSP",
   "minecraft": "1.21.1",
@@ -8305,9 +8305,9 @@
     },
     {
       "path": "config/roughlyenoughitems/favorites.json5",
-      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/21b25fbec28115bc-favorites.json5",
-      "sha1": "21b25fbec28115bcff0aceaee28ae66a5f7e85a4",
-      "size": 2557,
+      "url": "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/a59615b74958f944-favorites.json5",
+      "sha1": "a59615b74958f9446639de18999ea6742dc315d4",
+      "size": 2688,
       "source": {
         "type": "url"
       },
