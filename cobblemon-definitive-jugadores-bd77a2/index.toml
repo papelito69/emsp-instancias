@@ -372,7 +372,7 @@ metafile = true
 
 [[files]]
 file = "config/cobblemon-battle-extras.json.pw.toml"
-hash = "28248583e086d4195e3b051cb7fc6b7c72b7462521334ca18cc5c56423239831"
+hash = "6fa8a1c724accf25a35db5eeded50eb227e23af74ddcbdb92e79db30c0888b74"
 metafile = true
 
 [[files]]
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "958fc11127643ec2d4fe91c1ada0a8f0be6d009ab03176214713016220a94baa"
+hash = "72ea5fa5ce87019fef8880bed690334d158e24c3745249f56cb68303038485b2"
 metafile = true
 
 [[files]]
@@ -3872,7 +3872,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "e92aa47bf166c455d11b8437890154dff46cee566e143ef207cd6b4e3bed4e81"
+hash = "5efa652f10d46093d0578d0f1360ea147ab061dfaee2619a8c646c35d6a2749b"
 metafile = true
 
 [[files]]
@@ -4032,7 +4032,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "d5df96e93656210ccab16cb1fc37d60abce8bcf7d2c0d6d6a4651fad6c8d6f04"
+hash = "57b6a552037d17948a4d3e611f77e7bec05c76522bad0bdd58a26b5e0ea40ae2"
 metafile = true
 
 [[files]]
@@ -4147,7 +4147,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/favorites.json5.pw.toml"
-hash = "5dfd73c56942ac5c991e635e0891e5e4bbca7e52bc4220d67dc003325350c06d"
+hash = "705923f5fa93a4192a31382a4fd69dd182e32d40dd35ce8b09c0fc2f12a662d8"
 metafile = true
 
 [[files]]
@@ -4157,12 +4157,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "a4b6a4531895dcb404dc526ca3218a0f8f3049409078f9521fcaf4391aa9fbfc"
+hash = "18f3257a50fba0f8bf8a4df934a66d296f61a467bbf573ab1536c7df713a9bcb"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "80389cc9cfeaa153a9303fdfe84191482375ffd75f1b1b13579e71adbed4db64"
+hash = "c670a820654e9506a940a298a7c59321cd3633755b001191c5df614cd9f4fe06"
 metafile = true
 
 [[files]]
@@ -4472,7 +4472,7 @@ metafile = true
 
 [[files]]
 file = "config/voicechat/player-volumes.properties.pw.toml"
-hash = "7d227399b8dded38f4ef261c91a71f88750b1ffe0dad870efc51c721534fec89"
+hash = "35d4da2748916844344e9172b6d3601f6c2d6fc6589f24f8a8a6fd091db46869"
 metafile = true
 
 [[files]]
