@@ -1,0 +1,8 @@
+name = "easy-utility-mc-1.6.1-fabric-1.21.1.jar"
+filename = "easy-utility-mc-1.6.1-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-mods/releases/download/easy-utility-1.6.1_fabric_1.21.1/easy-utility-mc-1.6.1-fabric-1.21.1.jar"
+hash-format = "sha1"
+hash = "7559561572e034a75b6b5b8381ced18244f770ee"

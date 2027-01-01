@@ -5616,6 +5616,11 @@ hash = "34313a8963f68b7951359111eee268e1d3724a743ea9e171ac75e4ef257e82e0"
 metafile = true
 
 [[files]]
+file = "mods/easy-utility-mc-1.6.1-fabric-1.21.1.jar.pw.toml"
+hash = "910d720ee9044dc5fe7c052a0da7d089ad3d783069aa13a87f8334e66f0670d9"
+metafile = true
+
+[[files]]
 file = "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar.pw.toml"
 hash = "610de0e96db8ebffaf244dd19bedeb072e5ef65c5a4a3698e60133866613eb9f"
 metafile = true
