@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "d1abb7d8a92f8490d89bc0eb54cbbc2056b824e3225916b0673765734909c279"
+hash = "7625ff3f5372737672069a4127f99664b55bf0194e02eb326dfc64f39c439a09"
 metafile = true
 
 [[files]]
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "15187076bbcf6a4f8571e1d4e68bf21642b3586d87166f516a417b534d87e173"
+hash = "c750fcbb96f2c452429171f3cd047a748530aa6da933c1035e09c902be3c8176"
 metafile = true
 
 [[files]]
@@ -3872,7 +3872,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "5ec6fcadf77db7672796ac464a97eb95e59a956e3960268d725f5a82f911006c"
+hash = "55af2f1e50b5eeef87828b505572f998ed50379826815b0144b4ad5f979005b4"
 metafile = true
 
 [[files]]
@@ -3962,7 +3962,7 @@ metafile = true
 
 [[files]]
 file = "config/modernfix-mixins.properties.pw.toml"
-hash = "09cdfa4bd5b217c06e0696ec0a603432e71c4559af0cd563d0f96a1ea1e6153e"
+hash = "e6032b75caa1554fe73cf915964cafb360f3d58c65a1b7662ec58a3470fbfe17"
 metafile = true
 
 [[files]]
@@ -4032,7 +4032,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "72e466fa514645cd9b363630c50c5fb4366da50cbad1718375ec19ab8b32293f"
+hash = "cba5b1abebe8eb33bde815232120676e5c52811aa34a4d6a7f25c537eb6a44df"
 metafile = true
 
 [[files]]
@@ -4157,12 +4157,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "e861f1fc8be45b770243394b90bfb609317a932f61f920a8fe1f6493e862cf55"
+hash = "7fee380ad38ba87687fa459046486d27cb55033ee96578afb03f3645fef88bc2"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "94ae71369e3c12d3f3f4dc534d94476c770b1a17e4720ccca1057a34291878e0"
+hash = "469b6c674e45d65d0899e1cb1938389c50ae5d8b5641e3ed90cf5f037a893033"
 metafile = true
 
 [[files]]
@@ -5801,6 +5801,11 @@ hash = "82e9138240266a94112da82eddc9d5b6b1151e212cf45fabf0c95d93f89b0e27"
 metafile = true
 
 [[files]]
+file = "mods/litematica-fabric-1.21-0.19.61.jar.pw.toml"
+hash = "dc84664c61d81003641055ea6482bec70d8fabe5375744294a6f9d68281b7793"
+metafile = true
+
+[[files]]
 file = "mods/lithium-fabric-0.15.4-mc1.21.1.jar.pw.toml"
 hash = "30198b674bb79072e7a0f379dd9e842348d123e58bbceadbb51ac5e22b4004bf"
 metafile = true
@@ -5818,6 +5823,11 @@ metafile = true
 [[files]]
 file = "mods/lootr-fabric-1.21.1-1.11.38.128.jar.pw.toml"
 hash = "3aaf8eb76977c9968cceefc39edeaf0c3f3f511d32945b9ee975233b471408db"
+metafile = true
+
+[[files]]
+file = "mods/malilib-fabric-1.21-0.21.10.jar.pw.toml"
+hash = "559320ccb2058acd13c9dd9218631ca9133251e311b2d202a390288f267cf3e9"
 metafile = true
 
 [[files]]
