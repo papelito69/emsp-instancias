@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "config/DistantHorizons.toml.pw.toml"
-hash = "443a55e9191f3bd7f4c06bf9cd9bde5eb258eba586570515f7a3196786f4807c"
+hash = "245a6387271ba9d0c1e34c189d1fa1c44f7173e4a72f7c0713de49777dee84ea"
 metafile = true
 
 [[files]]
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "58e0ea188b42c5c07d1e715d50daa71abb13079539257183d87e41ebba3ca5ec"
+hash = "e9747adc23fde71d436ef2e1a7441814a9b57b391e501021994003e24b4d9d85"
 metafile = true
 
 [[files]]
@@ -3872,7 +3872,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "c73a937a6e987b013c910e884c724b1e2c1ca771134ab9c8acef7c1260540452"
+hash = "85afa5b87228d8941c4e36bff8afa285a02886b7fa852438cf2bc21e90394cd9"
 metafile = true
 
 [[files]]
@@ -4032,7 +4032,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "564ec8093aa7d13b1603ad8bf443b025aa4ea943d64f7ec00ea55076405d54c8"
+hash = "d63fb92e242df9ae4837b7b12e148776fa7358c2fab4906760d22156bd07f34b"
 metafile = true
 
 [[files]]
@@ -4147,7 +4147,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/favorites.json5.pw.toml"
-hash = "9a3778a68d5028560fa8f55ceed1583e32fb340210ce4afb20239cba92dbdaae"
+hash = "2c3ae87f5fbc26730019e8aff44435864aac41b1cbb2533bd17e566b0c53e26b"
 metafile = true
 
 [[files]]
@@ -4157,12 +4157,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "ae410e4eed49803c4e70c9ead999700e86d5f2647ce9fdea22fe6562a546c713"
+hash = "2ad59b0a3227fc2f86a54a50cdf39e03937cca0a66b038ac0b58235da113da67"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "1a314c4954af4afee8290f3ce22699c834fc38724fc777cc0563683cebc3ef97"
+hash = "fcb1da86606268120ca47b1a06fec03adf2e3886bdffba621bbd1689c7679226"
 metafile = true
 
 [[files]]
@@ -5278,6 +5278,11 @@ metafile = true
 [[files]]
 file = "mods/cobblemon-definitive-aventura-1.3.0.jar.pw.toml"
 hash = "8702ff6c381f0538fd4ae5aaadabf580e1a1c531b176c34123990790b8d955f8"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-definitive-botin-pasture-1.0.0.jar.pw.toml"
+hash = "89cc171502cc012552b817bfd34b9cab4aedb8dbc95b680c20e25d52c79f3846"
 metafile = true
 
 [[files]]

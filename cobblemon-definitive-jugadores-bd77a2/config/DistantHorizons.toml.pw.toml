@@ -3,6 +3,6 @@ filename = "DistantHorizons.toml"
 side = "both"
 
 [download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/91284ef9fc85e646-DistantHorizons.toml"
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/b375ed07ce035575-DistantHorizons.toml"
 hash-format = "sha1"
-hash = "91284ef9fc85e646c1a019139c7ca020f51b26e8"
+hash = "b375ed07ce035575cedb9428e590d5ffa941bdca"

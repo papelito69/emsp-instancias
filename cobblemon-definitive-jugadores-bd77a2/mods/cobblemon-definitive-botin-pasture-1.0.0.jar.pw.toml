@@ -1,0 +1,8 @@
+name = "cobblemon-definitive-botin-pasture-1.0.0.jar"
+filename = "cobblemon-definitive-botin-pasture-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/d9ef0c77da52ab8c-cobblemon-definitive-botin-pasture-1.0.0.jar"
+hash-format = "sha1"
+hash = "d9ef0c77da52ab8ca6c20d81850c16eb937240f9"
