@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "37790cdb017f6460d3a71352506fe6c47eed4fcd7047cd37c6d93304b35e377d"
+hash = "d1abb7d8a92f8490d89bc0eb54cbbc2056b824e3225916b0673765734909c279"
 metafile = true
 
 [[files]]
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "a5677ab3c23aaa6ca6662ba9569b3416edfc8fe968e7fe21eac7c09d90c7f2ab"
+hash = "a655af17e22dee244396a41d1235bb1fa2f920709379daa07aa77b942e108dba"
 metafile = true
 
 [[files]]
@@ -3872,7 +3872,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "6478107ffcc249149aecc593bb18f7b03311133ed53a5408015521de2b947748"
+hash = "d8d37e450409bb14553d503b922c36e27ade8aca13eb7be6e1551b5c0fe79e46"
 metafile = true
 
 [[files]]
@@ -3907,7 +3907,7 @@ metafile = true
 
 [[files]]
 file = "config/jade/usernamecache.json.pw.toml"
-hash = "3b85a635ea955f1343ee585d53fb31d18e4e515b5155eb6273552d71a3baf980"
+hash = "65dcc7541517726788351d716fed388f6dd440b8afa95601b72fe6739a417a98"
 metafile = true
 
 [[files]]
@@ -4052,7 +4052,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "100f56a27911f8595d3312825546926db90414dfe558ed8b0850c541c0ce4ebf"
+hash = "6e4e59dd27675117b2454a4cc75b1219015e25da7d058d25f7fc1689b3cdec45"
 metafile = true
 
 [[files]]
@@ -4167,7 +4167,7 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/favorites.json5.pw.toml"
-hash = "2c3ae87f5fbc26730019e8aff44435864aac41b1cbb2533bd17e566b0c53e26b"
+hash = "3beb2128dc52a1a3f8822ca82ff13bb7fff9f349c0d21341c0ad7956bacc1d03"
 metafile = true
 
 [[files]]
@@ -4177,12 +4177,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "32160e9c713e042f7b66f82a1fcacb450f339b89d7448f1554350848e70df24b"
+hash = "b33cf0a3bed0a5e2fe81c85e27d15d3ec2e96cefa1fef490fa44d518039b3a3c"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "8569522b3f6197653f1c85e192af19043c5cd72c287f615d79795bc93e43559c"
+hash = "6298895491d0e8bf08850a793bd664dfb2bae96955357bedd2ceb4253a32d31a"
 metafile = true
 
 [[files]]
@@ -4507,7 +4507,7 @@ metafile = true
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties.pw.toml"
-hash = "39b44438724637078fd22c8131d2d303862e13c834aa11912aa1df08a297c229"
+hash = "37cf8e1de34fe804dacbfabdb02fee0cdd4a25b72a1b68d6d1b995783f36b34e"
 metafile = true
 
 [[files]]
