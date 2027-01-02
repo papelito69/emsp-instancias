@@ -32,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "config/PaginatedAdvancements.json5.pw.toml"
-hash = "26cbacf5ad077ab0a3ac00dfc5d8fef195054504bcb577068ebf244a269895dd"
+hash = "fb2ed1b20afd2bea180c13862b85da7236bc70d06841120b19344f7f406ddc02"
 metafile = true
 
 [[files]]
