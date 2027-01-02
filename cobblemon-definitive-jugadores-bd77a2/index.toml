@@ -3872,7 +3872,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "8cfee01923d817cc495aedab92d5f07bba94e6ae93ce399fa173a1a0ef677419"
+hash = "5ec6fcadf77db7672796ac464a97eb95e59a956e3960268d725f5a82f911006c"
 metafile = true
 
 [[files]]
