@@ -1,8 +1,0 @@
-name = "combate_iv.json"
-filename = "combate_iv.json"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/13d03fd718006379-combate_iv.json"
-hash-format = "sha1"
-hash = "13d03fd71800637990545329acfbbff42ddcaa29"

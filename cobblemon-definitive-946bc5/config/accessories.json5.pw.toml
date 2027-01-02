@@ -1,8 +1,0 @@
-name = "accessories.json5"
-filename = "accessories.json5"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/dd0b30eec8a3de68-accessories.json5"
-hash-format = "sha1"
-hash = "dd0b30eec8a3de68c1b9141ec062a6b1c4bc767c"

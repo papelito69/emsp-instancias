@@ -1,8 +1,0 @@
-name = "cobeffectiveness.json"
-filename = "cobeffectiveness.json"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/d00d0b0bfca8c43c-cobeffectiveness.json"
-hash-format = "sha1"
-hash = "d00d0b0bfca8c43cfa87e59f27859510b3fca757"

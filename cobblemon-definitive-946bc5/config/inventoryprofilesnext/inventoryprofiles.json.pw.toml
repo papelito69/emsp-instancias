@@ -1,8 +1,0 @@
-name = "inventoryprofiles.json"
-filename = "inventoryprofiles.json"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/0ab0bdfb487b9752-inventoryprofiles.json"
-hash-format = "sha1"
-hash = "0ab0bdfb487b97527684b447158ae86fad8838c2"

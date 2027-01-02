@@ -1,8 +1,0 @@
-name = "favorites.json5"
-filename = "favorites.json5"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/8b990a9976805f98-favorites.json5"
-hash-format = "sha1"
-hash = "8b990a9976805f98b49b3d6d55881d23dad68f59"

@@ -1,8 +1,0 @@
-name = "paldea_brassius.json"
-filename = "paldea_brassius.json"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5c04bca539dce493-paldea_brassius.json"
-hash-format = "sha1"
-hash = "5c04bca539dce4931910efeed22b9e6fadc6f870"

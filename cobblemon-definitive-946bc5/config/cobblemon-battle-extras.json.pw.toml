@@ -1,8 +1,0 @@
-name = "cobblemon-battle-extras.json"
-filename = "cobblemon-battle-extras.json"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/5730e62c318c89c6-cobblemon-battle-extras.json"
-hash-format = "sha1"
-hash = "5730e62c318c89c678dfc61068ec0e0eb9133560"

@@ -1,8 +1,0 @@
-name = "paldea_larry.json"
-filename = "paldea_larry.json"
-side = "both"
-
-[download]
-url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-946bc5/9e436a1afd0e0176-paldea_larry.json"
-hash-format = "sha1"
-hash = "9e436a1afd0e01763bcefb053146041280fc7b22"
