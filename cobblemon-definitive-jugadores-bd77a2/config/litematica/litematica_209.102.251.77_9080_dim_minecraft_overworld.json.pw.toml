@@ -1,0 +1,8 @@
+name = "litematica_209.102.251.77_9080_dim_minecraft_overworld.json"
+filename = "litematica_209.102.251.77_9080_dim_minecraft_overworld.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/05659cfe990452c0-litematica_209.102.251.77_9080_dim_minecraft_overworld.json"
+hash-format = "sha1"
+hash = "05659cfe990452c0724fed43871164c07113285e"

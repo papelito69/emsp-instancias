@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "config/ReactiveMusic.json5.pw.toml"
-hash = "7625ff3f5372737672069a4127f99664b55bf0194e02eb326dfc64f39c439a09"
+hash = "37790cdb017f6460d3a71352506fe6c47eed4fcd7047cd37c6d93304b35e377d"
 metafile = true
 
 [[files]]
@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties.pw.toml"
-hash = "c750fcbb96f2c452429171f3cd047a748530aa6da933c1035e09c902be3c8176"
+hash = "a5677ab3c23aaa6ca6662ba9569b3416edfc8fe968e7fe21eac7c09d90c7f2ab"
 metafile = true
 
 [[files]]
@@ -3872,7 +3872,7 @@ metafile = true
 
 [[files]]
 file = "config/iris.properties.pw.toml"
-hash = "55af2f1e50b5eeef87828b505572f998ed50379826815b0144b4ad5f979005b4"
+hash = "6478107ffcc249149aecc593bb18f7b03311133ed53a5408015521de2b947748"
 metafile = true
 
 [[files]]
@@ -3931,6 +3931,16 @@ hash = "6f5ecb3bad50c371e56bd806854f5efe05d7985639653ceec098fcfe2a11a88e"
 metafile = true
 
 [[files]]
+file = "config/litematica/litematica_209.102.251.77_9080.json.pw.toml"
+hash = "41e35d26c5ee020927a34565daec16d5d4f2aa3285f8581bbd444378fa89fc69"
+metafile = true
+
+[[files]]
+file = "config/litematica/litematica_209.102.251.77_9080_dim_minecraft_overworld.json.pw.toml"
+hash = "089eba3e50863a57d306d3c15c1465c0e3f86c13709407588349f217f1f25c81"
+metafile = true
+
+[[files]]
 file = "config/lithium.properties.pw.toml"
 hash = "ee229b47ba51015d021b2bc071717234853b66cca916a2eb4dc4bfba986b83d3"
 metafile = true
@@ -3943,6 +3953,11 @@ metafile = true
 [[files]]
 file = "config/lootr.json.pw.toml"
 hash = "bfb96a12058017da12c06a153e092385f98a182be082062132abddd3baad0840"
+metafile = true
+
+[[files]]
+file = "config/malilib.json.pw.toml"
+hash = "badf766659f3d480d004110e2cc73b48f1493bfb0eaccfbb54a0cb05f40c2e1d"
 metafile = true
 
 [[files]]
@@ -4037,7 +4052,7 @@ metafile = true
 
 [[files]]
 file = "config/packetfixer.properties.pw.toml"
-hash = "cba5b1abebe8eb33bde815232120676e5c52811aa34a4d6a7f25c537eb6a44df"
+hash = "100f56a27911f8595d3312825546926db90414dfe558ed8b0850c541c0ce4ebf"
 metafile = true
 
 [[files]]
@@ -4162,12 +4177,12 @@ metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin.properties.pw.toml"
-hash = "7fee380ad38ba87687fa459046486d27cb55033ee96578afb03f3645fef88bc2"
+hash = "32160e9c713e042f7b66f82a1fcacb450f339b89d7448f1554350848e70df24b"
 metafile = true
 
 [[files]]
 file = "config/roughlyenoughitems/pinyin_double.properties.pw.toml"
-hash = "469b6c674e45d65d0899e1cb1938389c50ae5d8b5641e3ed90cf5f037a893033"
+hash = "8569522b3f6197653f1c85e192af19043c5cd72c287f615d79795bc93e43559c"
 metafile = true
 
 [[files]]
