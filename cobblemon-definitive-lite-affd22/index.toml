@@ -5221,6 +5221,11 @@ hash = "1d9f3916e5442477f8367a5ec236609dde74e90b215a3881133b783c51c6826a"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-definitive-botin-pasture-1.0.0.jar.pw.toml"
+hash = "6f5376c845bfcd74d3b1fb17fdb117d403f3101d162db8321175b34884676029"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-definitive-casino-1.0.1.jar.pw.toml"
 hash = "841d87ce0ce80f54044e3514afcc9791bbea743202139ec2d1f99851fd56b22e"
 metafile = true
