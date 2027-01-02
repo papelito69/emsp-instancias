@@ -3926,6 +3926,11 @@ hash = "bcd671aecf321db05f1fd17819e88e93f0da2cf453ca606b8c1791e12f72e8db"
 metafile = true
 
 [[files]]
+file = "config/litematica.json.pw.toml"
+hash = "6f5ecb3bad50c371e56bd806854f5efe05d7985639653ceec098fcfe2a11a88e"
+metafile = true
+
+[[files]]
 file = "config/lithium.properties.pw.toml"
 hash = "ee229b47ba51015d021b2bc071717234853b66cca916a2eb4dc4bfba986b83d3"
 metafile = true

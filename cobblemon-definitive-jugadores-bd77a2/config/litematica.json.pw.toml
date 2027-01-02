@@ -1,0 +1,8 @@
+name = "litematica.json"
+filename = "litematica.json"
+side = "both"
+
+[download]
+url = "https://github.com/papelito69/emsp-instancias/releases/download/emsp-cobblemon-definitive-jugadores-bd77a2/4ed5f63c1fb3ce3e-litematica.json"
+hash-format = "sha1"
+hash = "4ed5f63c1fb3ce3e77d7ece557f30d4abc8df0ce"
